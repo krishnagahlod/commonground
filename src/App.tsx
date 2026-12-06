@@ -4,7 +4,7 @@ import type { DB, Match, Outreach, Profile } from './types'
 import { rankAll } from './lib/rank'
 import { compose } from './lib/compose'
 import { DEMO_PROFILE, EMPTY_PROFILE, blankOutreach, useStored } from './lib/store'
-import { cx } from './ui'
+import { Avatar, cx } from './ui'
 import Background from './pages/Background'
 import People from './pages/People'
 import ProfileDrawer from './pages/ProfileDrawer'
@@ -18,7 +18,7 @@ const TABS = [
   ['people', '02', 'People'],
   ['emails', '03', 'Emails'],
   ['pipeline', '04', 'Pipeline'],
-  ['data', '—', 'Data'],
+  ['data', '05', 'Data'],
 ] as const
 type Tab = (typeof TABS)[number][0]
 
@@ -61,53 +61,91 @@ export default function App() {
   }
 
   const drafted = Object.keys(outreach).length
+  const sent = Object.values(outreach).filter((o) => o.sentAt).length
+  const counts: Partial<Record<Tab, number>> = { people: profile.name ? matches.length : undefined, emails: drafted || undefined, pipeline: sent || undefined }
+  const nav = (mobile: boolean) =>
+    TABS.map(([id, n, label]) => (
+      <button
+        key={id}
+        onClick={() => setTab(id)}
+        disabled={id !== 'background' && id !== 'data' && !profile.name}
+        aria-current={tab === id ? 'page' : undefined}
+        className={cx(
+          'flex h-9 shrink-0 items-center gap-3 rounded-md px-2.5 text-sm transition-colors duration-200 disabled:opacity-35',
+          !mobile && 'w-full',
+          tab === id ? 'bg-surface text-fg shadow-[inset_0_0_0_1px_var(--color-line)]' : 'text-mute hover:text-fg',
+        )}
+      >
+        <span className="t-num w-4 text-[11px] text-dim">{n}</span>
+        <span className="flex-1 text-left">{label}</span>
+        {counts[id] !== undefined && <span className="t-num text-xs text-dim">{counts[id]}</span>}
+      </button>
+    ))
+  const brand = (
+    <button onClick={() => setTab('background')} className="flex items-center gap-2.5" aria-label="CommonGround home">
+      <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden>
+        <circle cx="12" cy="16" r="8" fill="none" stroke="currentColor" strokeWidth="2.2" />
+        <circle cx="20" cy="16" r="8" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="2.2" />
+      </svg>
+      <span className="text-[15px] font-semibold tracking-[-0.02em]">CommonGround</span>
+    </button>
+  )
 
   return (
-    <div className="min-h-screen">
-      <header className="sticky top-0 z-30 border-b border-line bg-ink/85 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center gap-6 px-5 py-3">
-          <button onClick={() => setTab('background')} className="flex items-center gap-2" aria-label="CommonGround home">
-            <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden>
-              <circle cx="13" cy="16" r="7" fill="none" stroke="#ff6a1a" strokeWidth="2.5" />
-              <circle cx="19" cy="16" r="7" fill="none" stroke="#f5f1ea" strokeWidth="2.5" />
-            </svg>
-            <span className="font-serif text-xl">
-              Common<em>Ground</em>
-            </span>
-          </button>
-          <nav className="flex flex-1 gap-1 overflow-x-auto">
-            {TABS.map(([id, n, label]) => (
-              <button
-                key={id}
-                onClick={() => setTab(id)}
-                disabled={id !== 'background' && id !== 'data' && !profile.name}
-                aria-current={tab === id ? 'page' : undefined}
-                className={cx('flex shrink-0 items-center gap-2 rounded-full px-3 py-1.5 text-sm transition disabled:opacity-30', tab === id ? 'bg-raised text-paper' : 'text-mute hover:text-paper')}
-              >
-                <span className="font-mono text-[10px] text-dim">{n}</span>
-                {label}
-                {id === 'emails' && drafted > 0 && <span className="rounded-full bg-ember px-1.5 font-mono text-[10px] text-ink">{drafted}</span>}
-              </button>
-            ))}
-          </nav>
-          {TEST_MODE && <span className="hidden rounded-full border border-ember/40 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-ember-soft sm:inline">Test mode</span>}
+    <div className="min-h-screen lg:grid lg:grid-cols-[236px_1fr]">
+      <aside className="sticky top-0 hidden h-screen flex-col border-r border-line px-4 py-6 lg:flex">
+        <div className="px-1.5">{brand}</div>
+        <p className="mt-2 px-1.5 text-xs leading-relaxed text-dim">Warm cold emails to founders of Indian startups</p>
+        <nav className="mt-8 space-y-0.5">{nav(false)}</nav>
+
+        <div className="mt-auto space-y-4">
+          {TEST_MODE && (
+            <div className="rounded-md border border-line p-3 text-xs leading-relaxed">
+              <p className="flex items-center gap-2 font-medium">
+                <span className="live-dot" /> Test mode
+              </p>
+              <p className="mt-1 text-mute">Every send is addressed to you, never to a founder.</p>
+            </div>
+          )}
+          {profile.name && (
+            <button onClick={() => setTab('background')} className="flex w-full items-center gap-3 rounded-md p-1.5 text-left hover:bg-surface" title="Edit your background">
+              <Avatar name={profile.name} size={30} />
+              <span className="min-w-0">
+                <span className="block truncate text-sm font-medium">{profile.name}</span>
+                <span className="block truncate text-xs text-mute">{[profile.schools[0], profile.gradYear && `’${profile.gradYear.slice(-2)}`].filter(Boolean).join(' ')}</span>
+              </span>
+            </button>
+          )}
+          <p className="px-1.5 text-[11px] leading-relaxed text-dim">
+            Runs in your browser · no API keys ·{' '}
+            <a className="link text-mute" href="https://github.com/krishnagahlod/commonground" target="_blank" rel="noreferrer">
+              source
+            </a>
+          </p>
         </div>
-      </header>
+      </aside>
 
-      <main className="mx-auto max-w-7xl px-5 py-10 sm:py-14">
-        {tab === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
-        {tab === 'people' && <People matches={matches} outreach={outreach} onOpen={setOpen} onDraft={draft} />}
-        {tab === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} selected={selected} setSelected={setSelected} />}
-        {tab === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
-        {tab === 'data' && <DataPage db={db} />}
-      </main>
+      <div className="min-w-0">
+        <header className="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur-md backdrop-saturate-150 lg:hidden">
+          <div className="flex items-center justify-between px-5 pt-3">
+            {brand}
+            {TEST_MODE && (
+              <span className="flex items-center gap-2 text-xs text-mute">
+                <span className="live-dot" /> Test mode
+              </span>
+            )}
+          </div>
+          <nav className="flex gap-1 overflow-x-auto px-3 py-2">{nav(true)}</nav>
+        </header>
 
-      <footer className="mx-auto max-w-7xl px-5 pb-10 text-xs text-dim">
-        Built by Krishna Gahlod for the Proofr founding-engineer assignment · runs fully in your browser · no API keys ·{' '}
-        <a className="hover:text-paper" href="https://github.com/krishnagahlod/commonground" target="_blank" rel="noreferrer">
-          source ↗
-        </a>
-      </footer>
+        <main key={tab} className="rise mx-auto w-full max-w-[1180px] px-5 py-10 sm:px-10 lg:py-14">
+          {tab === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
+          {tab === 'people' && <People matches={matches} outreach={outreach} onOpen={setOpen} onDraft={draft} />}
+          {tab === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} selected={selected} setSelected={setSelected} />}
+          {tab === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
+          {tab === 'data' && <DataPage db={db} />}
+        </main>
+      </div>
 
       {open && <ProfileDrawer m={open} drafted={!!outreach[open.founder.id]} onClose={() => setOpen(null)} onDraft={() => (outreach[open.founder.id] ? (setSelected(open.founder.id), setOpen(null), setTab('emails')) : draft([open]))} />}
     </div>

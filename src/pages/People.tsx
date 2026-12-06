@@ -1,12 +1,14 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Match, Outreach } from '../types'
-import { Avatar, Button, Chip, EmailBadge, REASON_ICON, Score, cx } from '../ui'
+import { Avatar, Button, Chip, EmailBadge, PageHead, ReasonTag, Score } from '../ui'
 
 export default function People({ matches, outreach, onOpen, onDraft }: { matches: Match[]; outreach: Record<string, Outreach>; onOpen: (m: Match) => void; onDraft: (ms: Match[]) => void }) {
   const [q, setQ] = useState('')
   const [sector, setSector] = useState<string | null>(null)
   const [reachable, setReachable] = useState(false)
   const [picked, setPicked] = useState<Set<string>>(new Set())
+  const [active, setActive] = useState(-1)
+  const search = useRef<HTMLInputElement>(null)
 
   const sectors = useMemo(() => [...new Set(matches.map((m) => m.startup.sector))].sort(), [matches])
   const rows = matches.filter(
@@ -18,31 +20,70 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
   const warm = matches.filter((m) => m.reasons.some((r) => r.kind === 'school' || r.kind === 'company')).length
   const togglePick = (id: string) => setPicked((s) => (s.has(id) ? new Set([...s].filter((x) => x !== id)) : new Set([...s, id])))
 
-  return (
-    <div className="rise">
-      <div className="flex flex-wrap items-end justify-between gap-6">
-        <div>
-          <p className="label">Step 02 · Find the right people</p>
-          <h1 className="mt-3 font-serif text-5xl">
-            Your <em className="text-ember-soft">map</em>
-          </h1>
-          <p className="mt-2 text-mute">
-            {matches.length} founders across {new Set(matches.map((m) => m.startup.id)).size} startups, ranked by what you have in common.{' '}
-            <span className="text-paper">{warm} share a school or employer with you.</span>
-          </p>
-        </div>
-        <div className="flex gap-2">
-          <Button disabled={!picked.size} onClick={() => (onDraft(matches.filter((m) => picked.has(m.founder.id))), setPicked(new Set()))}>
-            Draft {picked.size || ''} selected
-          </Button>
-          <Button variant="primary" onClick={() => onDraft(rows.slice(0, 10))}>
-            Draft emails for top 10 →
-          </Button>
-        </div>
-      </div>
+  // Keyboard triage, as in the Karya CRM: J/K move, Enter opens, X selects, / searches.
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement).closest('input, textarea, select, [role=dialog]') || document.querySelector('[role=dialog]')) return
+      const k = e.key.toLowerCase()
+      if (k === '/') {
+        e.preventDefault()
+        search.current?.focus()
+      } else if (k === 'j') setActive((a) => Math.min(rows.length - 1, a + 1))
+      else if (k === 'k') setActive((a) => Math.max(0, a - 1))
+      else if (k === 'enter' && rows[active]) onOpen(rows[active])
+      else if (k === 'x' && rows[active]) togglePick(rows[active].founder.id)
+    }
+    window.addEventListener('keydown', on)
+    return () => window.removeEventListener('keydown', on)
+  }, [rows, active, onOpen])
+  useEffect(() => {
+    document.querySelector(`[data-row="${active}"]`)?.scrollIntoView({ block: 'nearest' })
+  }, [active])
 
-      <div className="mt-8 flex flex-wrap items-center gap-2">
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search founder, company, school, tag…" aria-label="Search" className="mr-2 w-64 rounded-full border border-line bg-panel px-4 py-2 text-sm" />
+  return (
+    <div>
+      <PageHead
+        n="02"
+        kicker="Find people"
+        title="The founders you share the most with"
+        aside={
+          <div className="flex gap-2">
+            <Button disabled={!picked.size} onClick={() => (onDraft(matches.filter((m) => picked.has(m.founder.id))), setPicked(new Set()))}>
+              Draft {picked.size || ''} selected
+            </Button>
+            <Button variant="primary" onClick={() => onDraft(rows.slice(0, 10))}>
+              Draft the top 10
+            </Button>
+          </div>
+        }
+      >
+        Ranked by what you actually have in common. Every row says why.
+      </PageHead>
+
+      <dl className="rule grid grid-cols-3 divide-x divide-line border-b border-line">
+        {(
+          [
+            ['Founders', matches.length],
+            ['Startups', new Set(matches.map((m) => m.startup.id)).size],
+            ['Share a school or employer with you', warm],
+          ] as const
+        ).map(([k, v]) => (
+          <div key={k} className="px-0 py-4 first:pl-0 [&:not(:first-child)]:pl-5">
+            <dd className="t-num text-3xl font-medium">{v}</dd>
+            <dt className="label mt-1">{k}</dt>
+          </div>
+        ))}
+      </dl>
+
+      <div className="mt-6 flex flex-wrap items-center gap-2">
+        <label className="mr-3 flex h-9 w-72 items-center gap-2 border-b border-line-strong focus-within:border-fg">
+          <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden className="text-dim">
+            <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+            <path d="m11 11 3.5 3.5" stroke="currentColor" strokeWidth="1.5" />
+          </svg>
+          <input ref={search} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Founder, company, school, tag" aria-label="Search" className="h-full flex-1 bg-transparent text-sm outline-none" />
+          <kbd>/</kbd>
+        </label>
         <Chip on={!sector} onClick={() => setSector(null)}>
           All
         </Chip>
@@ -53,64 +94,63 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
         ))}
         <span className="mx-1 h-5 w-px bg-line" />
         <Chip on={reachable} onClick={() => setReachable(!reachable)} title="Only founders with a published or pattern-confirmed address">
-          ✉ Reachable only
+          Reachable only
         </Chip>
       </div>
 
-      <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
-        <table className="w-full min-w-[860px] text-left text-sm">
-          <thead className="bg-panel">
-            <tr className="label">
-              <th className="w-10 p-3" />
-              <th className="p-3 font-normal">#</th>
-              <th className="p-3 font-normal">Person</th>
-              <th className="p-3 font-normal">Company</th>
-              <th className="p-3 font-normal">Why them</th>
-              <th className="p-3 font-normal">Match</th>
-              <th className="p-3 font-normal">Email</th>
+      <div className="mt-6 overflow-x-auto">
+        <table className="w-full min-w-[900px] text-left text-sm">
+          <thead className="border-b border-fg text-xs text-mute">
+            <tr>
+              <th className="w-8 py-2.5 font-normal">
+                <span className="sr-only">Select</span>
+              </th>
+              <th className="w-10 py-2.5 font-normal">#</th>
+              <th className="py-2.5 font-normal">Person</th>
+              <th className="py-2.5 font-normal">Company</th>
+              <th className="py-2.5 font-normal">Why them</th>
+              <th className="py-2.5 font-normal">Match</th>
+              <th className="py-2.5 pr-2 font-normal">Email</th>
             </tr>
           </thead>
           <tbody>
-            {rows.map((m) => {
+            {rows.map((m, i) => {
               const o = outreach[m.founder.id]
               return (
-                <tr key={m.founder.id} onClick={() => onOpen(m)} className="cursor-pointer border-t border-line transition hover:bg-raised">
-                  <td className="p-3" onClick={(e) => e.stopPropagation()}>
-                    <input type="checkbox" aria-label={`Select ${m.founder.name}`} checked={picked.has(m.founder.id)} onChange={() => togglePick(m.founder.id)} className="accent-[#ff6a1a]" />
+                <tr key={m.founder.id} data-row={i} data-active={i === active} onClick={() => (setActive(i), onOpen(m))} className="group cursor-pointer border-b border-line transition-colors duration-150 hover:bg-surface">
+                  <td className="py-3.5 pl-1" onClick={(e) => e.stopPropagation()}>
+                    <input type="checkbox" aria-label={`Select ${m.founder.name}`} checked={picked.has(m.founder.id)} onChange={() => togglePick(m.founder.id)} className="size-3.5 accent-fg" />
                   </td>
-                  <td className="p-3 font-mono text-xs text-dim">{matches.indexOf(m) + 1}</td>
-                  <td className="p-3">
+                  <td className="t-num py-3.5 text-xs text-dim">{String(matches.indexOf(m) + 1).padStart(2, '0')}</td>
+                  <td className="py-3.5 pr-4">
                     <div className="flex items-center gap-3">
                       <Avatar name={m.founder.name} />
-                      <div>
-                        <p className="font-semibold">{m.founder.name}</p>
-                        <p className="text-xs text-mute">{m.founder.role}</p>
+                      <div className="min-w-0">
+                        <p className="font-medium tracking-[-0.01em]">{m.founder.name}</p>
+                        <p className="truncate text-xs text-mute">{m.founder.role}</p>
                       </div>
                     </div>
                   </td>
-                  <td className="p-3">
-                    <p className="font-medium">{m.startup.name}</p>
-                    <p className="text-xs text-mute">
-                      {[m.startup.sector, m.startup.stage, m.startup.city].filter(Boolean).join(' · ')}
-                    </p>
+                  <td className="py-3.5 pr-4">
+                    <p>{m.startup.name}</p>
+                    <p className="text-xs text-mute">{[m.startup.sector, m.startup.stage, m.startup.city].filter(Boolean).join(' · ')}</p>
                   </td>
-                  <td className="p-3">
-                    <div className="flex max-w-sm flex-wrap gap-1.5">
-                      {m.reasons.slice(0, 3).map((r) => (
-                        <span key={r.kind} className={cx('rounded-full px-2 py-0.5 text-xs', r.kind === 'school' || r.kind === 'company' ? 'bg-ember/15 text-ember-soft' : 'bg-raised text-mute')}>
-                          {REASON_ICON[r.kind]} {r.text}
-                        </span>
+                  <td className="py-3.5 pr-4">
+                    <div className="flex max-w-xs flex-col gap-1">
+                      {m.reasons.slice(0, 2).map((r) => (
+                        <ReasonTag key={r.kind} r={r} />
                       ))}
+                      {m.reasons.length > 2 && <span className="pl-3 text-xs text-dim">+{m.reasons.length - 2} more</span>}
                       {!m.reasons.length && <span className="text-xs text-dim">No overlap yet</span>}
                     </div>
                   </td>
-                  <td className="p-3">
+                  <td className="py-3.5 pr-4">
                     <Score value={m.score} />
                   </td>
-                  <td className="p-3">
+                  <td className="py-3.5 pr-2">
                     <div className="flex items-center gap-2">
                       <EmailBadge status={m.founder.emailStatus} />
-                      {o && <span className="font-mono text-[10px] uppercase text-leaf">{o.stage}</span>}
+                      {o && <span className="text-xs text-mute capitalize">{o.stage}</span>}
                     </div>
                   </td>
                 </tr>
@@ -118,8 +158,22 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
             })}
           </tbody>
         </table>
-        {!rows.length && <p className="p-8 text-center text-mute">No one matches those filters.</p>}
+        {!rows.length && <p className="py-12 text-center text-mute">No one matches those filters.</p>}
       </div>
+      <p className="mt-4 hidden items-center gap-4 text-xs text-dim sm:flex">
+        <span>
+          <kbd>J</kbd> <kbd>K</kbd> move
+        </span>
+        <span>
+          <kbd>Enter</kbd> open
+        </span>
+        <span>
+          <kbd>X</kbd> select
+        </span>
+        <span>
+          <kbd>/</kbd> search
+        </span>
+      </p>
     </div>
   )
 }

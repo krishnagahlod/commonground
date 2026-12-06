@@ -1,28 +1,71 @@
 @import 'tailwindcss';
 
+/* Language borrowed from my portfolio (one grotesk, near-monochrome paper/ink, hairlines, tabular figures)
+   and structure from the Karya CRM (sidebar shell, ledger rows, stage dots, explainable score bars). */
 @theme {
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
-  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
-  --color-ink: #0b0b0b;
-  --color-panel: #121212;
-  --color-raised: #1a1a1a;
-  --color-line: #262626;
-  --color-paper: #f5f1ea;
-  --color-mute: #9a9a9a;
-  --color-dim: #6b6b6b;
-  --color-ember: #ff6a1a;
-  --color-ember-soft: #ff8a3d;
-  --color-leaf: #6fcf97;
-  --color-sky: #7cb7ff;
+  --font-sans: 'Host Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --color-bg: #efeeea;
+  --color-surface: #f8f7f4;
+  --color-raised: #e5e4df;
+  --color-line: #d6d5cf;
+  --color-line-strong: #b9b8b1;
+  --color-fg: #0e0e0d;
+  --color-mute: #5c5c58;
+  --color-dim: #9a9993;
+  --color-ok: #1d7444;
+  --color-ok-tint: #dcebe0;
+  --color-info: #2b55c7;
+  --color-info-tint: #dfe5f5;
+  --color-warn: #94570a;
+  --color-warn-tint: #f1e5d2;
+  --color-live: #3fbf74;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-html { background: var(--color-ink); color: var(--color-paper); }
-body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
-::selection { background: var(--color-ember); color: var(--color-ink); }
-:focus-visible { outline: 2px solid var(--color-ember); outline-offset: 2px; }
-.label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-mute); }
-.scroll-thin { scrollbar-width: thin; scrollbar-color: #333 transparent; }
-@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-.rise { animation: rise 0.35s ease both; }
-@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+html { background: var(--color-bg); color: var(--color-fg); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; font-feature-settings: 'ss01'; }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+::selection { background: var(--color-fg); color: var(--color-bg); }
+:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+input, textarea, select { color: inherit; }
+::placeholder { color: var(--color-dim); }
+
+.t-title { font-size: clamp(2.1rem, 3.6vw, 3.1rem); line-height: 0.98; letter-spacing: -0.04em; font-weight: 500; }
+.t-big { font-size: clamp(1.35rem, 2vw, 1.85rem); line-height: 1.12; letter-spacing: -0.025em; font-weight: 500; }
+.t-num { font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+.label { font-size: 12px; color: var(--color-mute); }
+.rule { border-top: 1px solid var(--color-line); }
+
+/* Underline that draws out on hover (portfolio .link) */
+.link {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  padding-bottom: 1px;
+  transition: background-size 0.45s var(--ease-in-out);
+}
+.link:hover { background-size: 0% 1px; background-position: 100% 100%; }
+
+.live-dot { position: relative; display: inline-block; width: 7px; height: 7px; border-radius: 99px; background: var(--color-live); }
+.live-dot::after { content: ''; position: absolute; inset: -3px; border-radius: 99px; border: 1px solid var(--color-live); animation: ping 2.2s var(--ease-out) infinite; }
+@keyframes ping { from { opacity: 0.8; transform: scale(0.6); } to { opacity: 0; transform: scale(1.7); } }
+
+kbd { font-family: var(--font-sans); font-size: 10.5px; line-height: 1; padding: 3px 5px; border-radius: 4px; border: 1px solid var(--color-line-strong); border-bottom-width: 2px; color: var(--color-mute); background: var(--color-surface); }
+
+/* Keyboard-focused table row (CRM data-nav-item) */
+[data-active='true'] { box-shadow: inset 2px 0 0 var(--color-fg); background: var(--color-surface); }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.6s var(--ease-out) both; }
+@keyframes slide { from { transform: translateX(32px); opacity: 0; } to { transform: none; opacity: 1; } }
+.slide-in { animation: slide 0.45s var(--ease-out) both; }
+@keyframes fade { from { opacity: 0; } }
+.fade-in { animation: fade 0.3s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

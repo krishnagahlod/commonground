@@ -1,11 +1,18 @@
 import { useState } from 'react'
 import type { Profile } from '../types'
-import { Button, Chip, cx } from '../ui'
+import { Button, Chip, PageHead, cx } from '../ui'
 import { CITIES, SECTORS, STAGES, canonSchool, canonSkill } from '../lib/dict'
 import { extractProfile, pdfToText } from '../lib/extract'
 import { DEMO_PROFILE } from '../lib/store'
 
 type ListKey = 'schools' | 'companies' | 'skills'
+
+const STEPS = [
+  ['01', 'Background', 'Your CV is read in this browser. You confirm every fact.'],
+  ['02', 'People', '108 founders of Indian startups, ranked by what you share.'],
+  ['03', 'Emails', 'Short drafts built only from sourced facts.'],
+  ['04', 'Pipeline', 'Track sends, replies and follow-ups.'],
+] as const
 
 export default function Background({ profile, setProfile, knownCompanies, onDone }: { profile: Profile; setProfile: (p: Profile) => void; knownCompanies: string[]; onDone: () => void }) {
   const [busy, setBusy] = useState(false)
@@ -39,57 +46,67 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
   const ready = profile.name && profile.schools.length && profile.interests.length
 
   return (
-    <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr]">
-      <section className="rise">
-        <p className="label">Step 01 · Your background</p>
-        <h1 className="mt-3 font-serif text-5xl leading-[1.05] sm:text-6xl">
-          Start with <em className="text-ember-soft">you</em>.
-        </h1>
-        <p className="mt-4 max-w-md text-mute">
-          Upload your CV. CommonGround reads it in your browser (nothing is uploaded), pulls out the facts that make an email warm, and ranks{' '}
-          <span className="text-paper">108 founders of Indian startups</span> by what you share with them.
-        </p>
+    <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr]">
+      <section>
+        <PageHead n="01" kicker="Your background" title="Start with you.">
+          Upload your CV. It is read in your browser and never uploaded. CommonGround pulls out the facts that make an email warm, then ranks <span className="text-fg">108 founders of Indian startups</span> by what you share with them.
+        </PageHead>
 
         <label
           onDragOver={(e) => e.preventDefault()}
           onDrop={(e) => (e.preventDefault(), onFile(e.dataTransfer.files[0]))}
-          className="mt-8 flex cursor-pointer flex-col items-center justify-center rounded-2xl border border-dashed border-line bg-panel px-6 py-10 text-center transition hover:border-ember/60"
+          className="group flex cursor-pointer flex-col items-center justify-center rounded-lg border border-dashed border-line-strong bg-surface px-6 py-12 text-center transition-colors duration-300 hover:border-fg"
         >
           <input type="file" accept=".pdf,.txt,.md" className="sr-only" onChange={(e) => onFile(e.target.files?.[0])} />
-          <span className="font-serif text-2xl italic">{busy ? 'Reading…' : 'Drop your CV here'}</span>
+          <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden className="text-dim transition-[color,transform] duration-300 group-hover:-translate-y-0.5 group-hover:text-fg">
+            <path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          <span className="mt-4 text-lg font-medium tracking-[-0.02em]">{busy ? 'Reading…' : 'Drop your CV here, or browse'}</span>
           <span className="mt-1 text-sm text-mute">PDF or text · parsed locally with pdf.js</span>
         </label>
 
-        <details className="mt-4 rounded-xl border border-line bg-panel p-4 text-sm">
-          <summary className="cursor-pointer text-mute">Or paste your CV / LinkedIn text</summary>
-          <textarea value={paste} onChange={(e) => setPaste(e.target.value)} rows={6} className="mt-3 w-full rounded-lg border border-line bg-ink p-3 text-paper" placeholder="Paste here…" />
-          <Button className="mt-2" onClick={() => apply(paste, 'pasted text')} disabled={!paste.trim()}>
+        <details className="group mt-3 border-b border-line text-sm">
+          <summary className="flex h-11 cursor-pointer list-none items-center justify-between text-mute hover:text-fg">
+            Or paste your CV or LinkedIn text <span className="transition-transform duration-300 group-open:rotate-45">+</span>
+          </summary>
+          <textarea value={paste} onChange={(e) => setPaste(e.target.value)} rows={6} className="w-full rounded-md border border-line bg-surface p-3 outline-none focus:border-fg" placeholder="Paste here…" />
+          <Button className="mt-2 mb-4" onClick={() => apply(paste, 'pasted text')} disabled={!paste.trim()}>
             Read text
           </Button>
         </details>
 
-        {error && <p className="mt-3 text-sm text-ember-soft">{error}</p>}
+        {error && <p className="mt-3 text-sm text-warn">{error}</p>}
 
-        <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-mute">
+        <div className="mt-5 flex flex-wrap items-center gap-3 text-sm text-mute">
           <span>No CV handy?</span>
-          <Button variant="ghost" onClick={() => (setProfile({ ...DEMO_PROFILE, email: profile.email }), setReadFrom('demo profile'))}>
-            Load the demo profile (Krishna, IIT Bombay ’27)
+          <Button variant="quiet" className="!h-auto !px-0 text-fg" onClick={() => (setProfile({ ...DEMO_PROFILE, email: profile.email }), setReadFrom('demo profile'))}>
+            <span className="link">Load the demo profile (Krishna, IIT Bombay ’27)</span>
           </Button>
         </div>
+
+        <ol className="mt-12">
+          {STEPS.map(([n, t, d]) => (
+            <li key={n} className="grid grid-cols-[2.5rem_6rem_1fr] gap-2 border-t border-line py-3 text-sm last:border-b">
+              <span className="t-num text-dim">{n}</span>
+              <span className="font-medium">{t}</span>
+              <span className="text-mute">{d}</span>
+            </li>
+          ))}
+        </ol>
       </section>
 
-      <section className="rise rounded-3xl border border-line bg-panel p-6 sm:p-8" style={{ animationDelay: '80ms' }}>
+      <section className="rounded-lg border border-line bg-surface p-6 sm:p-8">
         <div className="flex items-baseline justify-between gap-4">
-          <h2 className="font-serif text-3xl">What CommonGround read</h2>
+          <h2 className="t-big">What CommonGround read</h2>
           {readFrom && <span className="label truncate">from {readFrom}</span>}
         </div>
-        <p className="mt-1 text-sm text-mute">Check and edit. Every fact here can end up in an email, so only keep what is true.</p>
+        <p className="mt-1.5 text-sm text-mute">Check and edit. Every fact here can end up in an email, so keep only what is true.</p>
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <div className="mt-6 grid gap-x-6 sm:grid-cols-2">
           <Field label="Name" value={profile.name} onChange={(v) => set('name', v)} />
           <Field label="Graduation year" value={profile.gradYear} onChange={(v) => set('gradYear', v)} />
           <Field label="Your email (test sends go here)" value={profile.email} onChange={(v) => set('email', v)} type="email" />
-          <Field label="Link (portfolio / GitHub)" value={profile.link} onChange={(v) => set('link', v)} />
+          <Field label="Link (portfolio or GitHub)" value={profile.link} onChange={(v) => set('link', v)} />
         </div>
 
         <ListField label="Education" k="schools" profile={profile} set={set} suggest={['IIT Bombay', 'IIT Delhi', 'IIT Madras', 'BITS Pilani', 'IIIT Hyderabad']} canon={canonSchool} />
@@ -103,23 +120,21 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
             </Chip>
           ))}
         </Group>
-        <div className="grid gap-x-6 sm:grid-cols-2">
-          <Group label="Cities">
-            {CITIES.map((c) => (
-              <Chip key={c} on={profile.cities.includes(c)} onClick={() => toggle('cities', c)}>
-                {c}
-              </Chip>
-            ))}
-          </Group>
-          <Group label="Company stage">
-            {STAGES.filter((s) => s !== 'Public').map((s) => (
-              <Chip key={s} on={profile.stages.includes(s)} onClick={() => toggle('stages', s)}>
-                {s}
-              </Chip>
-            ))}
-          </Group>
-        </div>
-        <Group label="What are you asking for?">
+        <Group label="Cities">
+          {CITIES.map((c) => (
+            <Chip key={c} on={profile.cities.includes(c)} onClick={() => toggle('cities', c)}>
+              {c}
+            </Chip>
+          ))}
+        </Group>
+        <Group label="Company stage">
+          {STAGES.filter((s) => s !== 'Public').map((s) => (
+            <Chip key={s} on={profile.stages.includes(s)} onClick={() => toggle('stages', s)}>
+              {s}
+            </Chip>
+          ))}
+        </Group>
+        <Group label="What you are asking for">
           {(
             [
               ['internship', 'An internship'],
@@ -132,21 +147,21 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
             </Chip>
           ))}
         </Group>
-        <label className="mt-5 block">
+        <label className="mt-5 block border-t border-line pt-4">
           <span className="label">One thing you built that you’re proud of</span>
           <textarea
             rows={2}
             value={profile.proudestBuild}
             onChange={(e) => set('proudestBuild', e.target.value)}
             placeholder="e.g. a FastAPI + React tool that 2,000 students use to prep for interviews"
-            className="mt-2 w-full rounded-lg border border-line bg-ink p-3 text-sm"
+            className="mt-2 w-full resize-none border-b border-line-strong bg-transparent pb-2 text-sm outline-none focus:border-fg"
           />
         </label>
 
         <div className="mt-8 flex items-center justify-between gap-4">
           <p className="text-xs text-dim">{ready ? 'Looks good.' : 'Add your name, a school and at least one sector.'}</p>
           <Button variant="primary" disabled={!ready} onClick={onDone}>
-            See your map →
+            See your people →
           </Button>
         </div>
       </section>
@@ -156,18 +171,18 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
 
 function Field({ label, value, onChange, type = 'text' }: { label: string; value: string; onChange: (v: string) => void; type?: string }) {
   return (
-    <label className="block">
+    <label className="block pb-5">
       <span className="label">{label}</span>
-      <input type={type} value={value} onChange={(e) => onChange(e.target.value)} className="mt-2 w-full rounded-lg border border-line bg-ink px-3 py-2 text-sm" />
+      <input type={type} value={value} onChange={(e) => onChange(e.target.value)} className="mt-1 h-9 w-full border-b border-line-strong bg-transparent text-[15px] outline-none transition-colors focus:border-fg" />
     </label>
   )
 }
 
 function Group({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="mt-5">
+    <div className="border-t border-line py-4">
       <p className="label">{label}</p>
-      <div className="mt-2 flex flex-wrap gap-2">{children}</div>
+      <div className="mt-2.5 flex flex-wrap gap-1.5">{children}</div>
     </div>
   )
 }
@@ -183,7 +198,7 @@ function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), p
     <Group label={label}>
       {profile[k].map((v) => (
         <Chip key={v} on onClick={() => set(k, profile[k].filter((x) => x !== v))} title="Remove">
-          {v} <span aria-hidden>×</span>
+          {v} <span aria-hidden className="opacity-60">×</span>
         </Chip>
       ))}
       {suggest.filter((s) => !profile[k].includes(s)).slice(0, 3).map((s) => (
@@ -198,7 +213,7 @@ function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), p
         onBlur={() => draft.trim() && add(draft)}
         placeholder={placeholder}
         aria-label={`Add ${label.toLowerCase()}`}
-        className={cx('min-w-32 flex-1 rounded-full border border-line bg-ink px-3 py-1 text-xs')}
+        className={cx('h-7 min-w-32 flex-1 border-b border-transparent bg-transparent px-1 text-[13px] outline-none focus:border-fg')}
       />
     </Group>
   )

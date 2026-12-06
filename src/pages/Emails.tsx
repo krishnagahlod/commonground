@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Match, Outreach, Profile } from '../types'
-import { Avatar, Button, EmailBadge, Empty, cx } from '../ui'
+import { Button, EmailBadge, Empty, PageHead, cx } from '../ui'
 import { compose, gmailLink, mailtoLink } from '../lib/compose'
 import { MODEL, hasWebGPU, polish } from '../lib/llm'
 
@@ -13,7 +13,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   const m = queue.find((x) => x.founder.id === selected) ?? queue[0]
   const [ai, setAi] = useState<{ busy: boolean; status: string; warn?: string }>({ busy: false, status: '' })
 
-  if (!m) return <Empty title="No drafts yet">Pick people on your map and press “Draft emails”.</Empty>
+  if (!m) return <Empty title="No drafts yet">Pick people on the People page and press “Draft the top 10”.</Empty>
   const o = outreach[m.founder.id]
   const facts = compose(profile, m).facts
   const to = m.founder.emailStatus?.address ?? ''
@@ -41,112 +41,118 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   }
 
   return (
-    <div className="rise">
-      <p className="label">Step 03 · Review and send</p>
-      <h1 className="mt-3 font-serif text-5xl">
-        Short, <em className="text-ember-soft">true</em>, personal.
-      </h1>
-      <p className="mt-2 max-w-2xl text-mute">Each email is built only from facts you both have on record. Edit freely; the facts panel shows where every claim comes from.</p>
+    <div>
+      <PageHead n="03" kicker="Review and send" title="Short, true, personal.">
+        Each email is built only from facts on record. Edit freely; the panel on the right shows where every claim comes from.
+      </PageHead>
 
-      <div className="mt-8 grid gap-6 lg:grid-cols-[280px_1fr]">
-        <ol className="scroll-thin max-h-[70vh] space-y-1 overflow-y-auto rounded-2xl border border-line bg-panel p-2">
-          {queue.map((x) => {
+      <div className="grid gap-6 lg:grid-cols-[250px_1fr]">
+        <ol className="scroll-thin max-h-[72vh] overflow-y-auto border-t border-fg">
+          {queue.map((x, i) => {
             const st = outreach[x.founder.id].stage
             return (
-              <li key={x.founder.id}>
-                <button onClick={() => setSelected(x.founder.id)} className={cx('flex w-full items-center gap-3 rounded-xl p-2 text-left transition', x === m ? 'bg-raised' : 'hover:bg-raised/60')}>
-                  <Avatar name={x.founder.name} size={30} />
+              <li key={x.founder.id} className="border-b border-line">
+                <button
+                  onClick={() => setSelected(x.founder.id)}
+                  aria-current={x === m}
+                  className={cx('flex w-full items-center gap-3 px-2 py-3 text-left transition-colors duration-150', x === m ? 'bg-surface shadow-[inset_2px_0_0_var(--color-fg)]' : 'hover:bg-surface/60')}
+                >
+                  <span className="t-num w-5 text-[11px] text-dim">{String(i + 1).padStart(2, '0')}</span>
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-medium">{x.founder.name}</span>
                     <span className="block truncate text-xs text-mute">{x.startup.name}</span>
                   </span>
-                  <span className={cx('font-mono text-[10px] uppercase', st === 'drafted' ? 'text-dim' : 'text-leaf')}>{st}</span>
+                  <span className={cx('flex items-center gap-1.5 text-[11px] capitalize', st === 'drafted' ? 'text-dim' : 'text-ok')}>
+                    <span className={cx('size-1.5 rounded-full', st === 'drafted' ? 'border border-line-strong' : 'bg-ok')} />
+                    {st}
+                  </span>
                 </button>
               </li>
             )
           })}
         </ol>
 
-        <div className="grid gap-6 xl:grid-cols-[1fr_300px]">
-          <div className="rounded-2xl border border-line bg-panel p-5 sm:p-6">
-            <div className="flex flex-wrap items-center gap-2 text-sm">
-              <span className="label w-14">To</span>
-              <span className="font-mono">{to || '—'}</span>
+        <div className="grid gap-6 xl:grid-cols-[1fr_270px]">
+          <div className="self-start rounded-lg border border-line bg-surface shadow-[0_1px_2px_rgb(0_0_0/0.04),0_12px_32px_-18px_rgb(0_0_0/0.18)]">
+            <div className="flex flex-wrap items-center gap-3 border-b border-line px-5 py-3 text-sm">
+              <span className="w-14 text-mute">To</span>
+              <span className="font-mono text-[13px]">{to || '—'}</span>
               <EmailBadge status={m.founder.emailStatus} />
             </div>
             {TEST_MODE && (
-              <div className="mt-3 rounded-lg border border-ember/30 bg-ember/5 px-3 py-2 text-xs text-ember-soft">
-                Test mode · sends go to <b>you</b>, not the founder.{' '}
+              <div className="flex flex-wrap items-center gap-2 border-b border-line bg-warn-tint/60 px-5 py-2 text-xs text-warn">
+                <span className="live-dot" />
+                Test mode: this send goes to <b className="font-medium">you</b>, not the founder.
                 {!profile.email && (
                   <input
                     type="email"
                     placeholder="your@email.com"
                     aria-label="Your email for test sends"
                     onBlur={(e) => setProfile({ ...profile, email: e.target.value.trim() })}
-                    className="ml-1 rounded border border-line bg-ink px-2 py-0.5 text-paper"
+                    className="ml-1 h-6 rounded border border-line-strong bg-surface px-2 text-fg"
                   />
                 )}
-                {profile.email && <span className="font-mono text-paper">{profile.email}</span>}
+                {profile.email && <span className="font-mono text-fg">{profile.email}</span>}
               </div>
             )}
-            <label className="mt-4 flex items-center gap-2 border-b border-line pb-3">
-              <span className="label w-14">Subject</span>
-              <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 bg-transparent text-sm font-semibold outline-none" />
+            <label className="flex items-center gap-3 border-b border-line px-5 py-3">
+              <span className="w-14 text-sm text-mute">Subject</span>
+              <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 bg-transparent text-[15px] font-medium tracking-[-0.01em] outline-none" />
             </label>
             <textarea
               aria-label="Email body"
               value={o.body}
               onChange={(e) => update(m.founder.id, { body: e.target.value })}
-              rows={14}
-              className="mt-3 w-full resize-y bg-transparent text-[15px] leading-relaxed outline-none"
+              rows={15}
+              className="block w-full resize-y bg-transparent px-5 py-4 text-[15px] leading-relaxed outline-none"
             />
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
-              <div className="flex flex-wrap gap-2">
-                <Button variant="quiet" onClick={() => update(m.founder.id, compose(profile, m))}>
-                  ↺ Reset
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3">
+              <div className="flex flex-wrap items-center gap-1">
+                <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, compose(profile, m))}>
+                  Reset
                 </Button>
-                <Button variant="ghost" onClick={runPolish} disabled={ai.busy || !hasWebGPU()} title={hasWebGPU() ? `Runs ${MODEL} in your browser` : 'Needs a browser with WebGPU (Chrome/Edge)'}>
-                  ✦ Polish with local AI
+                <Button variant="quiet" className="!px-2" onClick={runPolish} disabled={ai.busy || !hasWebGPU()} title={hasWebGPU() ? `Runs ${MODEL} in your browser` : 'Needs a browser with WebGPU (Chrome/Edge)'}>
+                  Polish with local AI
                 </Button>
-                <span className="self-center font-mono text-xs text-dim">{o.body.split(/\s+/).length} words</span>
+                <span className="t-num ml-2 text-xs text-dim">{o.body.split(/\s+/).length} words</span>
               </div>
-              <div className="flex gap-2">
-                <a href={mailtoLink(sendTo, testDraft)} className="self-center text-xs text-mute underline-offset-4 hover:underline">
-                  mail app
+              <div className="flex items-center gap-4">
+                <a href={mailtoLink(sendTo, testDraft)} className="link text-xs text-mute">
+                  Mail app
                 </a>
                 <Button variant="primary" onClick={send} disabled={!sendTo}>
-                  {o.stage === 'drafted' ? 'Send test via Gmail →' : 'Send again'}
+                  {o.stage === 'drafted' ? 'Send test via Gmail' : 'Send again'}
                 </Button>
               </div>
             </div>
-            {(ai.status || ai.warn) && <p className={cx('mt-3 text-xs', ai.warn ? 'text-ember-soft' : 'text-mute')}>{ai.warn ?? ai.status}</p>}
+            {(ai.status || ai.warn) && <p className={cx('border-t border-line px-5 py-2.5 text-xs', ai.warn ? 'text-warn' : 'text-mute')}>{ai.warn ?? ai.status}</p>}
           </div>
 
-          <aside className="rounded-2xl border border-line p-5 text-sm">
-            <p className="label">Facts used</p>
-            <ul className="mt-3 space-y-3">
+          <aside className="text-sm">
+            <p className="border-b border-fg pb-2.5 text-xs text-mute">Facts used</p>
+            <ul>
               {facts.map((x) => (
-                <li key={x.fact}>
+                <li key={x.fact} className="border-b border-line py-3">
                   <p>{x.fact}</p>
-                  <p className="text-xs text-dim">
+                  <p className="mt-0.5 text-xs text-dim">
                     {x.source ? (
-                      <a href={x.source} target="_blank" rel="noreferrer" className="hover:text-paper">
-                        source ↗
+                      <a href={x.source} target="_blank" rel="noreferrer" className="link text-mute">
+                        Source ↗
                       </a>
                     ) : (
-                      'from your background'
+                      'From your background'
                     )}
                   </p>
                 </li>
               ))}
               {profile.proudestBuild && (
-                <li>
+                <li className="border-b border-line py-3">
                   <p>You built {profile.proudestBuild}</p>
-                  <p className="text-xs text-dim">from your background</p>
+                  <p className="mt-0.5 text-xs text-dim">From your background</p>
                 </li>
               )}
             </ul>
-            <p className="mt-6 text-xs leading-relaxed text-dim">The AI polish runs {MODEL} on your device through WebGPU. If it adds a name, number or claim that is not in the draft, the rewrite is thrown away.</p>
+            <p className="mt-5 text-xs leading-relaxed text-dim">The AI polish runs {MODEL} on your device through WebGPU. If it adds a name, number or claim that is not in the draft, the rewrite is thrown away.</p>
           </aside>
         </div>
       </div>
