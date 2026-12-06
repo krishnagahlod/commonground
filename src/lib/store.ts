@@ -6,7 +6,10 @@ export function useStored<T>(key: string, initial: T) {
   const [v, setV] = useState<T>(() => {
     try {
       const s = localStorage.getItem(key)
-      return s ? (JSON.parse(s) as T) : initial
+      if (!s) return initial
+      const saved = JSON.parse(s) as T
+      // Fill fields an older or partial save is missing, so a stale profile can't crash the app.
+      return initial && typeof initial === 'object' && !Array.isArray(initial) ? { ...initial, ...saved } : saved
     } catch {
       return initial
     }

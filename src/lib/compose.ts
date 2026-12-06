@@ -70,10 +70,24 @@ export function followUp(p: Profile, m: Match): Draft {
 }
 
 /** Words the AI rewrite added that the draft did not contain: names, numbers, places. */
+// Verbs that turn a sentence into a claim about what someone did; a rewrite may not introduce one.
+const CLAIM_VERBS = /\b(raised|raising|led|leading|founded|launched|scaled|grew|won|interned|managed|shipped|published|acquired|hired|built|worked)\b/gi
+// Quantities written as words slip past a digit check ("five thousand users", "two lakh").
+const QUANTITY_WORDS = /\b(two|three|four|five|six|seven|eight|nine|ten|dozens?|hundreds?|thousands?|millions?|billions?|lakhs?|crores?|percent)\b/gi
+
+/**
+ * Everything a rewrite adds that the draft did not have: capitalised names, numbers (years, ₹/$
+ * amounts, percentages), URLs and domains, claim verbs and quantity words. Empty means safe to use.
+ */
 export function inventedTerms(draft: string, rewrite: string): string[] {
-  const known = new Set(draft.toLowerCase().match(/[a-z0-9'+.#-]+/g) ?? [])
-  const risky = [...rewrite.matchAll(/(?<![.!?\n]\s*|^)\b([A-Z][A-Za-z0-9+#.-]+)|\b(\d[\d,.%]*)/g)].map((x) => (x[1] ?? x[2]).replace(/[.,]$/, ''))
-  return [...new Set(risky.filter((w) => !known.has(w.toLowerCase())))]
+  const strip = (w: string) => w.toLowerCase().replace(/[.,;:!?)]+$/, '')
+  // Whole tokens and their parts, so "15-minute" in the draft makes "15" known.
+  const known = new Set((draft.match(/[\w'+.#/:₹$-]+/g) ?? []).flatMap((t) => [t, ...t.split(/[-/:'’]/)]).map((t) => strip(t).replace(/^[₹$]/, '')))
+  const has = (w: string) => known.has(strip(w))
+  const names = [...rewrite.matchAll(/(?<![.!?\n]\s*|^)\b([A-Z][A-Za-z0-9+#.-]+)|([₹$]?\d[\d,.%]*)/g)].map((x) => (x[1] ?? x[2]).replace(/[.,]$/, ''))
+  const links = rewrite.match(/\b(?:https?:\/\/)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|in|io|ai|dev|app|co|org|net)\b(?:\/\S*)?/gi) ?? []
+  const words = [...(rewrite.match(CLAIM_VERBS) ?? []), ...(rewrite.match(QUANTITY_WORDS) ?? [])]
+  return [...new Set([...names, ...links, ...words].filter((w) => !has(w.replace(/^[₹$]/, ''))))]
 }
 
 export const gmailLink = (to: string, d: { subject: string; body: string }) =>

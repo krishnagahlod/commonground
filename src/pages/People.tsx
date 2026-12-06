@@ -23,7 +23,7 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
   // Keyboard triage, as in the Karya CRM: J/K move, Enter opens, X selects, / searches.
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement).closest('input, textarea, select, [role=dialog]') || document.querySelector('[role=dialog]')) return
+      if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement).closest('input, textarea, select, button, a, summary, [role=button], [role=dialog]') || document.querySelector('[role=dialog]')) return
       const k = e.key.toLowerCase()
       if (k === '/') {
         e.preventDefault()
@@ -49,9 +49,9 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
         aside={
           <div className="flex gap-2">
             <Button disabled={!picked.size} onClick={() => (onDraft(matches.filter((m) => picked.has(m.founder.id))), setPicked(new Set()))}>
-              Draft {picked.size || ''} selected
+              {picked.size ? `Draft ${picked.size} selected` : 'Select people to draft'}
             </Button>
-            <Button variant="primary" onClick={() => onDraft(rows.slice(0, 10))}>
+            <Button variant="primary" disabled={!rows.length} onClick={() => onDraft(rows.slice(0, 10))}>
               Draft the top 10
             </Button>
           </div>
@@ -68,9 +68,9 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
             ['Share a school or employer with you', warm],
           ] as const
         ).map(([k, v]) => (
-          <div key={k} className="px-0 py-4 first:pl-0 [&:not(:first-child)]:pl-5">
-            <dd className="t-num text-3xl font-medium">{v}</dd>
+          <div key={k} className="flex flex-col-reverse py-4 [&:not(:first-child)]:pl-5">
             <dt className="label mt-1">{k}</dt>
+            <dd className="t-num text-3xl font-medium">{v}</dd>
           </div>
         ))}
       </dl>
@@ -81,7 +81,7 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
             <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" strokeWidth="1.5" />
             <path d="m11 11 3.5 3.5" stroke="currentColor" strokeWidth="1.5" />
           </svg>
-          <input ref={search} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Founder, company, school, tag" aria-label="Search" className="h-full flex-1 bg-transparent text-sm outline-none" />
+          <input ref={search} type="search" name="q" autoComplete="off" spellCheck={false} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Founder, company, school, tag…" aria-label="Search founders" className="h-full flex-1 bg-transparent text-sm outline-none" />
           <kbd>/</kbd>
         </label>
         <Chip on={!sector} onClick={() => setSector(null)}>
@@ -99,18 +99,18 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
       </div>
 
       <div className="mt-6 overflow-x-auto">
-        <table className="w-full min-w-[900px] text-left text-sm">
+        <table aria-label="Founders ranked by match" className="w-full min-w-[900px] text-left text-sm">
           <thead className="border-b border-fg text-xs text-mute">
             <tr>
-              <th className="w-8 py-2.5 font-normal">
+              <th scope="col" className="w-8 py-2.5 font-normal">
                 <span className="sr-only">Select</span>
               </th>
-              <th className="w-10 py-2.5 font-normal">#</th>
-              <th className="py-2.5 font-normal">Person</th>
-              <th className="py-2.5 font-normal">Company</th>
-              <th className="py-2.5 font-normal">Why them</th>
-              <th className="py-2.5 font-normal">Match</th>
-              <th className="py-2.5 pr-2 font-normal">Email</th>
+              <th scope="col" className="w-10 py-2.5 font-normal">#</th>
+              <th scope="col" className="py-2.5 font-normal">Person</th>
+              <th scope="col" className="py-2.5 font-normal">Company</th>
+              <th scope="col" className="py-2.5 font-normal">Why them</th>
+              <th scope="col" className="py-2.5 font-normal">Match</th>
+              <th scope="col" className="py-2.5 pr-2 font-normal">Email</th>
             </tr>
           </thead>
           <tbody>
@@ -118,15 +118,19 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
               const o = outreach[m.founder.id]
               return (
                 <tr key={m.founder.id} data-row={i} data-active={i === active} onClick={() => (setActive(i), onOpen(m))} className="group cursor-pointer border-b border-line transition-colors duration-150 hover:bg-surface">
-                  <td className="py-3.5 pl-1" onClick={(e) => e.stopPropagation()}>
-                    <input type="checkbox" aria-label={`Select ${m.founder.name}`} checked={picked.has(m.founder.id)} onChange={() => togglePick(m.founder.id)} className="size-3.5 accent-fg" />
+                  <td onClick={(e) => e.stopPropagation()}>
+                    <label className="flex cursor-pointer items-center py-4 pr-2 pl-1">
+                      <input type="checkbox" aria-label={`Select ${m.founder.name}`} checked={picked.has(m.founder.id)} onChange={() => togglePick(m.founder.id)} className="size-4 accent-fg" />
+                    </label>
                   </td>
                   <td className="t-num py-3.5 text-xs text-dim">{String(matches.indexOf(m) + 1).padStart(2, '0')}</td>
                   <td className="py-3.5 pr-4">
                     <div className="flex items-center gap-3">
                       <Avatar name={m.founder.name} />
                       <div className="min-w-0">
-                        <p className="font-medium tracking-[-0.01em]">{m.founder.name}</p>
+                        <button onClick={(e) => (e.stopPropagation(), setActive(i), onOpen(m))} className="text-left font-medium tracking-[-0.01em] hover:underline">
+                          {m.founder.name}
+                        </button>
                         <p className="truncate text-xs text-mute">{m.founder.role}</p>
                       </div>
                     </div>
@@ -158,7 +162,14 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
             })}
           </tbody>
         </table>
-        {!rows.length && <p className="py-12 text-center text-mute">No one matches those filters.</p>}
+        {!rows.length && (
+          <p role="status" className="py-12 text-center text-mute">
+            No one matches those filters.{' '}
+            <button className="link text-fg" onClick={() => (setQ(''), setSector(null), setReachable(false))}>
+              Clear filters
+            </button>
+          </p>
+        )}
       </div>
       <p className="mt-4 hidden items-center gap-4 text-xs text-dim sm:flex">
         <span>

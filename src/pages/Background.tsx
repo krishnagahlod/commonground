@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { Profile } from '../types'
 import { Button, Chip, PageHead, cx } from '../ui'
 import { CITIES, SECTORS, STAGES, canonSchool, canonSkill } from '../lib/dict'
-import { extractProfile, pdfToText } from '../lib/extract'
+import { cvSections, extractProfile, pdfToText } from '../lib/extract'
 import { DEMO_PROFILE } from '../lib/store'
 
 type ListKey = 'schools' | 'companies' | 'skills'
@@ -19,6 +19,7 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
   const [error, setError] = useState('')
   const [paste, setPaste] = useState('')
   const [readFrom, setReadFrom] = useState<string | null>(null)
+  const [dragging, setDragging] = useState(false)
   const set = <K extends keyof Profile>(k: K, v: Profile[K]) => setProfile({ ...profile, [k]: v })
   const toggle = (k: 'interests' | 'cities' | 'stages', v: string) => set(k, profile[k].includes(v) ? profile[k].filter((x) => x !== v) : [...profile[k], v])
 
@@ -27,7 +28,8 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
     if (!x.schools?.length && !x.skills?.length) return setError('Could not read much from that. Try pasting the text of your CV instead.')
     // Keep what the user already chose; fill the rest from the CV.
     setProfile({ ...profile, ...Object.fromEntries(Object.entries(x).filter(([, v]) => (Array.isArray(v) ? v.length : v))) })
-    setReadFrom(from)
+    const found = Object.keys(cvSections(text)).filter((k) => k !== 'top')
+    setReadFrom(found.length ? `${from} · sections found: ${found.join(', ')}` : `${from} · no section headings, read as one block`)
     setError('')
   }
 
@@ -53,29 +55,37 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
         </PageHead>
 
         <label
-          onDragOver={(e) => e.preventDefault()}
-          onDrop={(e) => (e.preventDefault(), onFile(e.dataTransfer.files[0]))}
-          className="group flex cursor-pointer flex-col items-center justify-center rounded-lg border border-dashed border-line-strong bg-surface px-6 py-12 text-center transition-colors duration-300 hover:border-fg"
+          onDragOver={(e) => (e.preventDefault(), setDragging(true))}
+          onDragLeave={() => setDragging(false)}
+          onDrop={(e) => (e.preventDefault(), setDragging(false), onFile(e.dataTransfer.files[0]))}
+          className={cx(
+            'group flex cursor-pointer flex-col items-center justify-center rounded-lg border border-dashed px-6 py-12 text-center transition-colors duration-300 hover:border-fg has-[:focus-visible]:border-fg has-[:focus-visible]:bg-raised',
+            dragging ? 'border-fg bg-raised' : 'border-line-strong bg-surface',
+          )}
         >
           <input type="file" accept=".pdf,.txt,.md" className="sr-only" onChange={(e) => onFile(e.target.files?.[0])} />
           <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden className="text-dim transition-[color,transform] duration-300 group-hover:-translate-y-0.5 group-hover:text-fg">
             <path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          <span className="mt-4 text-lg font-medium tracking-[-0.02em]">{busy ? 'Reading…' : 'Drop your CV here, or browse'}</span>
+          <span aria-live="polite" className="mt-4 text-lg font-medium tracking-[-0.02em]">{busy ? 'Reading…' : 'Drop your CV here, or browse'}</span>
           <span className="mt-1 text-sm text-mute">PDF or text · parsed locally with pdf.js</span>
         </label>
 
         <details className="group mt-3 border-b border-line text-sm">
           <summary className="flex h-11 cursor-pointer list-none items-center justify-between text-mute hover:text-fg">
-            Or paste your CV or LinkedIn text <span className="transition-transform duration-300 group-open:rotate-45">+</span>
+            Or paste your CV or LinkedIn text <span aria-hidden className="transition-transform duration-300 group-open:rotate-45">+</span>
           </summary>
-          <textarea value={paste} onChange={(e) => setPaste(e.target.value)} rows={6} className="w-full rounded-md border border-line bg-surface p-3 outline-none focus:border-fg" placeholder="Paste here…" />
+          <textarea value={paste} onChange={(e) => setPaste(e.target.value)} rows={6} aria-label="CV text" className="w-full rounded-md border border-line bg-surface p-3" placeholder={'Asha Rao\nEDUCATION\nIIT Bombay, B.Tech, 2022 – 2026…'} />
           <Button className="mt-2 mb-4" onClick={() => apply(paste, 'pasted text')} disabled={!paste.trim()}>
             Read text
           </Button>
         </details>
 
-        {error && <p className="mt-3 text-sm text-warn">{error}</p>}
+        {error && (
+          <p role="alert" className="mt-3 text-sm text-warn">
+            {error}
+          </p>
+        )}
 
         <div className="mt-5 flex flex-wrap items-center gap-3 text-sm text-mute">
           <span>No CV handy?</span>
@@ -103,15 +113,15 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
         <p className="mt-1.5 text-sm text-mute">Check and edit. Every fact here can end up in an email, so keep only what is true.</p>
 
         <div className="mt-6 grid gap-x-6 sm:grid-cols-2">
-          <Field label="Name" value={profile.name} onChange={(v) => set('name', v)} />
-          <Field label="Graduation year" value={profile.gradYear} onChange={(v) => set('gradYear', v)} />
-          <Field label="Your email (test sends go here)" value={profile.email} onChange={(v) => set('email', v)} type="email" />
-          <Field label="Link (portfolio or GitHub)" value={profile.link} onChange={(v) => set('link', v)} />
+          <Field label="Name" value={profile.name} onChange={(v) => set('name', v)} autoComplete="name" />
+          <Field label="Graduation year" value={profile.gradYear} onChange={(v) => set('gradYear', v)} inputMode="numeric" />
+          <Field label="Your email (test sends go here)" value={profile.email} onChange={(v) => set('email', v)} type="email" autoComplete="email" spellCheck={false} />
+          <Field label="Link (portfolio or GitHub)" value={profile.link} onChange={(v) => set('link', v)} type="url" autoComplete="url" spellCheck={false} />
         </div>
 
         <ListField label="Education" k="schools" profile={profile} set={set} suggest={['IIT Bombay', 'IIT Delhi', 'IIT Madras', 'BITS Pilani', 'IIIT Hyderabad']} canon={canonSchool} />
-        <ListField label="Past companies" k="companies" profile={profile} set={set} suggest={[]} placeholder="e.g. Google, Razorpay" />
-        <ListField label="Skills" k="skills" profile={profile} set={set} suggest={[]} canon={canonSkill} placeholder="e.g. React, Go" />
+        <ListField label="Past companies" k="companies" profile={profile} set={set} suggest={[]} placeholder="e.g. Google, Razorpay…" />
+        <ListField label="Skills" k="skills" profile={profile} set={set} suggest={[]} canon={canonSkill} placeholder="e.g. React, Go…" />
 
         <Group label="Sectors you want to work in">
           {SECTORS.map(([s]) => (
@@ -169,11 +179,11 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
   )
 }
 
-function Field({ label, value, onChange, type = 'text' }: { label: string; value: string; onChange: (v: string) => void; type?: string }) {
+function Field({ label, value, onChange, ...rest }: { label: string; value: string; onChange: (v: string) => void } & Omit<React.InputHTMLAttributes<HTMLInputElement>, 'value' | 'onChange'>) {
   return (
     <label className="block pb-5">
       <span className="label">{label}</span>
-      <input type={type} value={value} onChange={(e) => onChange(e.target.value)} className="mt-1 h-9 w-full border-b border-line-strong bg-transparent text-[15px] outline-none transition-colors focus:border-fg" />
+      <input {...rest} value={value} onChange={(e) => onChange(e.target.value)} className="mt-1 h-9 w-full border-b border-line-strong bg-transparent text-[15px] transition-colors focus:border-fg" />
     </label>
   )
 }
@@ -187,7 +197,7 @@ function Group({ label, children }: { label: string; children: React.ReactNode }
   )
 }
 
-function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), placeholder = 'Type and press Enter' }: { label: string; k: ListKey; profile: Profile; set: (k: ListKey, v: string[]) => void; suggest: string[]; canon?: (s: string) => string; placeholder?: string }) {
+function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), placeholder = 'Type and press Enter…' }: { label: string; k: ListKey; profile: Profile; set: (k: ListKey, v: string[]) => void; suggest: string[]; canon?: (s: string) => string; placeholder?: string }) {
   const [draft, setDraft] = useState('')
   const add = (v: string) => {
     const c = canon(v)
@@ -197,7 +207,7 @@ function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), p
   return (
     <Group label={label}>
       {profile[k].map((v) => (
-        <Chip key={v} on onClick={() => set(k, profile[k].filter((x) => x !== v))} title="Remove">
+        <Chip key={v} on remove={`Remove ${v}`} onClick={() => set(k, profile[k].filter((x) => x !== v))}>
           {v} <span aria-hidden className="opacity-60">×</span>
         </Chip>
       ))}
@@ -213,7 +223,9 @@ function ListField({ label, k, profile, set, suggest, canon = (s) => s.trim(), p
         onBlur={() => draft.trim() && add(draft)}
         placeholder={placeholder}
         aria-label={`Add ${label.toLowerCase()}`}
-        className={cx('h-7 min-w-32 flex-1 border-b border-transparent bg-transparent px-1 text-[13px] outline-none focus:border-fg')}
+        autoComplete="off"
+        spellCheck={false}
+        className="h-7 min-w-32 flex-1 border-b border-transparent bg-transparent px-1 text-[13px] focus:border-fg"
       />
     </Group>
   )

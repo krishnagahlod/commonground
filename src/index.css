@@ -12,7 +12,7 @@
   --color-line-strong: #b9b8b1;
   --color-fg: #0e0e0d;
   --color-mute: #5c5c58;
-  --color-dim: #9a9993;
+  --color-dim: #6b6a65; /* 4.67:1 on bg, AA; was #9a9993 (2.5:1) */
   --color-ok: #1d7444;
   --color-ok-tint: #dcebe0;
   --color-info: #2b55c7;
@@ -24,7 +24,8 @@
   --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-html { background: var(--color-bg); color: var(--color-fg); }
+html { background: var(--color-bg); color: var(--color-fg); scroll-padding-top: 7rem; -webkit-tap-highlight-color: transparent; }
+a, button, input, select, textarea, summary, label { touch-action: manipulation; }
 body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; font-feature-settings: 'ss01'; }
 h1, h2, h3 { text-wrap: balance; }
 p, li { text-wrap: pretty; }

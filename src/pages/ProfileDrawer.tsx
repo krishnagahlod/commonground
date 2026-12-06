@@ -1,6 +1,14 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import type { Match } from '../types'
-import { Avatar, Button, EmailBadge } from '../ui'
+import { Avatar, Button, EmailBadge, cx } from '../ui'
+import { assess, type Reach } from '../lib/email'
+
+const REACH: Record<Reach, [string, string]> = {
+  safe: ['Safe', 'bg-ok-tint text-ok'],
+  risky: ['Risky', 'bg-info-tint text-info'],
+  unknown: ['Unknown', 'bg-warn-tint text-warn'],
+  invalid: ['Invalid', 'bg-raised text-mute'],
+}
 
 const host = (u: string) => {
   try {
@@ -10,22 +18,34 @@ const host = (u: string) => {
   }
 }
 
-export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Match; onClose: () => void; onDraft: () => void; drafted: boolean }) {
+export default function ProfileDrawer({ m, onClose, onDraft, drafted, notify }: { m: Match; onClose: () => void; onDraft: () => void; drafted: boolean; notify: (msg: string) => void }) {
   const { founder: f, startup: s } = m
+  const a = assess(f, s)
+  // Esc closes; the page behind stops scrolling; focus moves into the dialog and back to the opener on close.
+  const close = useRef(onClose)
   useEffect(() => {
-    const esc = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    close.current = onClose
+  })
+  useEffect(() => {
+    const opener = document.activeElement as HTMLElement | null
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && close.current()
     window.addEventListener('keydown', esc)
-    return () => window.removeEventListener('keydown', esc)
-  }, [onClose])
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', esc)
+      document.body.style.overflow = ''
+      opener?.focus()
+    }
+  }, [])
   const links = Object.entries(f.links).filter(([, v]) => v) as [string, string][]
   const max = Math.max(35, ...m.reasons.map((r) => r.weight))
 
   return (
     <div className="fade-in fixed inset-0 z-40 flex justify-end bg-fg/25 backdrop-blur-[2px]" onClick={onClose}>
-      <aside role="dialog" aria-modal aria-label={`${f.name} profile`} onClick={(e) => e.stopPropagation()} className="slide-in scroll-thin flex h-full w-full max-w-[580px] flex-col overflow-y-auto border-l border-line bg-bg shadow-[0_0_60px_-20px_rgb(0_0_0/0.35)]">
+      <aside role="dialog" aria-modal aria-label={`${f.name} profile`} onClick={(e) => e.stopPropagation()} className="slide-in scroll-thin flex h-full overscroll-contain w-full max-w-[580px] flex-col overflow-y-auto border-l border-line bg-bg shadow-[0_0_60px_-20px_rgb(0_0_0/0.35)]">
         <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-bg/90 px-6 py-3 backdrop-blur sm:px-8">
           <p className="label">Profile</p>
-          <button onClick={onClose} className="flex items-center gap-2 text-xs text-mute hover:text-fg" aria-label="Close">
+          <button autoFocus onClick={onClose} className="-mr-2 flex h-9 items-center gap-2 px-2 text-xs text-mute hover:text-fg" aria-label="Close profile">
             <kbd>Esc</kbd> Close
           </button>
         </div>
@@ -46,7 +66,7 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Mat
             <div className="mt-3 flex flex-wrap gap-4 text-xs">
               {links.map(([k, v]) => (
                 <a key={k} href={v} target="_blank" rel="noreferrer" className="link capitalize">
-                  {k} ↗
+                  {k} <span aria-hidden>↗</span>
                 </a>
               ))}
             </div>
@@ -111,14 +131,31 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Mat
             {f.expertise.length > 0 && <Row k="Works on">{f.expertise.join(', ')}</Row>}
             <Row k="Email">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="font-mono text-[13px]">{f.emailStatus?.address ?? 'none'}</span>
+                <span translate="no" className="font-mono text-[13px] break-all">{f.emailStatus?.address ?? 'none'}</span>
                 <EmailBadge status={f.emailStatus} />
+                {f.emailStatus?.address && (
+                  <button onClick={() => navigator.clipboard.writeText(f.emailStatus!.address!).then(() => notify('Address copied'))} className="link text-xs text-mute">
+                    Copy
+                  </button>
+                )}
               </div>
-              <p className="mt-1.5 text-xs leading-relaxed text-mute">{f.emailStatus?.note}</p>
-              {s.mail && (
-                <p className="mt-1 text-xs text-dim">
-                  {s.domain}: {s.mail.mx ? `accepts mail via ${s.mail.provider}` : 'no MX record'}
-                  {s.mail.pattern ? ` · format ${s.mail.pattern}@` : ''}
+              <div className="mt-3 flex items-center gap-3" title="Scored from the evidence below. SMTP verification would settle it; see the methodology.">
+                <span className={cx('rounded px-1.5 py-0.5 text-xs font-medium', REACH[a.reach][1])}>{REACH[a.reach][0]}</span>
+                <div className="h-[3px] flex-1 bg-line">
+                  <div className="h-full bg-fg" style={{ width: `${a.score}%` }} />
+                </div>
+                <span className="t-num text-xs text-mute">{a.score}/100</span>
+              </div>
+              <ul className="mt-2 flex flex-wrap gap-1.5">
+                {a.basis.map((b) => (
+                  <li key={b} className="rounded-full border border-line px-2 py-0.5 text-xs text-mute">
+                    {b}
+                  </li>
+                ))}
+              </ul>
+              {a.alternates.length > 0 && (
+                <p className="mt-2.5 text-xs text-mute">
+                  Other formats, if this bounces: <span className="font-mono text-fg">{a.alternates.join(', ')}</span>
                 </p>
               )}
             </Row>
@@ -147,11 +184,11 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Mat
             <Row k="Links">
               <span className="flex gap-4">
                 <a href={s.website} target="_blank" rel="noreferrer" className="link">
-                  {host(s.website)} ↗
+                  {host(s.website)} <span aria-hidden>↗</span>
                 </a>
                 {s.careersUrl && (
                   <a href={s.careersUrl} target="_blank" rel="noreferrer" className="link">
-                    Careers ↗
+                    Careers <span aria-hidden>↗</span>
                   </a>
                 )}
               </span>
@@ -161,7 +198,7 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Mat
                 {[...new Set([...f.sources, ...s.sources])].map((u) => (
                   <li key={u}>
                     <a href={u} target="_blank" rel="noreferrer" className="break-all text-mute hover:text-fg">
-                      {host(u)} ↗
+                      {host(u)} <span aria-hidden>↗</span>
                     </a>
                   </li>
                 ))}
@@ -170,7 +207,7 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted }: { m: Mat
           </dl>
         </div>
 
-        <div className="sticky bottom-0 mt-8 border-t border-line bg-bg/90 px-6 py-4 backdrop-blur sm:px-8">
+        <div className="sticky bottom-0 mt-8 border-t border-line bg-bg/90 px-6 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-8">
           <Button variant="primary" className="h-10 w-full" onClick={onDraft}>
             {drafted ? 'Open draft' : 'Write email'}
           </Button>

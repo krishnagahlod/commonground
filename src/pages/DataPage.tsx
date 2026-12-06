@@ -15,7 +15,7 @@ export default function DataPage({ db }: { db: DB }) {
   return (
     <div>
       <PageHead n="05" kicker="The database" title="Sourced by hand, cited line by line.">
-        {db.startups.length} startups in India I would want to work at, and their {db.founders.length} founders. Every record links to the public page it came from. Built {new Date(db.builtAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}.
+        {db.startups.length} startups in India, picked as places a student engineer would want to work, and their {db.founders.length} founders. Every record links to the public page it came from. Built {new Date(db.builtAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}.
       </PageHead>
 
       <dl className="grid grid-cols-2 border-y border-line md:grid-cols-4 md:divide-x md:divide-line">
@@ -27,9 +27,9 @@ export default function DataPage({ db }: { db: DB }) {
             ['Addresses confirmed via Gravatar', gravatar],
           ] as const
         ).map(([k, v]) => (
-          <div key={k} className="py-5 md:[&:not(:first-child)]:pl-5">
-            <dd className="t-num text-4xl font-medium">{v}</dd>
+          <div key={k} className="flex flex-col-reverse py-5 md:[&:not(:first-child)]:pl-5">
             <dt className="label mt-1">{k}</dt>
+            <dd className="t-num text-4xl font-medium">{v}</dd>
           </div>
         ))}
       </dl>
@@ -37,7 +37,7 @@ export default function DataPage({ db }: { db: DB }) {
       <div className="mt-10 grid gap-10 md:grid-cols-2">
         <section>
           <h2 className="border-b border-fg pb-2.5 text-sm font-medium">Founder email confidence</h2>
-          <div className="mt-4 flex h-2.5 gap-0.5 overflow-hidden rounded-sm">
+          <div aria-hidden className="mt-4 flex h-2.5 gap-0.5 overflow-hidden rounded-sm">
             {(['published', 'pattern', 'guess', 'none'] as const).map((c) => (
               <div key={c} className={CONF_BAR[c]} style={{ width: `${((conf[c] ?? 0) / db.founders.length) * 100}%` }} />
             ))}
@@ -72,24 +72,26 @@ export default function DataPage({ db }: { db: DB }) {
       </div>
 
       <div className="mt-12 overflow-x-auto">
-        <table className="w-full min-w-[780px] text-left text-sm">
+        <table aria-label="Startups in the database" className="w-full min-w-[780px] text-left text-sm">
           <thead className="border-b border-fg text-xs text-mute">
             <tr>
-              <th className="w-10 py-2.5 font-normal">#</th>
-              <th className="py-2.5 font-normal">Startup</th>
-              <th className="py-2.5 font-normal">Sector</th>
-              <th className="py-2.5 font-normal">Stage</th>
-              <th className="py-2.5 font-normal">Founders</th>
-              <th className="py-2.5 font-normal">Mail</th>
+              <th scope="col" className="w-10 py-2.5 font-normal">#</th>
+              <th scope="col" className="py-2.5 font-normal">Startup</th>
+              <th scope="col" className="py-2.5 font-normal">Sector</th>
+              <th scope="col" className="py-2.5 font-normal">Stage</th>
+              <th scope="col" className="py-2.5 font-normal">Founders</th>
+              <th scope="col" className="py-2.5 font-normal">Mail</th>
             </tr>
           </thead>
           <tbody>
             {db.startups.map((s, i) => (
               <Fragment key={s.id}>
-                <tr onClick={() => setOpen(open === s.id ? null : s.id)} aria-expanded={open === s.id} className={cx('cursor-pointer border-b border-line transition-colors duration-150 hover:bg-surface', open === s.id && 'bg-surface')}>
+                <tr onClick={() => setOpen(open === s.id ? null : s.id)} className={cx('cursor-pointer border-b border-line transition-colors duration-150 hover:bg-surface', open === s.id && 'bg-surface')}>
                   <td className="t-num py-3 text-xs text-dim">{String(i + 1).padStart(2, '0')}</td>
                   <td className="py-3 pr-4">
-                    <p className="font-medium">{s.name}</p>
+                    <button onClick={(e) => (e.stopPropagation(), setOpen(open === s.id ? null : s.id))} aria-expanded={open === s.id} aria-controls={`why-${s.id}`} className="text-left font-medium hover:underline">
+                      {s.name}
+                    </button>
                     <p className="text-xs text-mute">{s.oneLiner}</p>
                   </td>
                   <td className="py-3 pr-4 text-mute">{s.sector}</td>
@@ -106,7 +108,7 @@ export default function DataPage({ db }: { db: DB }) {
                   </td>
                 </tr>
                 {open === s.id && (
-                  <tr className="border-b border-line bg-surface">
+                  <tr id={`why-${s.id}`} className="border-b border-line bg-surface">
                     <td />
                     <td colSpan={5} className="pb-4 pr-4 text-xs">
                       <p className="leading-relaxed">

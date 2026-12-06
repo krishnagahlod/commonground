@@ -8,12 +8,21 @@ import { MODEL, hasWebGPU, polish } from '../lib/llm'
 // shortcut: hard-coded; a real launch would flip this per user after Gmail OAuth + a daily cap.
 export const TEST_MODE = true
 
-export default function Emails({ profile, setProfile, matches, outreach, update, selected, setSelected }: { profile: Profile; setProfile: (p: Profile) => void; matches: Match[]; outreach: Record<string, Outreach>; update: (id: string, o: Partial<Outreach>) => void; selected: string | null; setSelected: (id: string) => void }) {
+export default function Emails({ profile, setProfile, matches, outreach, update, selected, setSelected }: { profile: Profile; setProfile: (p: Profile) => void; matches: Match[]; outreach: Record<string, Outreach>; update: (id: string, o: Partial<Outreach>, label?: string) => void; selected: string | null; setSelected: (id: string) => void }) {
   const queue = matches.filter((m) => outreach[m.founder.id])
   const m = queue.find((x) => x.founder.id === selected) ?? queue[0]
   const [ai, setAi] = useState<{ busy: boolean; status: string; warn?: string }>({ busy: false, status: '' })
 
-  if (!m) return <Empty title="No drafts yet">Pick people on the People page and press “Draft the top 10”.</Empty>
+  if (!m)
+    return (
+      <Empty title="No drafts yet">
+        Pick people on the{' '}
+        <a href="#people" className="link text-fg">
+          People page
+        </a>{' '}
+        and press “Draft the top 10”.
+      </Empty>
+    )
   const o = outreach[m.founder.id]
   const facts = compose(profile, m).facts
   const to = m.founder.emailStatus?.address ?? ''
@@ -26,7 +35,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
       const { text, invented } = await polish(o.body, (status, p) => setAi({ busy: true, status: `${status.slice(0, 80)} ${Math.round(p * 100)}%` }))
       if (invented.length) setAi({ busy: false, status: '', warn: `Rewrite rejected: it added ${invented.slice(0, 4).join(', ')}, which are not in your facts. Your draft is unchanged.` })
       else {
-        update(m.founder.id, { body: text })
+        update(m.founder.id, { body: text }, 'Polished by the local model')
         setAi({ busy: false, status: 'Polished. No new facts added.' })
       }
     } catch (e) {
@@ -37,7 +46,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   function send() {
     window.open(gmailLink(sendTo, testDraft), '_blank', 'noopener')
     const at = new Date().toISOString()
-    update(m.founder.id, { stage: 'sent', sentAt: at, history: [...o.history, { stage: 'sent', at }] })
+    update(m.founder.id, { stage: 'sent', sentAt: at, history: [...o.history, { stage: 'sent', at }] }, `Test sent to you. ${m.founder.name} moved to Sent`)
   }
 
   return (
@@ -47,7 +56,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
       </PageHead>
 
       <div className="grid gap-6 lg:grid-cols-[250px_1fr]">
-        <ol className="scroll-thin max-h-[72vh] overflow-y-auto border-t border-fg">
+        <ol aria-label="Drafts" className="scroll-thin max-h-48 overflow-y-auto border-t border-fg lg:max-h-[72vh]">
           {queue.map((x, i) => {
             const st = outreach[x.founder.id].stage
             return (
@@ -86,9 +95,13 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                 {!profile.email && (
                   <input
                     type="email"
-                    placeholder="your@email.com"
+                    name="email"
+                    autoComplete="email"
+                    spellCheck={false}
+                    placeholder="you@example.com…"
                     aria-label="Your email for test sends"
                     onBlur={(e) => setProfile({ ...profile, email: e.target.value.trim() })}
+                    onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()}
                     className="ml-1 h-6 rounded border border-line-strong bg-surface px-2 text-fg"
                   />
                 )}
@@ -97,24 +110,24 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
             )}
             <label className="flex items-center gap-3 border-b border-line px-5 py-3">
               <span className="w-14 text-sm text-mute">Subject</span>
-              <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 bg-transparent text-[15px] font-medium tracking-[-0.01em] outline-none" />
+              <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 rounded-sm bg-transparent text-[15px] font-medium tracking-[-0.01em] focus-visible:outline-offset-4" />
             </label>
             <textarea
               aria-label="Email body"
               value={o.body}
               onChange={(e) => update(m.founder.id, { body: e.target.value })}
               rows={15}
-              className="block w-full resize-y bg-transparent px-5 py-4 text-[15px] leading-relaxed outline-none"
+              className="block w-full resize-y bg-transparent px-5 py-4 text-[15px] leading-relaxed focus-visible:outline-offset-[-6px]"
             />
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3">
               <div className="flex flex-wrap items-center gap-1">
-                <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, compose(profile, m))}>
+                <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, compose(profile, m), 'Draft reset to the template')}>
                   Reset
                 </Button>
                 <Button variant="quiet" className="!px-2" onClick={runPolish} disabled={ai.busy || !hasWebGPU()} title={hasWebGPU() ? `Runs ${MODEL} in your browser` : 'Needs a browser with WebGPU (Chrome/Edge)'}>
                   Polish with local AI
                 </Button>
-                <span className="t-num ml-2 text-xs text-dim">{o.body.split(/\s+/).length} words</span>
+                <span className="t-num ml-2 text-xs text-dim">{o.body.trim().split(/\s+/).filter(Boolean).length} words</span>
               </div>
               <div className="flex items-center gap-4">
                 <a href={mailtoLink(sendTo, testDraft)} className="link text-xs text-mute">
@@ -125,7 +138,9 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                 </Button>
               </div>
             </div>
-            {(ai.status || ai.warn) && <p className={cx('border-t border-line px-5 py-2.5 text-xs', ai.warn ? 'text-warn' : 'text-mute')}>{ai.warn ?? ai.status}</p>}
+            <p aria-live="polite" className={cx('px-5 text-xs empty:hidden', (ai.status || ai.warn || !hasWebGPU()) && 'border-t border-line py-2.5', ai.warn ? 'text-warn' : 'text-mute')}>
+              {ai.warn ?? (ai.status || (!hasWebGPU() ? 'Local AI polish needs a browser with WebGPU (recent Chrome or Edge). The draft works without it.' : ''))}
+            </p>
           </div>
 
           <aside className="text-sm">

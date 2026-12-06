@@ -20,7 +20,7 @@ For a student looking at startups in India, three things differ from Mapped's ba
 
 | Step | What it does |
 | --- | --- |
-| Add your background | Upload a CV (PDF or text). It is parsed in the browser, and the extracted facts (education, companies, skills, sectors, year) are shown back for editing, plus four questions: sectors, cities, stage, and what you are asking for. |
+| Add your background | Upload a CV (PDF or text). It is parsed in the browser, section by section (Education, Experience, Skills, Projects), and the extracted facts (education, companies, skills, sectors, year) are shown back for editing, plus four questions: sectors, cities, stage, and what you are asking for. |
 | Find the right people | 108 founders of 56 Indian startups, ranked by a transparent score. Every row says *why* (for example "Both from IIT Bombay", "Fellow IITian", "AI: a sector you picked"). Filters by sector and by reachability. |
 | Profile view | Experience, education, expertise, the company (stage, funding, city, why work there), the reasons you match with their points, email confidence, and every source URL. |
 | Review and send | A short email built only from facts on record, with a "facts used" panel linking each claim to its source. Optional on-device AI polish that is rejected automatically if it invents anything. Sends open Gmail compose, in **test mode** (addressed to you). |
@@ -61,6 +61,18 @@ I ran the research as four parallel batches (AI-native; dev tools and SaaS; fint
 5. **Generate candidates** for each founder in the seven common formats (`first`, `first.last`, `firstlast`, `flast`, `first_last`, `firstl`, `last`).
 6. **Free existence check: Gravatar.** Gravatar serves a public avatar per address hash and returns 404 if none exists, so a hit proves a real, registered identity behind that exact address, over plain HTTPS. It is a light, legitimate signal (no login probing, no sending).
 7. **Assign confidence**, shown on every row and profile: **Published** (found on a page, with source) → **Pattern** (built from the domain's proven format, or confirmed by Gravatar) → **Guess** (`first@`, needs SMTP) → **No MX**.
+8. **Score reachability**, in the vocabulary of Reacher (`check-if-email-exists`), so the same labels carry over when SMTP verification is switched on. Each profile shows the label, a 0–100 score, the evidence behind it and up to three alternate formats to try if the address bounces:
+
+| Evidence | Label | Score |
+| --- | --- | --- |
+| Gravatar confirms the address exists | Safe | 90 (95 if also published) |
+| Published on the company's own domain | Safe | 85 |
+| Published on a personal site | Risky | 70 |
+| Built from a format proven at the domain | Risky | 50 + 5 per published example, max 70 |
+| Most common format only (`first@`) | Unknown | 30 |
+| Domain has no MX record | Invalid | 0 |
+
+The score is a rule, not a probability, and the rules live in one place (`src/lib/email.ts`). The pattern code itself (`scripts/patterns.mjs`) is shared by the offline verifier and the app, so the browser builds alternates exactly the way the pipeline does.
 
 **Results on the sample.** Run on all 108 founders on 6 December 2026, it cost ₹0 and took about 8 minutes (throttled):
 
@@ -109,12 +121,13 @@ The score is normalised to 0–100, and every point is shown in the profile ("+3
 
 **Keeping every email personal.** The opener changes with the strongest reason ("I'm a final-year student at IIT Bombay, where you studied too", "Fellow IITian here", "We both spent time at Google"). The middle names the specific thing the company builds. The ask is specific (a 15-minute call about an engineering internship, start immediately).
 
-**Where the AI fits.** "Polish with local AI" runs **Qwen2.5-1.5B-Instruct** in the browser through WebLLM and WebGPU, so there is no key, no server and no per-email cost. The prompt only allows rephrasing, and a deterministic guard (`inventedTerms()`) compares the rewrite to the draft and **rejects it if it adds any capitalised name or any number** that wasn't there ("interned at Google", "5,000 users"). This guard is covered by a unit test.
+**Where the AI fits.** "Polish with local AI" runs **Qwen2.5-1.5B-Instruct** in the browser through WebLLM and WebGPU, so there is no key, no server and no per-email cost. The prompt only allows rephrasing, and a deterministic guard (`inventedTerms()`) compares the rewrite to the draft and **rejects it if it adds anything that wasn't there**: a capitalised name, a number (years, ₹/$ amounts, percentages), a link or domain, a claim verb ("raised", "led", "interned", "built") or a quantity word ("thousands", "two lakh"). A rejected rewrite gets one deterministic retry (temperature 0), told exactly what it added; if that also invents something, the template draft stays. Unit tests cover each kind of invention, and also run the guard over the 20 top real drafts to prove it never rejects an honest rewrite. (Writing that test caught a real bug: the guard used to treat the "15" in "15-minute call" and the "27" in "IIT Bombay '27" as invented, which would have rejected almost every polish.)
 
 ## Tools and AI used
 
 - **Claude Code** was my main development tool, used agentically: it scaffolded the app, ran four parallel research agents (one per sector batch) that each returned structured, cited JSON, ran a dedicated agent to find published founder emails, and wrote the verification scripts. I reviewed the outputs, spot-checked the facts that drive the ranking (and caught a real error), and drove the UI in headless Chrome to check each screen.
 - **Open-source model:** Qwen2.5-1.5B-Instruct (q4f16) via **WebLLM**, running on the user's device.
+- **Open-source projects I learned from** (ideas re-implemented, no code copied): [open-resume](https://github.com/xitanggg/open-resume)'s PDF parser (group pdf.js text runs into lines by position, then detect section headings) for the CV reader; [Reacher](https://github.com/reacherhq/check-if-email-exists)'s reachability labels for email confidence; Vercel's [Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) (run as an agent skill) for an accessibility and interaction review, which led to keyboard-reachable rows, focus handling in the profile panel, real links for navigation, and a text-contrast fix to WCAG AA; Linear and the Karya CRM I built earlier for keyboard triage and undo toasts.
 - **Free tools and APIs:** pdf.js (in-browser CV parsing), Node's DNS resolver (MX), Gravatar's public avatar endpoint, Gmail compose links (sending without OAuth), Vercel's free tier (hosting), Google Fonts.
 - **Not used, on purpose:** paid APIs, API keys, LinkedIn scraping, data brokers.
 
@@ -158,7 +171,7 @@ src/data/db.json  ─── shipped with app ─────► │ Draft ─Gma
 - **Founder emails are the honest weak point.** Only 14 of 108 founders (13%) have any published address, 12 of them usable, and several are years old. Most addresses are therefore *Pattern* or *Guess* until the SMTP step runs, and the UI says so on every row instead of pretending.
 - **SMTP verification is designed, not run.** My network blocks port 25. The code path is a self-hosted Reacher, not something I wrote and couldn't test.
 - **108 founders, not 20,000.** I chose a smaller, fully cited dataset over a big scraped one, as the brief suggests. Stack data is thin (few companies publish it), so skill matching leans on tags and founder expertise.
-- **Rule-based CV extraction.** It is fast, free and explainable, and it is good at schools, skills and companies it knows. It misses unusual formats, which is why every fact is editable. An on-device model could do extraction too, but a 1 GB download before the first screen is the wrong trade.
+- **Rule-based CV extraction.** It is fast, free and explainable. It now reads schools only from the Education section and employers only from Experience, so a project "for IIT Delhi students" is not taken as your school. Two-column and heavily designed CVs can still confuse the section detection; then it falls back to reading the whole text, and every fact stays editable. An on-device model could do extraction too, but a 1 GB download before the first screen is the wrong trade.
 - **The local AI needs WebGPU** (recent Chrome or Edge) and a one-time ~1 GB download. The template draft works everywhere without it.
 - **No real sending or reply tracking.** Gmail compose links keep it keyless and safe. Real sending, scheduling and reply detection need Gmail OAuth and app verification, so I cut them deliberately for the assignment.
 - **State is per browser** (localStorage). There are no accounts yet, by design.
@@ -178,7 +191,9 @@ src/data/db.json  ─── shipped with app ─────► │ Draft ─Gma
 - Postgres (Supabase) as the source of truth, with `startups`, `people`, `facts(source_url, observed_at)` and `contacts(address, confidence, evidence, checked_at)`. **Every fact keeps its source and date**, so emails can cite only fresh facts.
 - Ingestion as small idempotent jobs (crawl, extract, verify, diff) on a queue, each re-runnable and rate-limited per domain.
 - Ranking moves from hand weights to a learned model only when there are enough replies to learn from. Until then, explainable weights are the right call.
-- Sending through the user's own Gmail or Outlook via OAuth, with daily caps, warm-up and unsubscribe-safe defaults. Reply detection uses the Gmail API's thread watch.
+- Sending through the user's own Gmail or Outlook via OAuth (Google Identity Services' token model works from a static site), with daily caps, warm-up and unsubscribe-safe defaults. Reply and bounce detection use the Gmail API's thread watch; a bounce adds the address to a suppression list and promotes the next alternate format.
+- Email verification as a small service: self-hosted Reacher on a VPS with port 25 open, writing the same safe / risky / unknown / invalid labels the UI already shows, and a vendor only for catch-all domains.
+- Data refresh as a scheduled GitHub Action: re-crawl company pages and press, diff, re-verify, and stamp every fact with a "last verified" date. Accounts and saved pipelines on Supabase, borrowing the deal-board, notes and task patterns of the MIT-licensed [Atomic CRM](https://github.com/marmelab/atomic-crm).
 - Privacy: the CV never leaves the device unless the user creates an account, and contact data is limited to business addresses with an opt-out page for founders.
 
 **Direction: if I were the product owner.** I would not compete on "AI writes emails"; that is a commodity. I would compete on **the quality and freshness of the graph** (who is reachable, who is hiring, who shares what with you) and on **reply rate** as the north-star metric. Start narrow: one campus (IIT Bombay), one segment (Seed to Series B Indian startups hiring engineers), measured weekly by replies per 100 sends. Grow campus by campus through ambassadors. That is distribution-first, which is how Proofr already thinks.

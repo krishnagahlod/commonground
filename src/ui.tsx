@@ -19,13 +19,14 @@ export function Button({ variant = 'ghost', className, ...p }: ButtonHTMLAttribu
 }
 
 /** Toggle chip. Selected = inverted ink, like the portfolio's active controls. */
-export function Chip({ on, children, onClick, title }: { on?: boolean; children: ReactNode; onClick?: () => void; title?: string }) {
+export function Chip({ on, children, onClick, title, remove }: { on?: boolean; children: ReactNode; onClick?: () => void; title?: string; remove?: string }) {
   const Tag = onClick ? 'button' : 'span'
   return (
     <Tag
-      title={title}
+      title={title ?? remove}
       onClick={onClick}
-      aria-pressed={onClick ? !!on : undefined}
+      aria-label={remove}
+      aria-pressed={onClick && !remove ? !!on : undefined}
       className={cx(
         'inline-flex h-7 items-center gap-1.5 rounded-full border px-3 text-[13px] transition-colors duration-200',
         on ? 'border-fg bg-fg text-bg' : 'border-line-strong text-mute',
@@ -86,7 +87,12 @@ export function EmailBadge({ status }: { status?: EmailStatus }) {
     <span title={status?.gravatar ? `${title}. Gravatar confirms the address exists.` : title} className={cx('inline-flex h-[22px] items-center gap-1.5 rounded-full px-2 text-xs font-medium', cls)}>
       <span className="size-1.5 rounded-full bg-current" />
       {label}
-      {status?.gravatar && <span aria-label="Gravatar confirmed">✓</span>}
+      {status?.gravatar && (
+        <>
+          <span aria-hidden>✓</span>
+          <span className="sr-only">, Gravatar confirmed</span>
+        </>
+      )}
     </span>
   )
 }

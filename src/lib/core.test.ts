@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import db from '../data/db.json'
 import type { DB, Founder, Startup } from '../types'
-import { extractProfile } from './extract'
+import { cvSections, extractProfile, runsToLines } from './extract'
 import { rankAll, rankOne } from './rank'
 import { compose, inventedTerms } from './compose'
 import { DEMO_PROFILE } from './store'
@@ -23,6 +23,19 @@ describe('extract', () => {
     expect(p.skills).not.toContain('Java')
     expect(p.interests).toContain('AI')
     expect(p.gradYear).toBe('2027')
+  })
+  it('reads schools from Education and employers from Experience only', () => {
+    const cv = `Asha Rao\nEDUCATION\nIIT Bombay, B.Tech, 2022 – 2026\nEXPERIENCE\nSoftware Intern, Google · May 2024 – Jul 2024\nPROJECTS\nPlacement portal for IIT Delhi students, 2023\nRazorpay payments integration for a college fest\nSKILLS\nReact, Python`
+    const p = extractProfile(cv, ['Razorpay', 'Google'])
+    expect(p.name).toBe('Asha Rao')
+    expect(p.schools).toEqual(['IIT Bombay'])
+    expect(p.companies).toEqual(['Google'])
+    expect(p.gradYear).toBe('2026')
+    expect(cvSections(cv).projects).toContain('IIT Delhi')
+  })
+  it('rebuilds lines from pdf.js runs, keeping two columns apart', () => {
+    const run = (s: string, x: number, y: number) => ({ s, x, y, w: s.length * 5 })
+    expect(runsToLines([run('Asha', 50, 700), run('Rao', 75, 700.5), run('SKILLS', 400, 700), run('EDUCATION', 50, 680)])).toEqual(['Asha Rao', 'SKILLS', 'EDUCATION'])
   })
   it('does not mistake "64 bits" for BITS Pilani', () => {
     expect(extractProfile('worked on 64 bits systems', []).schools).toEqual([])
@@ -57,6 +70,20 @@ describe('compose', () => {
   it('catches names and numbers an AI rewrite invents', () => {
     const draft = 'Hi Asha, I study at IIT Bombay and built golash.in. Would you be open to a call?'
     expect(inventedTerms(draft, 'Hi Asha, as an IIT Bombay student I built golash.in. Open to a quick call?')).toEqual([])
-    expect(inventedTerms(draft, 'Hi Asha, I study at IIT Bombay, interned at Google and built golash.in for 5000 users.')).toEqual(['Google', '5000'])
+    expect(inventedTerms(draft, 'Hi Asha, I study at IIT Bombay, interned at Google and built golash.in for 5000 users.')).toEqual(['Google', '5000', 'interned'])
+  })
+
+  it('also catches years, money, links, claim verbs and quantity words', () => {
+    const draft = 'Hi Asha, I built golash.in in 2025. Would you be open to a 15-minute call?'
+    expect(inventedTerms(draft, 'Hi Asha, in 2025 I built golash.in. Open to a 15-minute call?')).toEqual([])
+    expect(inventedTerms(draft, 'Hi Asha, I built golash.in in 2024 and raised ₹50 lakh. See acme.io. Open to a 15-minute call?')).toEqual(['2024', '₹50', 'acme.io', 'raised', 'lakh'])
+    expect(inventedTerms(draft, 'Hi Asha, I built golash.in for thousands of students. Open to a 15-minute call?')).toEqual(['thousands'])
+  })
+
+  it('never flags a real draft against itself', () => {
+    for (const m of rankAll(DEMO_PROFILE, D.founders, D.startups).slice(0, 20)) {
+      const d = compose(DEMO_PROFILE, m)
+      expect(inventedTerms(d.body, d.body)).toEqual([])
+    }
   })
 })

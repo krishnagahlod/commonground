@@ -26,6 +26,7 @@ export interface MailDomain {
   mx: boolean
   provider: string | null // Google Workspace, Microsoft 365, Zoho, ...
   pattern: string | null // e.g. "{first}" or "{first}.{last}", learned from a published address
+  evidence?: number // how many published named-person addresses at this domain the pattern was learned from
   checkedAt: string
 }
 

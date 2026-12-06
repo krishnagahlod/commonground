@@ -20,7 +20,7 @@ const db = {
   builtAt: new Date().toISOString(),
   startups: startups.map((s) => {
     const d = verified?.domains[s.id]
-    return { ...s, tags: s.tags ?? [], stack: s.stack ?? [], genericEmails: s.genericEmails ?? [], mail: d ? { mx: d.mx, provider: d.provider, pattern: d.pattern, checkedAt: verified.checkedAt } : undefined }
+    return { ...s, tags: s.tags ?? [], stack: s.stack ?? [], genericEmails: s.genericEmails ?? [], mail: d ? { mx: d.mx, provider: d.provider, pattern: d.pattern, evidence: d.patternEvidence, checkedAt: verified.checkedAt } : undefined }
   }),
   founders: founders.map((f) => ({
     ...f,
