@@ -1,0 +1,1226 @@
+{
+  "startups": [
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "domain": "sarvam.ai",
+      "oneLiner": "Full-stack sovereign generative AI: Indic LLMs, speech models and enterprise agents.",
+      "sector": "AI",
+      "tags": [
+        "LLMs",
+        "Indic languages",
+        "Speech AI",
+        "Enterprise AI"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Series B",
+      "fundingNote": "$234M first close of Series B at $1.5B valuation (2026); $41M Series A led by Lightspeed (2023)",
+      "teamSize": null,
+      "stack": [
+        "Python",
+        "REST API"
+      ],
+      "careersUrl": "https://www.sarvam.ai/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Builds foundation models for Indian languages with a strong research culture and a public Python SDK and API.",
+      "sources": [
+        "https://www.sarvam.ai",
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://yourstory.com/2023/12/funding-sarvam-ai-41-million-series-a-lightspeed"
+      ]
+    },
+    {
+      "id": "smallest-ai",
+      "name": "Smallest.ai",
+      "website": "https://smallest.ai",
+      "domain": "smallest.ai",
+      "oneLiner": "Enterprise voice AI: text-to-speech, speech-to-text and voice agents.",
+      "sector": "AI",
+      "tags": [
+        "Voice AI",
+        "TTS",
+        "Speech-to-text",
+        "Voice agents"
+      ],
+      "city": "San Francisco / Bengaluru",
+      "founded": 2023,
+      "stage": "Series A",
+      "fundingNote": "$13M Series A led by Seligman (2026); $8M seed led by Sierra Ventures (2025)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://smallest.ai/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Small team shipping its own speech models and a developer API, founded by IIT Guwahati engineers.",
+      "sources": [
+        "https://smallest.ai",
+        "https://laffaz.com/smallest-ai-series-a-seligman-ventures/",
+        "https://www.marcamoney.com/smallest-ai-8-million-in-seed-funding-led-by-sierra-ventures/"
+      ]
+    },
+    {
+      "id": "composio",
+      "name": "Composio",
+      "website": "https://composio.dev",
+      "domain": "composio.dev",
+      "oneLiner": "Integration and authentication layer that gives AI agents access to business apps.",
+      "sector": "Dev tools",
+      "tags": [
+        "AI agents",
+        "MCP",
+        "Integrations",
+        "Developer platform"
+      ],
+      "city": "San Francisco / Bengaluru",
+      "founded": 2023,
+      "stage": "Series A",
+      "fundingNote": "$25M Series A led by Lightspeed (2025); $4M seed",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": null,
+      "genericEmails": [],
+      "whyWorkHere": "Developer-first agent infrastructure from two IIT Bombay alumni, a YC W24 company with heavy SDK and MCP focus.",
+      "sources": [
+        "https://composio.dev",
+        "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+        "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1"
+      ]
+    },
+    {
+      "id": "bolna",
+      "name": "Bolna",
+      "website": "https://www.bolna.ai",
+      "domain": "bolna.ai",
+      "oneLiner": "Voice AI platform to build multilingual phone agents for Indian enterprises.",
+      "sector": "AI",
+      "tags": [
+        "Voice AI",
+        "Multilingual",
+        "Voice agents",
+        "Telephony"
+      ],
+      "city": "Bengaluru",
+      "founded": 2024,
+      "stage": "Seed",
+      "fundingNote": "$6.3M seed led by General Catalyst (2026)",
+      "teamSize": "21",
+      "stack": [
+        "Python"
+      ],
+      "careersUrl": "https://jobs.ashbyhq.com/bolna",
+      "genericEmails": [],
+      "whyWorkHere": "Early YC F25 team in Bengaluru building voice-agent infrastructure with real enterprise customers.",
+      "sources": [
+        "https://www.bolna.ai",
+        "https://www.ycombinator.com/companies/bolna-ai",
+        "https://www.bolna.ai/newsroom/bolna-bags-63-million-seed-funding-led-by-general-catalyst-to-build-indias-voice-ai-platform"
+      ]
+    },
+    {
+      "id": "emergent",
+      "name": "Emergent",
+      "website": "https://emergent.sh",
+      "domain": "emergent.sh",
+      "oneLiner": "AI platform that turns plain-language prompts into working apps.",
+      "sector": "AI",
+      "tags": [
+        "Vibe coding",
+        "Agents",
+        "App builder",
+        "Consumer"
+      ],
+      "city": "San Francisco / Bengaluru",
+      "founded": 2024,
+      "stage": "Series C+",
+      "fundingNote": "$130M Series C at $1.5B valuation (2026)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://emergent.sh/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Fast-growing YC S24 company with open roles in Bangalore, building agentic software creation.",
+      "sources": [
+        "https://emergent.sh",
+        "https://ycombinator.com/companies/emergent",
+        "https://yourstory.com/2026/07/ai-startup-emergent-unicorn-130-million-series-c-funding"
+      ]
+    },
+    {
+      "id": "gnani-ai",
+      "name": "Gnani.ai",
+      "website": "https://www.gnani.ai",
+      "domain": "gnani.ai",
+      "oneLiner": "Voice-first agentic AI and in-house speech models for enterprises.",
+      "sector": "AI",
+      "tags": [
+        "Voice AI",
+        "Speech models",
+        "Indic languages",
+        "Enterprise"
+      ],
+      "city": "Bengaluru",
+      "founded": 2016,
+      "stage": "Series B",
+      "fundingNote": "$10M first tranche of Series B led by Aavishkaar Capital (2026)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://www.gnani.ai/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Builds its own speech and language models in Bengaluru and serves 200+ enterprise customers.",
+      "sources": [
+        "https://www.gnani.ai",
+        "https://www.deccanherald.com/amp/story/india/karnataka/bengaluru/bengaluru-based-voice-first-agentic-ai-startup-gnaniai-raises-10-million-3950735",
+        "https://cxotoday.com/media-coverage/gnani-ai-secures-usd-10-million-in-first-tranche-of-series-b-funding-led-by-aavishkaar-capital/"
+      ]
+    },
+    {
+      "id": "atomicwork",
+      "name": "Atomicwork",
+      "website": "https://www.atomicwork.com",
+      "domain": "atomicwork.com",
+      "oneLiner": "Agentic AI service management for enterprise IT and employee support.",
+      "sector": "SaaS",
+      "tags": [
+        "Enterprise AI",
+        "ITSM",
+        "AI agents",
+        "B2B SaaS"
+      ],
+      "city": "Bengaluru / San Francisco",
+      "founded": 2022,
+      "stage": "Series A",
+      "fundingNote": "$25M Series A led by Khosla Ventures and Z47 (2025)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://www.atomicwork.com/company/careers#open-positions",
+      "genericEmails": [],
+      "whyWorkHere": "Run by Freshworks and Nutanix veterans, building AI-native workplace software with a Bengaluru office.",
+      "sources": [
+        "https://www.atomicwork.com/company/about",
+        "https://yourstory.com/2025/01/atomicwork-raises-25m-in-series-a-funding-led-by-khosla-ventures"
+      ]
+    },
+    {
+      "id": "dashtoon",
+      "name": "Dashtoon (Dashverse)",
+      "website": "https://www.dashtoon.com",
+      "domain": "dashtoon.com",
+      "oneLiner": "AI-assisted comics platform with a reading app and creation studio.",
+      "sector": "Media",
+      "tags": [
+        "Comics",
+        "Generative AI",
+        "Creator tools",
+        "Consumer"
+      ],
+      "city": null,
+      "founded": 2022,
+      "stage": "Series A",
+      "fundingNote": "$13M Series A led by Peak XV Partners (2025)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://www.dashtoon.com/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Consumer storytelling product with a generative-AI creation studio, founded by Pocket FM alumni.",
+      "sources": [
+        "https://www.dashtoon.com",
+        "https://www.infomance.com/funding/dashtoon-nears-10-12-million-funding-round-led-by-matrix-and-stellaris/",
+        "https://saasboomi.org/saas/ai/dashtoon-trillion-dollar-entertainment-market/"
+      ]
+    },
+    {
+      "id": "neysa",
+      "name": "Neysa",
+      "website": "https://neysa.ai",
+      "domain": "neysa.ai",
+      "oneLiner": "GPU-led AI cloud and infrastructure for enterprises and startups.",
+      "sector": "AI",
+      "tags": [
+        "AI cloud",
+        "GPUs",
+        "Infrastructure"
+      ],
+      "city": "Mumbai",
+      "founded": 2023,
+      "stage": "Series C+",
+      "fundingNote": "$1.2B Blackstone-led raise at about $1.4B valuation (2026)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://neysa.ai/careers/",
+      "genericEmails": [],
+      "whyWorkHere": "Well-funded AI infrastructure company building GPU capacity in India.",
+      "sources": [
+        "https://neysa.ai",
+        "https://inc42.com/buzz/cci-clears-blackstones-investment-in-ai-cloud-startup-neysa/",
+        "https://startupfeed.in/neysa-becomes-indias-2nd-unicorn-of-2026-1-2-billion-blackstone-led-ai-infrastructure-raise/"
+      ]
+    },
+    {
+      "id": "corover",
+      "name": "CoRover",
+      "website": "https://corover.ai",
+      "domain": "corover.ai",
+      "oneLiner": "BharatGPT conversational AI and chatbots for enterprises and government.",
+      "sector": "AI",
+      "tags": [
+        "Conversational AI",
+        "LLMs",
+        "Chatbots",
+        "Indic languages"
+      ],
+      "city": "Bengaluru",
+      "founded": 2016,
+      "stage": "Series A",
+      "fundingNote": "$4M Series A led by Venture Catalysts (2024); HDFC Bank invested (2025)",
+      "teamSize": null,
+      "stack": [],
+      "careersUrl": "https://corover.ai/company/careers",
+      "genericEmails": [
+        {
+          "address": "chat@CoRover.ai",
+          "source": "https://corover.ai"
+        }
+      ],
+      "whyWorkHere": "Long-running Bengaluru conversational-AI company behind BharatGPT, profitable per its CEO.",
+      "sources": [
+        "https://corover.ai",
+        "https://inc42.com/buzz/bharatgpt-maker-corover-raises-4-mn-to-bolster-its-genai-ops/"
+      ]
+    },
+    {
+      "id": "truefoundry",
+      "name": "TrueFoundry",
+      "website": "https://www.truefoundry.com",
+      "domain": "truefoundry.com",
+      "oneLiner": "Enterprise platform to deploy and govern ML models, LLMs and AI agents.",
+      "sector": "Dev tools",
+      "tags": [
+        "MLOps",
+        "LLM gateway",
+        "Kubernetes",
+        "AI infrastructure"
+      ],
+      "city": "San Francisco / Bengaluru",
+      "founded": 2021,
+      "stage": "Series A",
+      "fundingNote": "$19M Series A led by Intel Capital (2025)",
+      "teamSize": null,
+      "stack": [
+        "Kubernetes",
+        "PyTorch",
+        "OpenTelemetry",
+        "Terraform"
+      ],
+      "careersUrl": "https://www.truefoundry.com/careers",
+      "genericEmails": [],
+      "whyWorkHere": "Open-source-minded AI infra company with a Bengaluru office, run by IIT Kharagpur alumni formerly at Meta.",
+      "sources": [
+        "https://www.truefoundry.com",
+        "https://inc42.com/buzz/truefoundry-bags-19-mn-to-build-a-universal-ai-platform/",
+        "https://techcrunch.com/2025/02/06/intel-capital-fuels-truefoundrys-19m-funding-to-help-boost-ai-deployments-at-scale/"
+      ]
+    }
+  ],
+  "founders": [
+    {
+      "id": "vivek-raghavan",
+      "startupId": "sarvam-ai",
+      "name": "Vivek Raghavan",
+      "role": "Co-founder",
+      "education": [
+        {
+          "school": "IIT Delhi",
+          "degree": "B.Tech, Electrical Engineering",
+          "year": null
+        },
+        {
+          "school": "Carnegie Mellon University",
+          "degree": "PhD (pursued), Electrical and Computer Engineering",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "EkStep Foundation",
+          "role": "Chief AI Evangelist"
+        },
+        {
+          "company": "UIDAI (Aadhaar)",
+          "role": "Volunteer architect, biometrics"
+        }
+      ],
+      "expertise": [
+        "Indic AI",
+        "biometrics",
+        "foundation models"
+      ],
+      "location": "Bengaluru",
+      "bio": "Co-founded Sarvam AI in 2023; previously Chief AI Evangelist at EkStep and a long-time Aadhaar/UIDAI volunteer.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10"
+      ]
+    },
+    {
+      "id": "pratyush-kumar",
+      "startupId": "sarvam-ai",
+      "name": "Pratyush Kumar",
+      "role": "Co-founder",
+      "education": [
+        {
+          "school": "IIT Bombay",
+          "degree": "Dual degree, Electrical Engineering",
+          "year": 2009
+        },
+        {
+          "school": "ETH Zurich",
+          "degree": "PhD, Computer Engineering",
+          "year": 2014
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Microsoft Research",
+          "role": "Researcher"
+        },
+        {
+          "company": "IBM Research",
+          "role": "Researcher"
+        },
+        {
+          "company": "AI4Bharat",
+          "role": "Co-founder"
+        }
+      ],
+      "expertise": [
+        "Indic NLP",
+        "speech AI",
+        "systems"
+      ],
+      "location": "Bengaluru",
+      "bio": "Co-founder of Sarvam AI and AI4Bharat; adjunct faculty at IIT Madras and former researcher at Microsoft and IBM.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10",
+        "https://x.com/mumbai_tech_/status/1887730157919617528",
+        "https://www.crunchbase.com/person/pratyush-kumar-8587"
+      ]
+    },
+    {
+      "id": "sudarshan-kamath",
+      "startupId": "smallest-ai",
+      "name": "Sudarshan Kamath",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "IIT Guwahati",
+          "degree": "B.Tech, Mechanical Engineering",
+          "year": null
+        },
+        {
+          "school": "UC San Diego",
+          "degree": "Master of Science, Data Science",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Bosch",
+          "role": "Autonomous vehicle AI"
+        },
+        {
+          "company": "Vakilsearch",
+          "role": "Product lead"
+        }
+      ],
+      "expertise": [
+        "speech AI",
+        "product",
+        "deep learning"
+      ],
+      "location": null,
+      "bio": "Founded Smallest.ai in 2023 after working on AI perception at Bosch.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://smallest.ai/author/sudarshan-kamath",
+        "https://x.com/3one4Capital/status/2085310034431680651"
+      ]
+    },
+    {
+      "id": "akshat-mandloi",
+      "startupId": "smallest-ai",
+      "name": "Akshat Mandloi",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "IIT Guwahati",
+          "degree": "B.Tech, Mechanical Engineering",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Bosch",
+          "role": "AI perception, Level 3 autonomous driving"
+        }
+      ],
+      "expertise": [
+        "speech models",
+        "computer vision",
+        "ML engineering"
+      ],
+      "location": null,
+      "bio": "Leads research and engineering of the Smallest.ai voice models.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://smallest.ai/author/akshat-mandloi",
+        "https://x.com/3one4Capital/status/2085310034431680651"
+      ]
+    },
+    {
+      "id": "soham-ganatra",
+      "startupId": "composio",
+      "name": "Soham Ganatra",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "IIT Bombay",
+          "degree": "B.Tech, Computer Science",
+          "year": 2017
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Bureau",
+          "role": "Founding engineer"
+        },
+        {
+          "company": "Cogno AI",
+          "role": "Co-founder"
+        }
+      ],
+      "expertise": [
+        "AI agents",
+        "developer platforms"
+      ],
+      "location": null,
+      "bio": "CEO of Composio; IIT Bombay CS graduate named to Forbes India 30 Under 30 2026.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://yespress.io/soham-ganatra",
+        "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1"
+      ]
+    },
+    {
+      "id": "karan-vaidya",
+      "startupId": "composio",
+      "name": "Karan Vaidya",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "IIT Bombay",
+          "degree": "B.Tech, Computer Science",
+          "year": 2017
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Rubrik",
+          "role": "Software Engineer"
+        },
+        {
+          "company": "Nirvana Insurance",
+          "role": "Early engineer (second hire)"
+        }
+      ],
+      "expertise": [
+        "AI agents",
+        "backend engineering"
+      ],
+      "location": null,
+      "bio": "CTO of Composio; roommate and olympiad-camp friend of co-founder Soham Ganatra.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://ai.engineer/speakers/karan-vaidya",
+        "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1"
+      ]
+    },
+    {
+      "id": "maitreya-wagh",
+      "startupId": "bolna",
+      "name": "Maitreya Wagh",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "IIT Delhi",
+          "degree": "B.Tech",
+          "year": 2020
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Bain & Company",
+          "role": "Associate Consultant"
+        },
+        {
+          "company": "Probo",
+          "role": "Entrepreneur in Residence, Founder Office"
+        }
+      ],
+      "expertise": [
+        "voice AI",
+        "strategy",
+        "go-to-market"
+      ],
+      "location": "Bengaluru",
+      "bio": "CEO of Bolna (YC F25), previously a consultant at Bain and at Probo.",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/maitreya-wagh/",
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.ycombinator.com/companies/bolna-ai",
+        "https://www.daalchini.co.in/blog/story-of-bolna-ai"
+      ]
+    },
+    {
+      "id": "prateek-sachan",
+      "startupId": "bolna",
+      "name": "Prateek Sachan",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "IIT Delhi",
+          "degree": "B.Tech",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Zomato",
+          "role": "Engineer"
+        },
+        {
+          "company": "Tata 1mg",
+          "role": "Engineer"
+        },
+        {
+          "company": "BrowserStack",
+          "role": "Engineer"
+        },
+        {
+          "company": "Atlassian",
+          "role": "Engineer"
+        }
+      ],
+      "expertise": [
+        "voice APIs",
+        "backend",
+        "distributed systems"
+      ],
+      "location": "Bengaluru",
+      "bio": "CTO of Bolna, building voice API infrastructure for India.",
+      "links": {
+        "linkedin": null,
+        "twitter": "https://x.com/xan_ps",
+        "website": null,
+        "github": "https://github.com/prateeksachan"
+      },
+      "email": null,
+      "sources": [
+        "https://www.ycombinator.com/companies/bolna-ai",
+        "https://github.com/prateeksachan"
+      ]
+    },
+    {
+      "id": "mukund-jha",
+      "startupId": "emergent",
+      "name": "Mukund Jha",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "Columbia University",
+          "degree": "Engineering degree",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Dunzo",
+          "role": "Co-founder & CTO"
+        },
+        {
+          "company": "Google",
+          "role": "Engineer"
+        }
+      ],
+      "expertise": [
+        "consumer tech",
+        "engineering leadership",
+        "AI apps"
+      ],
+      "location": "Bengaluru / San Francisco",
+      "bio": "Twin brother of Madhav Jha; previously co-founder and CTO of Dunzo.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://ycombinator.com/companies/emergent",
+        "https://www.ycombinator.com/founders/1994851-mukund-jha"
+      ]
+    },
+    {
+      "id": "madhav-jha",
+      "startupId": "emergent",
+      "name": "Madhav Jha",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "Penn State University",
+          "degree": "PhD, Theoretical Computer Science",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Sandia National Labs",
+          "role": "von Neumann postdoctoral fellow"
+        },
+        {
+          "company": "Amazon",
+          "role": "Research team for SageMaker"
+        }
+      ],
+      "expertise": [
+        "machine learning",
+        "theoretical CS"
+      ],
+      "location": null,
+      "bio": "CTO of Emergent; earlier part of the research team that built Amazon SageMaker.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://ycombinator.com/companies/emergent",
+        "https://www.ycombinator.com/founders/529149-madhav-jha"
+      ]
+    },
+    {
+      "id": "ganesh-gopalan",
+      "startupId": "gnani-ai",
+      "name": "Ganesh Gopalan",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "Indian School of Business",
+          "degree": "MBA, Marketing and Technology",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Texas Instruments",
+          "role": "Technology and marketing roles"
+        },
+        {
+          "company": "IBM",
+          "role": "Technology and marketing roles"
+        },
+        {
+          "company": "Sapient",
+          "role": "Technology and marketing roles"
+        }
+      ],
+      "expertise": [
+        "voice AI",
+        "enterprise sales",
+        "product"
+      ],
+      "location": "Bengaluru",
+      "bio": "Co-founded Gnani.ai in 2016 after two decades in tech and marketing roles.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.crunchbase.com/person/ganesh-gopalan",
+        "https://www.deccanherald.com/amp/story/india/karnataka/bengaluru/bengaluru-based-voice-first-agentic-ai-startup-gnaniai-raises-10-million-3950735"
+      ]
+    },
+    {
+      "id": "ananth-nagaraj",
+      "startupId": "gnani-ai",
+      "name": "Ananth Nagaraj",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "Visvesvaraya Technological University",
+          "degree": "BE, Electronics and Communication",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Texas Instruments",
+          "role": "Signal processing and 4G team lead"
+        },
+        {
+          "company": "Kyocera",
+          "role": "Engineer"
+        },
+        {
+          "company": "Aricent",
+          "role": "Engineer"
+        }
+      ],
+      "expertise": [
+        "signal processing",
+        "speech models"
+      ],
+      "location": "Bengaluru",
+      "bio": "CTO of Gnani.ai; previously led signal-processing and 4G teams.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.crunchbase.com/person/ananth-nagaraj",
+        "https://theorg.com/org/gnani-ai/org-chart/ananth-nagaraj"
+      ]
+    },
+    {
+      "id": "vijay-rayapati",
+      "startupId": "atomicwork",
+      "name": "Vijay Rayapati",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "Osmania University",
+          "degree": "BE, Computer Science",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Nutanix",
+          "role": "VP and GM (Xi Beam)"
+        },
+        {
+          "company": "Minjar",
+          "role": "Founder"
+        }
+      ],
+      "expertise": [
+        "cloud",
+        "enterprise SaaS"
+      ],
+      "location": null,
+      "bio": "Founded Minjar (acquired by Nutanix in 2018) before starting Atomicwork in 2022.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.atomicwork.com/company/about",
+        "https://yourstory.com/2025/01/atomicwork-raises-25m-in-series-a-funding-led-by-khosla-ventures"
+      ]
+    },
+    {
+      "id": "kiran-darisi",
+      "startupId": "atomicwork",
+      "name": "Kiran Darisi",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "pastCompanies": [
+        {
+          "company": "Freshworks",
+          "role": "Founding team"
+        }
+      ],
+      "expertise": [
+        "SaaS engineering",
+        "platform"
+      ],
+      "location": null,
+      "bio": "CTO of Atomicwork and part of the Freshworks founding team.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.atomicwork.com/company/about"
+      ]
+    },
+    {
+      "id": "sanidhya-narain",
+      "startupId": "dashtoon",
+      "name": "Sanidhya Narain",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "Rajiv Gandhi Institute of Petroleum Technology",
+          "degree": "B.Tech, Chemical Engineering",
+          "year": 2012
+        },
+        {
+          "school": "FMS Delhi",
+          "degree": "MBA, Marketing and Strategy",
+          "year": 2016
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Pocket FM",
+          "role": "Founding member"
+        }
+      ],
+      "expertise": [
+        "consumer media",
+        "growth"
+      ],
+      "location": null,
+      "bio": "CEO of Dashtoon/Dashverse and an early Pocket FM team member.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://yespress.io/sanidhya-narain",
+        "https://www.crunchbase.com/person/sanidhya-narain"
+      ]
+    },
+    {
+      "id": "lalith-gudipati",
+      "startupId": "dashtoon",
+      "name": "Lalith Gudipati",
+      "role": "Co-founder & COO",
+      "education": [
+        {
+          "school": "BITS Pilani",
+          "degree": "Chemical Engineering",
+          "year": 2015
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Pocket FM",
+          "role": "Head of Growth"
+        },
+        {
+          "company": "Flipkart",
+          "role": "Analytics"
+        }
+      ],
+      "expertise": [
+        "growth",
+        "operations"
+      ],
+      "location": null,
+      "bio": "COO of Dashtoon; previously Head of Growth at Pocket FM.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://yespress.io/lalith-gudipati"
+      ]
+    },
+    {
+      "id": "sharad-sanghi",
+      "startupId": "neysa",
+      "name": "Sharad Sanghi",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "pastCompanies": [
+        {
+          "company": "NTT",
+          "role": "Chairman, global data centers and cloud business (India)"
+        },
+        {
+          "company": "Netmagic Solutions",
+          "role": "Founder"
+        }
+      ],
+      "expertise": [
+        "data centers",
+        "cloud infrastructure"
+      ],
+      "location": "Mumbai",
+      "bio": "Founded Netmagic (acquired by NTT) before co-founding Neysa.",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/sharadsanghi/",
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://neysa.ai",
+        "https://inc42.com/buzz/cci-clears-blackstones-investment-in-ai-cloud-startup-neysa/"
+      ]
+    },
+    {
+      "id": "anindya-das",
+      "startupId": "neysa",
+      "name": "Anindya Das",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "pastCompanies": [
+        {
+          "company": "Netmagic",
+          "role": "Infrastructure leadership"
+        },
+        {
+          "company": "NTT",
+          "role": "Infrastructure leadership"
+        }
+      ],
+      "expertise": [
+        "networking",
+        "storage",
+        "infrastructure"
+      ],
+      "location": null,
+      "bio": "Infrastructure specialist with 25+ years of experience; CTO of Neysa.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://neysa.ai"
+      ]
+    },
+    {
+      "id": "ankush-sabharwal",
+      "startupId": "corover",
+      "name": "Ankush Sabharwal",
+      "role": "Founder & CEO",
+      "education": [
+        {
+          "school": "BITS Pilani",
+          "degree": "MS, Software Engineering",
+          "year": null
+        },
+        {
+          "school": "ICFAI",
+          "degree": "MBA",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Wipro",
+          "role": "Software Engineer"
+        }
+      ],
+      "expertise": [
+        "conversational AI",
+        "LLMs"
+      ],
+      "location": "Bengaluru",
+      "bio": "Founded CoRover and leads BharatGPT; bootstrapped the company at first.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.crunchbase.com/person/ankush-sabharwal",
+        "https://www.sramanamitra.com/2023/08/30/bootstrapping-an-ai-chatbot-startup-with-a-paycheck-ankush-sabharwal-ceo-of-corover-part-1/"
+      ]
+    },
+    {
+      "id": "nikunj-bajaj",
+      "startupId": "truefoundry",
+      "name": "Nikunj Bajaj",
+      "role": "Co-founder & CEO",
+      "education": [
+        {
+          "school": "IIT Kharagpur",
+          "degree": "B.Tech, Electrical and Electronics Engineering",
+          "year": 2013
+        },
+        {
+          "school": "UC Berkeley",
+          "degree": "Master of Science, Computer Science",
+          "year": null
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Meta",
+          "role": "Machine Learning Tech Lead"
+        },
+        {
+          "company": "EntHire",
+          "role": "Co-founder"
+        }
+      ],
+      "expertise": [
+        "MLOps",
+        "ML infrastructure"
+      ],
+      "location": null,
+      "bio": "CEO of TrueFoundry; ex-Meta ML lead and EntHire co-founder.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://yespress.io/nikunj-bajaj",
+        "https://www.iitkgpalumnifoundation.in/newsroom/news/Abhishek-Choudhary-BTech2009-13CSE-Anuraag-Gupta-BTech2009-13EE-Nikunj-Bajaj-BTech2009-13EEE-Lead-TrueFoundry-to-19M-Series-A-for-AI-Revolution.dz"
+      ]
+    },
+    {
+      "id": "abhishek-choudhary",
+      "startupId": "truefoundry",
+      "name": "Abhishek Choudhary",
+      "role": "Co-founder & CTO",
+      "education": [
+        {
+          "school": "IIT Kharagpur",
+          "degree": "B.Tech, Computer Science and Engineering",
+          "year": 2013
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "Meta",
+          "role": "Engineer"
+        },
+        {
+          "company": "EntHire",
+          "role": "Co-founder"
+        }
+      ],
+      "expertise": [
+        "ML infrastructure",
+        "backend"
+      ],
+      "location": null,
+      "bio": "CTO of TrueFoundry and IIT Kharagpur batchmate of co-founders.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.iitkgpalumnifoundation.in/newsroom/news/Abhishek-Choudhary-BTech2009-13CSE-Anuraag-Gupta-BTech2009-13EE-Nikunj-Bajaj-BTech2009-13EEE-Lead-TrueFoundry-to-19M-Series-A-for-AI-Revolution.dz",
+        "https://inc42.com/buzz/truefoundry-bags-19-mn-to-build-a-universal-ai-platform/"
+      ]
+    },
+    {
+      "id": "anuraag-gutgutia",
+      "startupId": "truefoundry",
+      "name": "Anuraag Gutgutia",
+      "role": "Co-founder & COO",
+      "education": [
+        {
+          "school": "IIT Kharagpur",
+          "degree": "B.Tech, Electrical Engineering",
+          "year": 2013
+        }
+      ],
+      "pastCompanies": [
+        {
+          "company": "EntHire",
+          "role": "Co-founder"
+        }
+      ],
+      "expertise": [
+        "operations",
+        "go-to-market"
+      ],
+      "location": null,
+      "bio": "COO of TrueFoundry; previously co-founded EntHire.",
+      "links": {
+        "linkedin": null,
+        "twitter": null,
+        "website": null,
+        "github": null
+      },
+      "email": null,
+      "sources": [
+        "https://www.iitkgpalumnifoundation.in/newsroom/news/Abhishek-Choudhary-BTech2009-13CSE-Anuraag-Gupta-BTech2009-13EE-Nikunj-Bajaj-BTech2009-13EEE-Lead-TrueFoundry-to-19M-Series-A-for-AI-Revolution.dz",
+        "https://inc42.com/buzz/truefoundry-bags-19-mn-to-build-a-universal-ai-platform/"
+      ]
+    }
+  ]
+}

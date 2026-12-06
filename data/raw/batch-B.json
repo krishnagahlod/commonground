@@ -1,0 +1,1442 @@
+{
+ "startups": [
+  {
+   "id": "hasura",
+   "name": "Hasura",
+   "website": "https://hasura.io",
+   "domain": "hasura.io",
+   "oneLiner": "Instant GraphQL APIs on data; now building PromptQL for AI data access",
+   "sector": "Dev tools",
+   "tags": [
+    "GraphQL",
+    "APIs",
+    "Databases",
+    "AI"
+   ],
+   "city": "Bengaluru",
+   "founded": 2017,
+   "stage": "Series C+",
+   "fundingNote": "$100M Series C led by Greenoaks at $1B valuation (2022)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Open-source infra used widely by developers, with a founder-led engineering culture and a pivot into AI data tooling.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20220222005420/en/Hasura-Announces-%24100M-in-Series-C-Funding-at-a-%241B-Valuation-to-Make-GraphQL-Available-to-Everyone",
+    "https://promptql.io/about"
+   ]
+  },
+  {
+   "id": "appsmith",
+   "name": "Appsmith",
+   "website": "https://www.appsmith.com",
+   "domain": "appsmith.com",
+   "oneLiner": "Open-source low-code platform for building internal tools",
+   "sector": "Dev tools",
+   "tags": [
+    "Low-code",
+    "Open source",
+    "Internal tools",
+    "Developer tools"
+   ],
+   "city": "Bengaluru",
+   "founded": 2019,
+   "stage": "Series B",
+   "fundingNote": "$41M Series B led by Insight Partners (2022)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.appsmith.com/careers",
+   "genericEmails": [
+    {
+     "address": "sales@appsmith.com",
+     "source": "https://www.appsmith.com/about"
+    }
+   ],
+   "whyWorkHere": "Large open-source community and a remote-first product; careers page currently lists no open roles, so a talent-network note may be the route in.",
+   "sources": [
+    "https://www.appsmith.com/about",
+    "https://startupstorymedia.com/insights-appsmith-secures-41-million-in-the-series-b-funding-round-led-by-insight-partners/"
+   ]
+  },
+  {
+   "id": "tooljet",
+   "name": "ToolJet",
+   "website": "https://tooljet.com",
+   "domain": "tooljet.com",
+   "oneLiner": "Open-source low-code platform to build internal tools and apps",
+   "sector": "Dev tools",
+   "tags": [
+    "Low-code",
+    "Open source",
+    "Internal tools",
+    "AI"
+   ],
+   "city": "Bengaluru",
+   "founded": 2021,
+   "stage": "Seed",
+   "fundingNote": "$4.6M pre-Series A led by Nexus Venture Partners (2023); M12 and GitHub later invested",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://wellfound.com/company/tooljet/jobs",
+   "genericEmails": [
+    {
+     "address": "hello@tooljet.com",
+     "source": "https://tooljet.com/about"
+    },
+    {
+     "address": "support@tooljet.com",
+     "source": "https://tooljet.com/about"
+    }
+   ],
+   "whyWorkHere": "Small, India-rooted open-source team with a founder CEO and an active GitHub project students can contribute to first.",
+   "sources": [
+    "https://techcrunch.com/2023/02/02/tooljet-an-open-source-low-code-app-builder-wants-to-help-companies-do-more-with-less/",
+    "https://tooljet.com/about"
+   ]
+  },
+  {
+   "id": "signoz",
+   "name": "SigNoz",
+   "website": "https://signoz.io",
+   "domain": "signoz.io",
+   "oneLiner": "Open-source, OpenTelemetry-native observability alternative to Datadog",
+   "sector": "Dev tools",
+   "tags": [
+    "Observability",
+    "OpenTelemetry",
+    "Open source",
+    "ClickHouse"
+   ],
+   "city": "San Francisco",
+   "founded": 2021,
+   "stage": "Seed",
+   "fundingNote": "$5.4M led by SignalFire (2023); about $6.5M total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.ycombinator.com/companies/signoz/jobs",
+   "genericEmails": [],
+   "whyWorkHere": "YC-backed open-source infra product with IIT founders and a small team, good for deep backend and distributed-systems work.",
+   "sources": [
+    "https://www.ycombinator.com/companies/signoz",
+    "https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment"
+   ]
+  },
+  {
+   "id": "plane",
+   "name": "Plane",
+   "website": "https://plane.so",
+   "domain": "plane.so",
+   "oneLiner": "Open-source project management tool, alternative to Jira and Linear",
+   "sector": "SaaS",
+   "tags": [
+    "Project management",
+    "Open source",
+    "Productivity"
+   ],
+   "city": "Hyderabad",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "$4M seed from OSS Capital (2024)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://plane.so/careers",
+   "genericEmails": [
+    {
+     "address": "squawk@plane.so",
+     "source": "https://plane.so/blog/plane-raises-4m-seed"
+    }
+   ],
+   "whyWorkHere": "Fast-growing open-source product with an India base and founders who build in public.",
+   "sources": [
+    "https://plane.so/blog/plane-raises-4m-seed",
+    "https://inc42.com/buzz/plane-bags-4-mn-to-offer-project-management-solutions-to-firms/"
+   ]
+  },
+  {
+   "id": "hoppscotch",
+   "name": "Hoppscotch",
+   "website": "https://hoppscotch.io",
+   "domain": "hoppscotch.io",
+   "oneLiner": "Open-source API development ecosystem, a lightweight Postman alternative",
+   "sector": "Dev tools",
+   "tags": [
+    "API testing",
+    "Open source",
+    "Developer tools"
+   ],
+   "city": "Kochi",
+   "founded": 2019,
+   "stage": "Seed",
+   "fundingNote": "$3M seed led by OSS Capital (2021)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "One of India's best-known open-source dev tools, built in Kerala; contributing to the repo is a direct path in.",
+   "sources": [
+    "https://venturebeat.com/uncategorized/how-hoppscotch-is-building-an-open-source-api-development-ecosystem",
+    "https://github.com/liyasthomas"
+   ]
+  },
+  {
+   "id": "keploy",
+   "name": "Keploy",
+   "website": "https://keploy.io",
+   "domain": "keploy.io",
+   "oneLiner": "Open-source API testing that generates tests and mocks from real traffic",
+   "sector": "Dev tools",
+   "tags": [
+    "API testing",
+    "Open source",
+    "Testing",
+    "Developer tools"
+   ],
+   "city": "Bengaluru",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "About $1.3M seed incl. Chiratae Ventures and BII (Tracxn); Flipkart Ventures also backed",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://keploy.io/about#career",
+   "genericEmails": [
+    {
+     "address": "hello@keploy.io",
+     "source": "https://keploy.io/about"
+    },
+    {
+     "address": "support@keploy.io",
+     "source": "https://keploy.io/about"
+    }
+   ],
+   "whyWorkHere": "Careers page lists SDE I-III and developer-relations roles mostly in Bangalore.",
+   "sources": [
+    "https://keploy.io/about",
+    "https://mediabrief.com/flipkart-ventures-backs-alive-and-keploy/"
+   ]
+  },
+  {
+   "id": "middleware",
+   "name": "Middleware",
+   "website": "https://middleware.io",
+   "domain": "middleware.io",
+   "oneLiner": "AI-based full-stack observability platform",
+   "sector": "Dev tools",
+   "tags": [
+    "Observability",
+    "APM",
+    "Kubernetes",
+    "AI"
+   ],
+   "city": "San Francisco",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "$6.5M seed led by 8VC (2023)",
+   "teamSize": "40",
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "YC W23 observability company with an India-born serial founder; India team presence not verified from sources I could open.",
+   "sources": [
+    "https://www.ycombinator.com/companies/middleware",
+    "https://pulse2.com/middleware-laduram-vishnoi-profile/"
+   ]
+  },
+  {
+   "id": "rocketlane",
+   "name": "Rocketlane",
+   "website": "https://www.rocketlane.com",
+   "domain": "rocketlane.com",
+   "oneLiner": "Customer onboarding and professional services automation platform",
+   "sector": "SaaS",
+   "tags": [
+    "Customer onboarding",
+    "PSA",
+    "B2B SaaS",
+    "AI"
+   ],
+   "city": "Chennai",
+   "founded": 2020,
+   "stage": "Series C+",
+   "fundingNote": "$60M Series C led by Insight Partners; $24M Series B in 2024",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Chennai-built product company run by ex-Freshworks founders.",
+   "sources": [
+    "https://www.rocketlane.com/blogs/series-b",
+    "https://indianstartupnews.com/funding/saas-startup-rocketlane-raises-usd-24m-in-a-series-b-funding-round-4779621"
+   ]
+  },
+  {
+   "id": "sprinto",
+   "name": "Sprinto",
+   "website": "https://sprinto.com",
+   "domain": "sprinto.com",
+   "oneLiner": "Compliance automation platform for SOC 2, ISO 27001 and similar",
+   "sector": "SaaS",
+   "tags": [
+    "Compliance",
+    "Security",
+    "Automation",
+    "B2B SaaS"
+   ],
+   "city": "Bengaluru",
+   "founded": 2020,
+   "stage": "Series B",
+   "fundingNote": "$20M Series B led by Accel (2024); $31.8M total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Bengaluru engineering team under repeat founders (Recruiterbox) building security-compliance workflows.",
+   "sources": [
+    "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/",
+    "https://yespress.io/sprinto"
+   ]
+  },
+  {
+   "id": "spotdraft",
+   "name": "SpotDraft",
+   "website": "https://www.spotdraft.com",
+   "domain": "spotdraft.com",
+   "oneLiner": "AI-powered contract lifecycle management platform",
+   "sector": "SaaS",
+   "tags": [
+    "Legal tech",
+    "CLM",
+    "AI",
+    "B2B SaaS"
+   ],
+   "city": "Bengaluru",
+   "founded": 2017,
+   "stage": "Series B",
+   "fundingNote": "$54M Series B led by Vertex Growth and Trident (2025); $8M extension from Qualcomm Ventures (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.spotdraft.com/careers#jobs",
+   "genericEmails": [
+    {
+     "address": "help@spotdraft.com",
+     "source": "https://www.spotdraft.com/about-us"
+    }
+   ],
+   "whyWorkHere": "Well-funded India-rooted SaaS with an AI-heavy roadmap and offices in Bengaluru and New York.",
+   "sources": [
+    "https://www.spotdraft.com/about-us",
+    "https://india.entrepreneur.com/news-and-trends/ai-powered-clm-platform-spotdraft-raises-usd-54-mn-in/487032"
+   ]
+  },
+  {
+   "id": "atlan",
+   "name": "Atlan",
+   "website": "https://atlan.com",
+   "domain": "atlan.com",
+   "oneLiner": "Active metadata and data catalog platform for data and AI teams",
+   "sector": "SaaS",
+   "tags": [
+    "Data catalog",
+    "Metadata",
+    "Data governance",
+    "AI"
+   ],
+   "city": null,
+   "founded": 2018,
+   "stage": "Series C+",
+   "fundingNote": "$105M Series C led by GIC and Meritech (2024); about $206M total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Indian-founded data platform with global customers, well funded and growing its engineering team.",
+   "sources": [
+    "https://entrackr.com/2024/05/atlan-raises-105-mn-in-series-c-round/",
+    "https://atlan.com/authors/prukalpa-sankar/"
+   ]
+  },
+  {
+   "id": "zipy",
+   "name": "Zipy",
+   "website": "https://www.zipy.ai",
+   "domain": "zipy.ai",
+   "oneLiner": "Debugging platform combining session replay, errors and performance monitoring",
+   "sector": "Dev tools",
+   "tags": [
+    "Debugging",
+    "Session replay",
+    "Observability",
+    "Frontend"
+   ],
+   "city": null,
+   "founded": 2020,
+   "stage": "Seed",
+   "fundingNote": "$2.8M seed led by Blume Ventures and Together Fund (2022)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Small seed-stage dev-tool team where a student could own meaningful frontend and SDK work.",
+   "sources": [
+    "https://yourstory.com/2022/04/funding-roundup-pratech-brands-hubble-sequoia-surge",
+    "https://www.zipy.ai/about-us"
+   ]
+  },
+  {
+   "id": "supertokens",
+   "name": "SuperTokens",
+   "website": "https://supertokens.com",
+   "domain": "supertokens.com",
+   "oneLiner": "Open-source authentication and session management, alternative to Auth0",
+   "sector": "Dev tools",
+   "tags": [
+    "Authentication",
+    "Open source",
+    "Security",
+    "Developer tools"
+   ],
+   "city": "Mumbai",
+   "founded": 2019,
+   "stage": "Seed",
+   "fundingNote": "YC S20; funding totals vary by source",
+   "teamSize": "10",
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Tiny YC-backed open-source team with a Mumbai office, so an intern would touch core SDKs directly.",
+   "sources": [
+    "https://www.ycombinator.com/companies/supertokens"
+   ]
+  },
+  {
+   "id": "chatwoot",
+   "name": "Chatwoot",
+   "website": "https://www.chatwoot.com",
+   "domain": "chatwoot.com",
+   "oneLiner": "Open-source customer engagement suite, alternative to Intercom",
+   "sector": "SaaS",
+   "tags": [
+    "Customer support",
+    "Open source",
+    "Ruby on Rails",
+    "Messaging"
+   ],
+   "city": "Kerala",
+   "founded": 2017,
+   "stage": "Seed",
+   "fundingNote": "$1.6M seed incl. Y Combinator and Goat Capital (2021)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Kerala-rooted YC W21 open-source company with an active contributor community.",
+   "sources": [
+    "https://www.chatwoot.com/team",
+    "https://fossunited.org/blog/interview/in-conversation-with-pranav-raj-s-author-of-chatwoot"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "id": "tanmai-gopal",
+   "startupId": "hasura",
+   "name": "Tanmai Gopal",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": "B.Tech + M.Tech (dual degree), Computer Science",
+     "year": 2012
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "34Cross",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "GraphQL",
+    "databases",
+    "developer tools"
+   ],
+   "location": null,
+   "bio": "Co-founded Hasura in 2017 and is its CEO; earlier co-founded the consulting firm 34Cross.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup/",
+    "https://www.businesswire.com/news/home/20220222005420/en/Hasura-Announces-%24100M-in-Series-C-Funding-at-a-%241B-Valuation-to-Make-GraphQL-Available-to-Everyone"
+   ]
+  },
+  {
+   "id": "rajoshi-ghosh",
+   "startupId": "hasura",
+   "name": "Rajoshi Ghosh",
+   "role": "Co-founder & COO",
+   "education": [
+    {
+     "school": "National University of Singapore",
+     "degree": "Computational Biology",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Gartner",
+     "role": "Technology incubator researcher"
+    },
+    {
+     "company": "34Cross",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "operations",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder and COO of Hasura; studied computational biology at NUS and worked in research before entrepreneurship.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2016/10/hasura-tech30",
+    "https://www.businesswire.com/news/home/20220222005420/en/Hasura-Announces-%24100M-in-Series-C-Funding-at-a-%241B-Valuation-to-Make-GraphQL-Available-to-Everyone"
+   ]
+  },
+  {
+   "id": "abhishek-nayak",
+   "startupId": "appsmith",
+   "name": "Abhishek Nayak",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Gharpay",
+     "role": "Founder"
+    },
+    {
+     "company": "Clink",
+     "role": "Founder"
+    },
+    {
+     "company": "Ezetap",
+     "role": "Product management lead"
+    }
+   ],
+   "expertise": [
+    "product",
+    "internal tools",
+    "low-code"
+   ],
+   "location": null,
+   "bio": "Co-founder and CEO of Appsmith; previously founded Gharpay and Clink and was Entrepreneur in Residence at Accel.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.seedtoscale.com/people/abhishek-nayak",
+    "https://startupstorymedia.com/insights-appsmith-secures-41-million-in-the-series-b-funding-round-led-by-insight-partners/"
+   ]
+  },
+  {
+   "id": "arpit-mohan",
+   "startupId": "appsmith",
+   "name": "Arpit Mohan",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": 2009
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Gharpay",
+     "role": "Co-founder & CTO"
+    },
+    {
+     "company": "Razorpay",
+     "role": "Principal Engineer"
+    }
+   ],
+   "expertise": [
+    "engineering",
+    "open source",
+    "low-code"
+   ],
+   "location": null,
+   "bio": "Co-founder and CTO of Appsmith; earlier co-founded Gharpay and worked at Razorpay and Exotel.",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/arpitmohan/",
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://rocketreach.co/arpit-mohan-email_3436500",
+    "https://startupstorymedia.com/insights-appsmith-secures-41-million-in-the-series-b-funding-round-led-by-insight-partners/"
+   ]
+  },
+  {
+   "id": "nikhil-nandagopal",
+   "startupId": "appsmith",
+   "name": "Nikhil Nandagopal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Amrita School of Engineering",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Flipkart",
+     "role": "Software Developer II"
+    },
+    {
+     "company": "cure.fit",
+     "role": "Engineer"
+    }
+   ],
+   "expertise": [
+    "engineering",
+    "low-code"
+   ],
+   "location": null,
+   "bio": "Co-founder of Appsmith; previously at Flipkart and cure.fit and co-founded Levelz.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.apollo.io/people/Nikhil/Nandagopal/5ce226e8f3e5bb6ef61061a3",
+    "https://www.appsmith.com/about"
+   ]
+  },
+  {
+   "id": "navaneeth-pk",
+   "startupId": "tooljet",
+   "name": "Navaneeth PK",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "MobioPush",
+     "role": "Co-founder & CTO (acqui-hired by Freshworks)"
+    },
+    {
+     "company": "BigBinary",
+     "role": "Senior Software Engineer"
+    }
+   ],
+   "expertise": [
+    "open source",
+    "low-code",
+    "developer tools"
+   ],
+   "location": "Kerala",
+   "bio": "Founded ToolJet in April 2021; earlier co-founded MobioPush, which Freshworks acqui-hired in 2015. He is from Kozhikode, Kerala.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://techcrunch.com/2023/02/02/tooljet-an-open-source-low-code-app-builder-wants-to-help-companies-do-more-with-less/",
+    "https://rocketreach.co/navaneeth-pk-email_76882718"
+   ]
+  },
+  {
+   "id": "pranay-prateek",
+   "startupId": "signoz",
+   "name": "Pranay Prateek",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Microsoft",
+     "role": "Product"
+    }
+   ],
+   "expertise": [
+    "observability",
+    "product",
+    "open source"
+   ],
+   "location": null,
+   "bio": "Co-founder and CEO of SigNoz; IIT Madras alumnus who previously worked at Microsoft.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://twitter.com/pranay01",
+    "website": null,
+    "github": null
+   },
+   "email": {
+    "address": "pranay@signoz.io",
+    "source": "https://signoz.io/about-us/"
+   },
+   "sources": [
+    "https://www.ycombinator.com/companies/signoz",
+    "https://signoz.io/about-us/"
+   ]
+  },
+  {
+   "id": "ankit-nayan",
+   "startupId": "signoz",
+   "name": "Ankit Nayan",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Citi",
+     "role": "Engineer"
+    }
+   ],
+   "expertise": [
+    "distributed systems",
+    "microservices",
+    "observability"
+   ],
+   "location": null,
+   "bio": "Co-founder and CTO of SigNoz; IIT Delhi alumnus formerly at Citi.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://twitter.com/ankitnayan",
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.ycombinator.com/companies/signoz",
+    "https://signoz.io/about-us/"
+   ]
+  },
+  {
+   "id": "vamsi-kurama",
+   "startupId": "plane",
+   "name": "Vamsi Kurama",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "JNTU Kakinada",
+     "degree": "B.Tech, Computer Science",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Caravel.Tech",
+     "role": "Founder & CEO"
+    },
+    {
+     "company": "Soulpage IT Solutions",
+     "role": "CTO"
+    }
+   ],
+   "expertise": [
+    "software engineering",
+    "open source",
+    "AI"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder and CEO of Plane; previously ran the product consultancy Caravel.Tech, where Plane began as an internal tool.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": "https://vamsikurama.com/",
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://plane.so/blog/plane-raises-4m-seed",
+    "https://www.crunchbase.com/person/vamsi-kurama"
+   ]
+  },
+  {
+   "id": "vihar-kurama",
+   "startupId": "plane",
+   "name": "Vihar Kurama",
+   "role": "Co-founder & COO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "operations",
+    "community",
+    "open source"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of Plane with his brother Vamsi; comments on user adoption of self-managed instances.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://plane.so/blog/plane-raises-4m-seed",
+    "https://www.peoplematters.in/news/funding-investment/tech-startup-plane-raises-4-million-in-seed-funding-round-41040"
+   ]
+  },
+  {
+   "id": "liyas-thomas",
+   "startupId": "hoppscotch",
+   "name": "Liyas Thomas",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "API tooling",
+    "open source",
+    "frontend"
+   ],
+   "location": "Kerala",
+   "bio": "Founder of Hoppscotch (started as Postwoman), based in Kerala.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://twitter.com/liyasthomas",
+    "website": "https://liyasthomas.com",
+    "github": "https://github.com/liyasthomas"
+   },
+   "email": null,
+   "sources": [
+    "https://github.com/liyasthomas",
+    "https://venturebeat.com/uncategorized/how-hoppscotch-is-building-an-open-source-api-development-ecosystem"
+   ]
+  },
+  {
+   "id": "neha-gupta",
+   "startupId": "keploy",
+   "name": "Neha Gupta",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Delhi Technological University",
+     "degree": "B.Tech, Instrumentation and Control",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "CERN",
+     "role": "Openlab developer"
+    },
+    {
+     "company": "FarEye",
+     "role": "Platform product / engineering lead"
+    },
+    {
+     "company": "Lenskart",
+     "role": "Data and platform engineering lead"
+    }
+   ],
+   "expertise": [
+    "API testing",
+    "platform engineering",
+    "open source"
+   ],
+   "location": null,
+   "bio": "Co-founder and core maintainer of Keploy; formerly a CERN Openlab developer and engineering lead at FarEye and Lenskart. Education per Crunchbase, which is inconsistent.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://sessionize.com/neha-gupta/",
+    "https://www.crunchbase.com/person/neha-gupta-8618"
+   ]
+  },
+  {
+   "id": "shubham-jain",
+   "startupId": "keploy",
+   "name": "Shubham Jain",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "open source",
+    "API testing",
+    "backend"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Keploy; learned to code through open-source contributions and is based in Bengaluru.",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/slayerjain/",
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.crunchbase.com/organization/hybridk8s",
+    "https://www.linkedin.com/in/slayerjain/"
+   ]
+  },
+  {
+   "id": "laduram-vishnoi",
+   "startupId": "middleware",
+   "name": "Laduram Vishnoi",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Acquire.io",
+     "role": "Founder"
+    }
+   ],
+   "expertise": [
+    "observability",
+    "SaaS",
+    "customer engagement"
+   ],
+   "location": "San Francisco",
+   "bio": "Founder and CEO of Middleware; previously founded Acquire.io, which raised $57M through Series B.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.ycombinator.com/companies/middleware"
+   ]
+  },
+  {
+   "id": "srikrishnan-ganesan",
+   "startupId": "rocketlane",
+   "name": "Srikrishnan Ganesan",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "Anna University",
+     "degree": "B.E., Computer Science",
+     "year": 2005
+    },
+    {
+     "school": "IIM Bangalore",
+     "degree": "PGDM",
+     "year": 2007
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Konotor",
+     "role": "Co-founder"
+    },
+    {
+     "company": "Freshworks",
+     "role": "Product"
+    }
+   ],
+   "expertise": [
+    "product",
+    "customer onboarding",
+    "SaaS"
+   ],
+   "location": "Chennai",
+   "bio": "Co-founder and CEO of Rocketlane; earlier co-founded Konotor, acquired by Freshworks in 2015.",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/srikrishnang/",
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.rocketlane.com/authors/srikrishnan",
+    "https://pulse2.com/rocketlane-profile-srikrishnan-ganesan-interview/"
+   ]
+  },
+  {
+   "id": "vignesh-girishankar",
+   "startupId": "rocketlane",
+   "name": "Vignesh Girishankar",
+   "role": "Co-founder & CPO",
+   "education": [
+    {
+     "school": "IIM Lucknow",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Konotor",
+     "role": "Co-founder"
+    },
+    {
+     "company": "Freshworks",
+     "role": "Product (Freshchat)"
+    }
+   ],
+   "expertise": [
+    "product",
+    "design"
+   ],
+   "location": "Chennai",
+   "bio": "Co-founder and CPO of Rocketlane; co-founded Konotor and built Freshchat at Freshworks.",
+   "links": {
+    "linkedin": "https://www.linkedin.com/in/vignesh-girishankar",
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yespress.io/vignesh-girishankar"
+   ]
+  },
+  {
+   "id": "deepak-bala",
+   "startupId": "rocketlane",
+   "name": "Deepak Bala",
+   "role": "Co-founder & CTO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "eBay",
+     "role": "Engineer"
+    }
+   ],
+   "expertise": [
+    "engineering",
+    "platform"
+   ],
+   "location": "Chennai",
+   "bio": "Co-founder and CTO of Rocketlane, a second-time founder.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.datanyze.com/people/Srikrishnan-Ganesan/1659881848",
+    "https://www.enterprisetimes.co.uk/2024/06/25/rocketlane-powers-up-growth-engine-with-24-million-series-b/"
+   ]
+  },
+  {
+   "id": "girish-redekar",
+   "startupId": "sprinto",
+   "name": "Girish Redekar",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": "B.Tech + M.Tech",
+     "year": 2005
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Recruiterbox",
+     "role": "Co-founder"
+    },
+    {
+     "company": "ZS Associates",
+     "role": "Consultant"
+    }
+   ],
+   "expertise": [
+    "SaaS",
+    "compliance",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder and CEO of Sprinto; earlier co-founded Recruiterbox, acquired by Turn/River Capital.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.crunchbase.com/person/girish-redekar",
+    "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/"
+   ]
+  },
+  {
+   "id": "raghuveer-kancherla",
+   "startupId": "sprinto",
+   "name": "Raghuveer Kancherla",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": "B.Tech, Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Recruiterbox",
+     "role": "Co-founder & CTO"
+    },
+    {
+     "company": "ZS Associates",
+     "role": "Associate"
+    }
+   ],
+   "expertise": [
+    "engineering",
+    "SaaS",
+    "compliance"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CTO of Sprinto; co-founded Recruiterbox with Girish Redekar.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yespress.io/raghuveer-kancherla",
+    "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/"
+   ]
+  },
+  {
+   "id": "shashank-bijapur",
+   "startupId": "spotdraft",
+   "name": "Shashank Bijapur",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "Hidayatullah National Law University",
+     "degree": "B.A. LL.B.",
+     "year": 2008
+    },
+    {
+     "school": "Harvard Law School",
+     "degree": "LL.M.",
+     "year": 2012
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "White & Case",
+     "role": "Attorney"
+    }
+   ],
+   "expertise": [
+    "legal tech",
+    "contracts",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder and CEO of SpotDraft; a lawyer by training who worked at White & Case before founding it in 2017.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://twitter.com/shashankbijapur",
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.crunchbase.com/person/shashank-bijapur",
+    "https://www.spotdraft.com/about-us"
+   ]
+  },
+  {
+   "id": "madhav-bhagat",
+   "startupId": "spotdraft",
+   "name": "Madhav Bhagat",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "Carnegie Mellon University",
+     "degree": "Computer Science",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Microsoft",
+     "role": "Software Engineer"
+    },
+    {
+     "company": "Google",
+     "role": "Senior Software Engineer (Google Classroom)"
+    }
+   ],
+   "expertise": [
+    "engineering",
+    "SaaS",
+    "AI"
+   ],
+   "location": null,
+   "bio": "Co-founder and CTO of SpotDraft; formerly at Microsoft and Google.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.naspers.com/our-insights/portfolio-stories/2023/meet-spotdraft",
+    "https://www.founderthesis.com/p/how-madhav-bhagat-built-spotdraft"
+   ]
+  },
+  {
+   "id": "prukalpa-sankar",
+   "startupId": "atlan",
+   "name": "Prukalpa Sankar",
+   "role": "Co-founder & Co-CEO",
+   "education": [
+    {
+     "school": "Nanyang Technological University",
+     "degree": "B.Eng, Chemical and Biomolecular Engineering",
+     "year": 2013
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "SocialCops",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "data",
+    "metadata",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder and co-CEO of Atlan, which grew out of tooling built at her earlier company SocialCops.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://atlan.com/authors/prukalpa-sankar/",
+    "https://www.crunchbase.com/person/prukalpa-sankar"
+   ]
+  },
+  {
+   "id": "varun-banka",
+   "startupId": "atlan",
+   "name": "Varun Banka",
+   "role": "Co-founder & Co-CEO",
+   "education": [
+    {
+     "school": "Nanyang Technological University",
+     "degree": "Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "SocialCops",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "data",
+    "engineering",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder and co-CEO of Atlan and SocialCops co-founder; met Prukalpa Sankar at NTU.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.womencanstartup.com/articles/prukalpa-sankar-atlan-founder-story",
+    "https://entrackr.com/2024/05/atlan-raises-105-mn-in-series-c-round/"
+   ]
+  },
+  {
+   "id": "vishalini-paliwal",
+   "startupId": "zipy",
+   "name": "Vishalini Paliwal",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "IIT Roorkee",
+     "degree": "B.E., Electronics and Communication",
+     "year": 2000
+    },
+    {
+     "school": "Illinois Institute of Technology",
+     "degree": "M.S., Telecommunication and Software Engineering",
+     "year": 2006
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "MindTickle",
+     "role": "Senior Director, Product Management"
+    },
+    {
+     "company": "Motorola",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "product",
+    "debugging",
+    "SaaS"
+   ],
+   "location": null,
+   "bio": "Co-founder and CEO of Zipy; formerly Senior Director of Product at MindTickle.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.forbesindia.com/article/startups/5-questions-to-vishalini-paliwal-founder-and-ceo-zipyai/82465/1",
+    "https://www.zipy.ai/about-us"
+   ]
+  },
+  {
+   "id": "advait-ruia",
+   "startupId": "supertokens",
+   "name": "Advait Ruia",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Imperial College London",
+     "degree": "BEng, Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Consumer-tech VC fund",
+     "role": "Venture capital"
+    },
+    {
+     "company": "BLOCKS",
+     "role": "Kickstarter campaign lead"
+    }
+   ],
+   "expertise": [
+    "open source",
+    "authentication",
+    "product"
+   ],
+   "location": null,
+   "bio": "Co-founder of SuperTokens; previously worked in VC and ran the BLOCKS smartwatch Kickstarter.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.ycombinator.com/companies/supertokens"
+   ]
+  },
+  {
+   "id": "pranav-raj-s",
+   "startupId": "chatwoot",
+   "name": "Pranav Raj S",
+   "role": "Co-founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "open source",
+    "customer support",
+    "Ruby on Rails"
+   ],
+   "location": "Kerala",
+   "bio": "Co-founder and CEO of Chatwoot, author of the project; based in Kerala.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://fossunited.org/blog/interview/in-conversation-with-pranav-raj-s-author-of-chatwoot",
+    "https://foundertrace.com/companies/chatwoot/"
+   ]
+  },
+  {
+   "id": "sojan-jose",
+   "startupId": "chatwoot",
+   "name": "Sojan Jose",
+   "role": "Co-founder & CTO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "open source",
+    "engineering",
+    "Ruby on Rails"
+   ],
+   "location": "Kerala",
+   "bio": "Co-founder and CTO of Chatwoot.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://foundertrace.com/companies/chatwoot/",
+    "https://seedtable.com/companies/chatwoot"
+   ]
+  }
+ ]
+}

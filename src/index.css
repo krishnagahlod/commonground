@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-ink: #0b0b0b;
+  --color-panel: #121212;
+  --color-raised: #1a1a1a;
+  --color-line: #262626;
+  --color-paper: #f5f1ea;
+  --color-mute: #9a9a9a;
+  --color-dim: #6b6b6b;
+  --color-ember: #ff6a1a;
+  --color-ember-soft: #ff8a3d;
+  --color-leaf: #6fcf97;
+  --color-sky: #7cb7ff;
+}
+
+html { background: var(--color-ink); color: var(--color-paper); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--color-ember); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-ember); outline-offset: 2px; }
+.label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-mute); }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #333 transparent; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.35s ease both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

@@ -1,0 +1,84 @@
+import type { Match, Profile } from '../types'
+
+export interface Draft {
+  subject: string
+  body: string
+  facts: { fact: string; source: string | null }[] // every claim in the email, with where it came from
+}
+
+const first = (name: string) => name.split(/\s+/)[0]
+const yy = (y: string) => (y ? `'${y.slice(-2)}` : '')
+const clean = (s: string) => s.trim().replace(/\.$/, '')
+
+/**
+ * Template-first email: every sentence is built from one ranked reason or one field the user
+ * typed, so nothing in it can be untrue. Short on purpose: founders read on phones.
+ */
+export function compose(p: Profile, m: Match): Draft {
+  const { founder: f, startup: s, reasons } = m
+  const facts: Draft['facts'] = []
+  const by = (k: string) => reasons.find((r) => r.kind === k)
+  const mySchool = p.schools[0] ?? ''
+  const final = p.gradYear && +p.gradYear - new Date().getFullYear() <= 1
+  const me = final ? 'a final-year student' : `a student${p.gradYear ? ` (class of ${p.gradYear})` : ''}`
+  const role = p.ask === 'full-time' ? 'full-time engineering role' : 'engineering internship'
+
+  // Opener: the strongest piece of common ground, said once, plainly.
+  let opener: string
+  const school = by('school'), co = by('company'), alumni = by('alumni')
+  if (school) {
+    opener = `I'm ${me} at ${school.hook}, where you studied too.`
+    facts.push({ fact: `${f.name} studied at ${school.hook}`, source: f.sources[0] })
+  } else if (co) {
+    opener = `We both spent time at ${co.hook}, you before starting ${s.name}.`
+    facts.push({ fact: `${f.name} worked at ${co.hook}`, source: f.sources[0] })
+  } else if (alumni) {
+    opener = `Fellow IITian here: I'm at ${mySchool} ${yy(p.gradYear)}, you're from ${alumni.hook}.`
+    facts.push({ fact: `${f.name} studied at ${alumni.hook}`, source: f.sources[0] })
+  } else {
+    opener = `I'm ${p.headline ? clean(p.headline) : `a student at ${mySchool}`}, and I've been following ${s.name}.`
+  }
+
+  const why = `${s.name} is working on something I care about: ${clean(s.oneLiner).replace(/^./, (c) => c.toLowerCase())}.`
+  facts.push({ fact: `${s.name}: ${s.oneLiner}`, source: s.sources[0] })
+
+  const skills = by('skills')
+  const fit = skills ? `I build with ${skills.hook}, which is close to what your team works on.` : ''
+  if (skills) facts.push({ fact: `Shared skills: ${skills.hook}`, source: null })
+
+  const proof = p.proudestBuild ? `Most recently I built ${clean(p.proudestBuild)}.` : ''
+  const ask =
+    p.ask === 'chat'
+      ? `Would you be open to a 15-minute chat? I'd value your view on ${s.sector === 'AI' ? 'building AI' : s.sector.toLowerCase()} in India.`
+      : `Would you be open to a 15-minute call about an ${role} at ${s.name}? I can start immediately.`
+
+  const body = [`Hi ${first(f.name)},`, [opener, why].join(' '), [fit, proof].filter(Boolean).join(' '), ask, `Thanks,\n${p.name}${p.link ? `\n${p.link}` : ''}`]
+    .filter(Boolean)
+    .join('\n\n')
+
+  const subject = co && !school ? `Ex-${co.hook} → ${s.name}` : mySchool ? `${mySchool} ${yy(p.gradYear)} → ${s.name}` : `${p.name} → ${s.name}`
+
+  return { subject: subject.replace(/\s+/g, ' ').trim(), body, facts }
+}
+
+export function followUp(p: Profile, m: Match): Draft {
+  return {
+    subject: `Re: ${compose(p, m).subject}`,
+    body: `Hi ${first(m.founder.name)},\n\nBumping this in case it got buried. Happy to send a short note on what I'd work on at ${m.startup.name} first, if that's easier.\n\nThanks,\n${p.name}`,
+    facts: [],
+  }
+}
+
+/** Words the AI rewrite added that the draft did not contain: names, numbers, places. */
+export function inventedTerms(draft: string, rewrite: string): string[] {
+  const known = new Set(draft.toLowerCase().match(/[a-z0-9'+.#-]+/g) ?? [])
+  const risky = [...rewrite.matchAll(/(?<![.!?\n]\s*|^)\b([A-Z][A-Za-z0-9+#.-]+)|\b(\d[\d,.%]*)/g)].map((x) => (x[1] ?? x[2]).replace(/[.,]$/, ''))
+  return [...new Set(risky.filter((w) => !known.has(w.toLowerCase())))]
+}
+
+export const gmailLink = (to: string, d: { subject: string; body: string }) =>
+  `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.body)}`
+
+export const mailtoLink = (to: string, d: { subject: string; body: string }) =>
+  `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.body)}`
+

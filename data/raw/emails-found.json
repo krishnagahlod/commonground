@@ -1,0 +1,256 @@
+{
+ "founderEmails": [
+  {
+   "founderId": "tanmai-gopal",
+   "startupId": "hasura",
+   "name": "Tanmai Gopal",
+   "address": "tanmai@hasura.io",
+   "source": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146",
+   "kind": "company-page",
+   "note": "Hasura 2.0 webinar deck \"Get in touch\" slide (c.2021); may be outdated"
+  },
+  {
+   "founderId": "pranay-prateek",
+   "startupId": "signoz",
+   "name": "Pranay Prateek",
+   "address": "pranay@signoz.io",
+   "source": "https://signoz.io/blog/why-are-we-building-signoz/",
+   "kind": "blog",
+   "note": "Founder-authored SigNoz blog post, c.2020-21; may be outdated"
+  },
+  {
+   "founderId": "vamsi-kurama",
+   "startupId": "plane",
+   "name": "Vamsi Kurama",
+   "address": "vamsi.kurama@gmail.com",
+   "source": "https://vamsikurama.com/",
+   "kind": "personal-site",
+   "note": "Personal Gmail on his own site"
+  },
+  {
+   "founderId": "prukalpa-sankar",
+   "startupId": "atlan",
+   "name": "Prukalpa Sankar",
+   "address": "p@atlan.com",
+   "source": "https://prukalpa.com/",
+   "kind": "personal-site",
+   "note": "Also given on Analytics Power Hour ep.193 (2022): https://analyticshour.io/2022/05/17/193-the-modern-data-culture-stack-with-prukalpa-sankar/"
+  },
+  {
+   "founderId": "soham-ganatra",
+   "startupId": "composio",
+   "name": "Soham Ganatra",
+   "address": "soham.g@composio.dev",
+   "source": "https://dev.to/sohamganatra",
+   "kind": "other",
+   "note": "Listed on his own DEV Community profile"
+  },
+  {
+   "founderId": "liyas-thomas",
+   "startupId": "hoppscotch",
+   "name": "Liyas Thomas",
+   "address": "liyas@hoppscotch.io",
+   "source": "https://dev.to/liyasthomas/hoppscotch-is-celebrating-30-000-github-stars-1gg9",
+   "kind": "blog",
+   "note": "Contact line in his own DEV post (c.2022-23)"
+  },
+  {
+   "founderId": "pratyush-kumar",
+   "startupId": "sarvam-ai",
+   "name": "Pratyush Kumar",
+   "address": "pratykumar@microsoft.com",
+   "source": "https://arxiv.org/html/2212.10180v2",
+   "kind": "paper",
+   "note": "arXiv 2212.10180 (Dec 2022), Microsoft affiliation - outdated for Sarvam role"
+  },
+  {
+   "founderId": "pratyush-kumar",
+   "startupId": "sarvam-ai",
+   "name": "Pratyush Kumar",
+   "address": "pratyushk@cse.iitm.ac.in",
+   "source": "https://github.com/ai4bharat/indicnlp_corpus",
+   "kind": "other",
+   "note": "AI4Bharat IndicNLP corpus README (IIT Madras, c.2020); he left IITM faculty in 2021 - likely outdated"
+  },
+  {
+   "founderId": "girish-redekar",
+   "startupId": "sprinto",
+   "name": "Girish Redekar",
+   "address": "hey@girishredekar.com",
+   "source": "https://www.girishredekar.com/",
+   "kind": "personal-site",
+   "note": "Personal-domain address on his own site"
+  },
+  {
+   "founderId": "girish-redekar",
+   "startupId": "sprinto",
+   "name": "Girish Redekar",
+   "address": "girish@sprinto.com",
+   "source": "https://www.stack.grcreport.com/products/sprinto",
+   "kind": "other",
+   "note": "Vendor contact on GRC Report listing, not founder-authored"
+  },
+  {
+   "founderId": "navaneeth-pk",
+   "startupId": "tooljet",
+   "name": "Navaneeth PK",
+   "address": "navaneeth@tooljet.com",
+   "source": "https://medium.com/@navaneethpk/12-ways-to-get-more-github-stars-for-your-open-source-project-c02f31b97f82",
+   "kind": "blog",
+   "note": "His own Medium post (c.2021-22); verified in Wayback copy because Medium returns 403 to direct fetch; also in 2023 BusinessWire release"
+  },
+  {
+   "founderId": "nikunj-bajaj",
+   "startupId": "truefoundry",
+   "name": "Nikunj Bajaj",
+   "address": "nikunj@truefoundry.com",
+   "source": "https://medium.com/@nikunjbajaj/truefoundrys-ml-monitoring-experiment-tracking-solution-ba5ad9c6cbe6",
+   "kind": "blog",
+   "note": "His own Medium post (c.2021); verified in Wayback copy; may be outdated"
+  },
+  {
+   "founderId": "shubham-jain",
+   "startupId": "keploy",
+   "name": "Shubham Jain",
+   "address": "hi@shubhamjain.co",
+   "source": "https://shubhamjain.co",
+   "kind": "personal-site",
+   "note": "Personal-domain address on his own site"
+  },
+  {
+   "founderId": "arpit-mohan",
+   "startupId": "appsmith",
+   "name": "Arpit Mohan",
+   "address": "arpit@appsmith.com",
+   "source": "https://stackoverflow.blog/2022/09/20/a-serial-entrepreneur-finally-embraces-open-source-ep-486/",
+   "kind": "blog",
+   "note": "Also in his Appsmith post https://appsmith.hashnode.dev/worth-joining-a-startup"
+  },
+  {
+   "founderId": "vihar-kurama",
+   "startupId": "plane",
+   "name": "Vihar Kurama",
+   "address": "vihar.kurama@gmail.com",
+   "source": "https://dev.to/vihar",
+   "kind": "other",
+   "note": "Personal Gmail on his DEV profile"
+  },
+  {
+   "founderId": "vihar-kurama",
+   "startupId": "plane",
+   "name": "Vihar Kurama",
+   "address": "vihar@appsmith.com",
+   "source": "https://vihark.medium.com/want-to-automate-your-apps-use-zapier-to-connect-specialized-platforms-2f5a0662f51f",
+   "kind": "blog",
+   "note": "Old Appsmith-era address (c.2021), seen in Wayback copy - outdated"
+  },
+  {
+   "founderId": "sudarshan-kamath",
+   "startupId": "smallest-ai",
+   "name": "Sudarshan Kamath",
+   "address": "sudarshan@smallest.ai",
+   "source": "https://x.com/kamath_sutra/status/1829043577068163341",
+   "kind": "other",
+   "note": "His own X post (Aug 2024) for intern applications; text confirmed via fxtwitter mirror"
+  }
+ ],
+ "patternEvidence": [
+  {
+   "startupId": "hasura",
+   "domain": "hasura.io",
+   "personName": "Tanmai Gopal",
+   "address": "tanmai@hasura.io",
+   "source": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "signoz",
+   "domain": "signoz.io",
+   "personName": "Pranay Prateek",
+   "address": "pranay@signoz.io",
+   "source": "https://signoz.io/blog/why-are-we-building-signoz/",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "sprinto",
+   "domain": "sprinto.com",
+   "personName": "Payal Wadhwa",
+   "address": "payal@sprinto.com",
+   "source": "https://m.thewire.in/article/ptiprnews/sprinto-unveils-powerful-new-ai-capabilities-to-tackle-risk-and-compliance",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "spotdraft",
+   "domain": "spotdraft.com",
+   "personName": "Annapoorna Ramanath",
+   "address": "annapoorna@spotdraft.com",
+   "source": "https://finance.yahoo.com/news/spotdraft-bolsters-leadership-team-scale-080100010.html",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "bolna",
+   "domain": "bolna.ai",
+   "personName": "Sonam Bala",
+   "address": "sonam@bolna.ai",
+   "source": "https://www.bolna.ai/newsroom/bolna-brings-indias-voice-ai-ecosystem-together-at-symphony-2026-in-bengaluru",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "atlan",
+   "domain": "atlan.com",
+   "personName": "Prukalpa Sankar",
+   "address": "p@atlan.com",
+   "source": "https://prukalpa.com/",
+   "pattern": "other"
+  },
+  {
+   "startupId": "composio",
+   "domain": "composio.dev",
+   "personName": "Soham Ganatra",
+   "address": "soham.g@composio.dev",
+   "source": "https://dev.to/sohamganatra",
+   "pattern": "other"
+  },
+  {
+   "startupId": "hoppscotch",
+   "domain": "hoppscotch.io",
+   "personName": "Liyas Thomas",
+   "address": "liyas@hoppscotch.io",
+   "source": "https://dev.to/liyasthomas/hoppscotch-is-celebrating-30-000-github-stars-1gg9",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "tooljet",
+   "domain": "tooljet.com",
+   "personName": "Navaneeth PK",
+   "address": "navaneeth@tooljet.com",
+   "source": "https://medium.com/@navaneethpk/12-ways-to-get-more-github-stars-for-your-open-source-project-c02f31b97f82",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "appsmith",
+   "domain": "appsmith.com",
+   "personName": "Arpit Mohan",
+   "address": "arpit@appsmith.com",
+   "source": "https://stackoverflow.blog/2022/09/20/a-serial-entrepreneur-finally-embraces-open-source-ep-486/",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "truefoundry",
+   "domain": "truefoundry.com",
+   "personName": "Nikunj Bajaj",
+   "address": "nikunj@truefoundry.com",
+   "source": "https://medium.com/@nikunjbajaj/truefoundrys-ml-monitoring-experiment-tracking-solution-ba5ad9c6cbe6",
+   "pattern": "{first}"
+  },
+  {
+   "startupId": "smallest-ai",
+   "domain": "smallest.ai",
+   "personName": "Sudarshan Kamath",
+   "address": "sudarshan@smallest.ai",
+   "source": "https://x.com/kamath_sutra/status/1829043577068163341",
+   "pattern": "{first}"
+  }
+ ],
+ "notes": "Worked: founder-authored blog/Medium/DEV posts, personal sites, slide decks, press-release media contacts (Yahoo Finance/TheWire mirrors), arXiv HTML and GitHub READMEs; Wayback copies and an fxtwitter mirror used where sites returned 403. Not worked: GitHub API email (null for all checked), HN profiles and Launch HN posts, most large-company pages (blocked or obfuscated); search snippets were dominated by data-broker sites and ignored. 14 distinct founders of about 100 (14 percent hit rate) from roughly 40 attempted; 12 of about 50 domains have pattern evidence. Most are first-name@ but several are years old."
+}
