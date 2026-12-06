@@ -5,7 +5,7 @@
 Built for the Proofr founding-engineer assignment, with [Mapped](https://mpped.com) as the reference.
 
 - **Live:** https://commonground-krishna.vercel.app (add `?demo` to load a demo profile)
-- **Methodology doc:** linked in the submission form
+- **Methodology doc:** https://docs.google.com/document/d/1dwrb6zgubFlUqmXLUrYX22RB-tHwiAyYBs_OLhl0epU (copy in [docs/METHODOLOGY.md](docs/METHODOLOGY.md))
 
 ## The flow
 

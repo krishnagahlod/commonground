@@ -2,7 +2,7 @@
 
 *Krishna Gahlod · IIT Bombay '27 · Proofr Founding Full-Stack Internship assignment · December 2026*
 
-**Tool:** {{APP_URL}} (open with `?demo` for a populated walkthrough) · **Code:** {{REPO_URL}}
+**Tool:** https://commonground-krishna.vercel.app (open with `?demo` for a populated walkthrough) · **Code:** https://github.com/krishnagahlod/commonground
 
 ---
 
@@ -26,7 +26,7 @@ For a student looking at startups in India, three things differ from Mapped's ba
 | Review and send | A short email built only from facts on record, with a "facts used" panel linking each claim to its source. Optional on-device AI polish that is rejected automatically if it invents anything. Sends open Gmail compose, in **test mode** (addressed to you). |
 | Track outreach | Pipeline from Drafted to Sent, Replied, Meeting and Closed, with notes, reply rate and follow-up nudges after five days. |
 
-**From a minimal brief to a product.** I used Mapped end to end first, then wrote down the decisions the brief left open and made each one explicitly:
+**From a minimal brief to a product.** I first broke Mapped down screen by screen (onboarding, the ranked table, profiles, drafting, sending, the pipeline), then wrote down the decisions the brief left open and made each one explicitly:
 
 - *Where does truth come from?* From the database, never from a model. Every startup and founder record carries source URLs, and the email is assembled from those fields.
 - *Where does the AI go?* Only where it can't hurt: rephrasing. It runs on the user's own device, so it is free, private and keyless, and a guard throws away any rewrite that adds a name or a number.
@@ -55,14 +55,23 @@ I ran the research as four parallel batches (AI-native; dev tools and SaaS; fint
 **The funnel I built and ran on the real sample** (`scripts/verify-emails.mjs`, free, no API keys):
 
 1. **Domain.** Comes from the database (each startup's own site).
-2. **Does the domain take mail?** A DNS MX lookup. It also tells us who runs the mail: {{MX_SUMMARY}}.
+2. **Does the domain take mail?** A DNS MX lookup. It also tells us who runs the mail: 55 of our 56 domains accept mail (49 on Google Workspace, 5 on Microsoft 365, 1 behind a secure email gateway). The one without an MX record is a signal that the company emails from a different domain.
 3. **Published addresses first.** Search for an address the founder or company published themselves: personal sites, the founder's own blog or DEV and Medium posts, conference decks, press-release media contacts, the founder's own social posts. Only addresses that appear verbatim on a cited page count, and old-employer or university addresses from papers are recorded but **not** used (they prove nothing about reaching the founder today).
 4. **Learn the format.** Any published address of a *named person* at the company's domain (founder or employee) reveals its format. Generic role inboxes (hello@, careers@) don't count. Across our domains the evidence is overwhelmingly `{first}@`.
 5. **Generate candidates** for each founder in the seven common formats (`first`, `first.last`, `firstlast`, `flast`, `first_last`, `firstl`, `last`).
 6. **Free existence check: Gravatar.** Gravatar serves a public avatar per address hash and returns 404 if none exists, so a hit proves a real, registered identity behind that exact address, over plain HTTPS. It is a light, legitimate signal (no login probing, no sending).
 7. **Assign confidence**, shown on every row and profile: **Published** (found on a page, with source) → **Pattern** (built from the domain's proven format, or confirmed by Gravatar) → **Guess** (`first@`, needs SMTP) → **No MX**.
 
-**Results on the sample.** {{RESULTS}}
+**Results on the sample.** Run on all 108 founders on 6 December 2026, it cost ₹0 and took about 8 minutes (throttled):
+
+| Confidence | Founders | What it means |
+| --- | --- | --- |
+| **Published** | 12 (11%) | Address on the company's domain or the founder's own site, published by them, with the URL. 4 of them are also confirmed still in use by Gravatar. |
+| **Pattern** | 26 (24%) | 14 confirmed by Gravatar although never published anywhere (for example at Razorpay, smallcase, Tracxn, Chatwoot, Zeta, Decentro, Leena AI), plus 12 built from a format proven at that domain. |
+| **Guess** | 68 (63%) | `first@domain`, the dominant format (10 of the 12 domains with published evidence use it; Atlan and Composio use other formats). These wait for the SMTP step. |
+| **No MX** | 2 | The company doesn't receive mail at the listed domain. |
+
+So the free steps alone give a **high-confidence address for 38 of 108 founders (35%)**, against 11% from published addresses alone. Gravatar also surfaced one exception to the `first@` rule (Mindtickle uses `first.last@`), which is exactly why the pattern is learned per domain and not assumed. A published address took an agent about three searches per founder, and only 14 of 108 founders (13%) have one at all, which is why "find" alone doesn't scale and "infer, then verify" does.
 
 **The step I designed but could not run from home: SMTP verification.** The strongest free check is an SMTP handshake: connect to the MX, issue `RCPT TO:<candidate>`, read the reply (250 means exists, 550 means doesn't), and quit before any message is sent. Residential ISPs block outbound port 25, and mine does (I tested it), so this needs a small VPS where port 25 is open. The production plan is to self-host [Reacher](https://github.com/reacherhq/check-if-email-exists) (open source), which also detects catch-all domains. This matters a lot for our sample: most of these startups run on **Google Workspace**, which rejects unknown recipients at `RCPT`, so SMTP gives a clean yes or no. For catch-all domains the answer is "unknown", and only a published address or a reply settles it.
 
@@ -146,7 +155,7 @@ src/data/db.json  ─── shipped with app ─────► │ Draft ─Gma
 
 ## Limitations and trade-offs
 
-- **Founder emails are the honest weak point.** Published addresses exist for only about 14% of founders, and several are years old. Most addresses are therefore *Pattern* or *Guess* until the SMTP step runs, and the UI says so on every row instead of pretending.
+- **Founder emails are the honest weak point.** Only 14 of 108 founders (13%) have any published address, 12 of them usable, and several are years old. Most addresses are therefore *Pattern* or *Guess* until the SMTP step runs, and the UI says so on every row instead of pretending.
 - **SMTP verification is designed, not run.** My network blocks port 25. The code path is a self-hosted Reacher, not something I wrote and couldn't test.
 - **108 founders, not 20,000.** I chose a smaller, fully cited dataset over a big scraped one, as the brief suggests. Stack data is thin (few companies publish it), so skill matching leans on tags and founder expertise.
 - **Rule-based CV extraction.** It is fast, free and explainable, and it is good at schools, skills and companies it knows. It misses unusual formats, which is why every fact is editable. An on-device model could do extraction too, but a 1 GB download before the first screen is the wrong trade.
