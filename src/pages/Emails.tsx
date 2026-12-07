@@ -3,12 +3,32 @@ import type { Match, Outreach, Profile } from '../types'
 import { Button, EmailBadge, Empty, PageHead, cx } from '../ui'
 import { compose, gmailLink, mailtoLink } from '../lib/compose'
 import { MODEL, hasWebGPU, polish } from '../lib/llm'
+import { type Campaign, fmtSlot, nextSlots, toLocalInput } from '../lib/schedule'
+
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+const HOURS = Array.from({ length: 24 }, (_, h) => h)
 
 // The brief forbids emailing real founders, so every send is re-addressed to the user.
 // shortcut: hard-coded; a real launch would flip this per user after Gmail OAuth + a daily cap.
 export const TEST_MODE = true
 
-export default function Emails({ profile, setProfile, matches, outreach, update, selected, setSelected }: { profile: Profile; setProfile: (p: Profile) => void; matches: Match[]; outreach: Record<string, Outreach>; update: (id: string, o: Partial<Outreach>, label?: string) => void; selected: string | null; setSelected: (id: string) => void }) {
+type Props = {
+  profile: Profile
+  setProfile: (p: Profile) => void
+  matches: Match[]
+  outreach: Record<string, Outreach>
+  update: (id: string, o: Partial<Outreach>, label?: string) => void
+  setOutreach: (f: (all: Record<string, Outreach>) => Record<string, Outreach>) => void
+  remove: (id: string, name: string) => void
+  notify: (msg: string, undo?: () => void) => void
+  campaign: Campaign
+  setCampaign: (c: Campaign) => void
+  now: number
+  selected: string | null
+  setSelected: (id: string) => void
+}
+
+export default function Emails({ profile, setProfile, matches, outreach, update, setOutreach, remove, notify, campaign, setCampaign, now, selected, setSelected }: Props) {
   const queue = matches.filter((m) => outreach[m.founder.id])
   const m = queue.find((x) => x.founder.id === selected) ?? queue[0]
   const [ai, setAi] = useState<{ busy: boolean; status: string; warn?: string }>({ busy: false, status: '' })
@@ -24,6 +44,43 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
       </Empty>
     )
   const o = outreach[m.founder.id]
+  const drafts = queue.filter((x) => outreach[x.founder.id].stage === 'drafted')
+  const isScheduled = (x: Match) => outreach[x.founder.id].stage === 'drafted' && !!outreach[x.founder.id].scheduledAt
+  const isDue = (x: Match) => !campaign.paused && isScheduled(x) && Date.parse(outreach[x.founder.id].scheduledAt!) <= now
+  const unscheduled = drafts.filter((x) => !isScheduled(x))
+  const scheduled = drafts.filter(isScheduled).sort((a, b) => outreach[a.founder.id].scheduledAt!.localeCompare(outreach[b.founder.id].scheduledAt!))
+  const dueNow = scheduled.filter(isDue)
+  const sentCount = queue.filter((x) => outreach[x.founder.id].sentAt).length
+  const replied = queue.filter((x) => ['replied', 'meeting'].includes(outreach[x.founder.id].stage)).length
+
+  // Give each listed draft the next free slot, in ranked order, as one undoable change.
+  function slot(list: Match[], label: string) {
+    const ids = new Set(list.map((x) => x.founder.id))
+    const taken = scheduled.filter((x) => !ids.has(x.founder.id)).map((x) => outreach[x.founder.id].scheduledAt!)
+    const times = nextSlots(campaign, taken, list.length, new Date(now))
+    if (!times.length) return notify('No free slot: pick at least one day and an end hour after the start hour.')
+    const before = outreach
+    setOutreach((all) => {
+      const next = { ...all }
+      list.forEach((x, i) => {
+        if (times[i]) next[x.founder.id] = { ...next[x.founder.id], scheduledAt: times[i].toISOString() }
+      })
+      return next
+    })
+    notify(label.replace('{first}', fmtSlot(times[0].toISOString())), () => setOutreach(() => before))
+  }
+  function clearSchedule() {
+    const before = outreach
+    setOutreach((all) => Object.fromEntries(Object.entries(all).map(([id, x]) => [id, x.stage === 'drafted' ? { ...x, scheduledAt: null } : x])))
+    notify('Schedule cleared', () => setOutreach(() => before))
+  }
+  function togglePause() {
+    setCampaign({ ...campaign, paused: !campaign.paused })
+    // Slots that passed while paused move to fresh slots, so resuming doesn't release a burst of sends.
+    const missed = scheduled.filter((x) => Date.parse(outreach[x.founder.id].scheduledAt!) <= now)
+    if (campaign.paused && missed.length) slot(missed, `Resumed. ${missed.length} missed slot${missed.length > 1 ? 's' : ''} moved; next at {first}`)
+    else notify(campaign.paused ? 'Campaign resumed' : 'Campaign paused. Nothing comes due until you resume.')
+  }
   const facts = compose(profile, m).facts
   const to = m.founder.emailStatus?.address ?? ''
   const sendTo = TEST_MODE ? profile.email : to
@@ -46,8 +103,10 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   function send() {
     window.open(gmailLink(sendTo, testDraft), '_blank', 'noopener')
     const at = new Date().toISOString()
-    update(m.founder.id, { stage: 'sent', sentAt: at, history: [...o.history, { stage: 'sent', at }] }, `Test sent to you. ${m.founder.name} moved to Sent`)
+    update(m.founder.id, { stage: 'sent', sentAt: at, scheduledAt: null, history: [...o.history, { stage: 'sent', at }] }, `Test sent to you. ${m.founder.name} moved to Sent`)
   }
+  const setC = (c: Partial<Campaign>) => setCampaign({ ...campaign, ...c })
+  const sel = 't-num h-7 rounded border border-line bg-bg px-1 text-xs text-fg'
 
   return (
     <div>
@@ -55,10 +114,108 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
         Each email is built only from facts on record. Edit freely; the panel on the right shows where every claim comes from.
       </PageHead>
 
+      <section aria-labelledby="campaign-h" className="mb-8 rounded-lg border border-line bg-raised/40 p-4">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <h2 id="campaign-h" className="flex items-center gap-2 text-sm font-medium">
+            <span className={cx('size-2 rounded-full', campaign.paused ? 'bg-warn' : 'bg-ok')} />
+            Campaign {campaign.paused ? 'paused' : 'running'}
+          </h2>
+          <dl className="flex flex-wrap gap-x-5 gap-y-1 text-xs text-mute">
+            {(
+              [
+                ['Unscheduled', unscheduled.length],
+                ['Scheduled', scheduled.length - dueNow.length],
+                ['Due now', dueNow.length],
+                ['Sent', sentCount],
+                ['Replied', `${replied}${sentCount ? ` (${Math.round((replied / sentCount) * 100)}%)` : ''}`],
+              ] as const
+            ).map(([k, v]) => (
+              <div key={k} className="flex gap-1.5">
+                <dt>{k}</dt>
+                <dd className={cx('t-num font-medium', k === 'Due now' && dueNow.length ? 'text-warn' : 'text-fg')}>{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="ml-auto flex flex-wrap items-center gap-2">
+            <Button variant="quiet" className="!px-2" onClick={clearSchedule} disabled={!scheduled.length}>
+              Clear schedule
+            </Button>
+            <Button variant="ghost" onClick={togglePause}>
+              {campaign.paused ? 'Resume' : 'Pause'}
+            </Button>
+            <Button variant="primary" onClick={() => slot(unscheduled, `Scheduled ${unscheduled.length} email${unscheduled.length > 1 ? 's' : ''}; first at {first}`)} disabled={!unscheduled.length}>
+              {unscheduled.length ? `Schedule ${unscheduled.length} draft${unscheduled.length > 1 ? 's' : ''}` : 'All drafts scheduled'}
+            </Button>
+          </div>
+        </div>
+
+        <fieldset className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-line pt-3 text-xs text-mute">
+          <legend className="sr-only">Send window</legend>
+          <span>Send on</span>
+          <span className="flex gap-1">
+            {DAYS.map((d, i) => (
+              <button
+                key={d}
+                aria-pressed={campaign.days.includes(i)}
+                onClick={() => setC({ days: campaign.days.includes(i) ? campaign.days.filter((x) => x !== i) : [...campaign.days, i] })}
+                className={cx('h-7 rounded border px-1.5 transition-colors', campaign.days.includes(i) ? 'border-fg bg-fg text-bg' : 'border-line-strong hover:border-fg')}
+              >
+                {d}
+              </button>
+            ))}
+          </span>
+          <label className="flex items-center gap-1.5">
+            from
+            <select className={sel} value={campaign.start} onChange={(e) => setC({ start: +e.target.value })}>
+              {HOURS.map((h) => (
+                <option key={h} value={h}>{`${h}:00`}</option>
+              ))}
+            </select>
+          </label>
+          <label className="flex items-center gap-1.5">
+            to
+            <select className={sel} value={campaign.end} onChange={(e) => setC({ end: +e.target.value })}>
+              {HOURS.map((h) => h + 1).map((h) => (
+                <option key={h} value={h}>{`${h}:00`}</option>
+              ))}
+            </select>
+          </label>
+          <label className="flex items-center gap-1.5">
+            at most
+            <input type="number" min={1} max={50} value={campaign.perDay} onChange={(e) => setC({ perDay: Math.max(1, +e.target.value || 1) })} className={cx(sel, 'w-12')} />
+            a day,
+          </label>
+          <label className="flex items-center gap-1.5">
+            <input type="number" min={1} max={240} value={campaign.gapMin} onChange={(e) => setC({ gapMin: Math.max(1, +e.target.value || 1) })} className={cx(sel, 'w-12')} />
+            min apart
+          </label>
+          {campaign.start >= campaign.end && <span className="text-warn">The window closes before it opens.</span>}
+        </fieldset>
+
+        {dueNow.length > 0 && (
+          <div className="mt-3 border-t border-line pt-3 text-xs">
+            <p className="text-warn">Due now. Open each one and press Send.</p>
+            <ul className="mt-1.5 flex flex-wrap gap-2">
+              {dueNow.map((x) => (
+                <li key={x.founder.id}>
+                  <button onClick={() => setSelected(x.founder.id)} className="rounded border border-warn/50 bg-warn-tint/60 px-2 py-1 text-warn hover:border-warn">
+                    {x.founder.name} · {fmtSlot(outreach[x.founder.id].scheduledAt!)}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <p className="mt-3 text-[11px] leading-relaxed text-dim">
+          Times are your local time. Scheduling runs in this tab, with no server and no API key: when a slot arrives, the email moves to Due now and you send it with one click. A live version would hand the same queue to a server worker that sends through the Gmail API.
+        </p>
+      </section>
+
       <div className="grid gap-6 lg:grid-cols-[250px_1fr]">
         <ol aria-label="Drafts" className="scroll-thin max-h-48 overflow-y-auto border-t border-fg lg:max-h-[72vh]">
           {queue.map((x, i) => {
             const st = outreach[x.founder.id].stage
+            const label = st !== 'drafted' ? st : isDue(x) ? 'due' : isScheduled(x) ? fmtSlot(outreach[x.founder.id].scheduledAt!).split(', ').pop() : st
             return (
               <li key={x.founder.id} className="border-b border-line">
                 <button
@@ -71,9 +228,9 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                     <span className="block truncate text-sm font-medium">{x.founder.name}</span>
                     <span className="block truncate text-xs text-mute">{x.startup.name}</span>
                   </span>
-                  <span className={cx('flex items-center gap-1.5 text-[11px] capitalize', st === 'drafted' ? 'text-dim' : 'text-ok')}>
-                    <span className={cx('size-1.5 rounded-full', st === 'drafted' ? 'border border-line-strong' : 'bg-ok')} />
-                    {st}
+                  <span title={isScheduled(x) ? `Scheduled ${fmtSlot(outreach[x.founder.id].scheduledAt!)}` : undefined} className={cx('flex shrink-0 items-center gap-1.5 text-[11px]', st !== 'drafted' ? 'text-ok capitalize' : isDue(x) ? 'text-warn' : isScheduled(x) ? 't-num text-info' : 'text-dim capitalize')}>
+                    <span className={cx('size-1.5 rounded-full', st !== 'drafted' ? 'bg-ok' : isDue(x) ? 'bg-warn' : isScheduled(x) ? 'bg-info' : 'border border-line-strong')} />
+                    {label}
                   </span>
                 </button>
               </li>
@@ -127,9 +284,32 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                 <Button variant="quiet" className="!px-2" onClick={runPolish} disabled={ai.busy || !hasWebGPU()} title={hasWebGPU() ? `Runs ${MODEL} in your browser` : 'Needs a browser with WebGPU (Chrome/Edge)'}>
                   Polish with local AI
                 </Button>
+                <Button variant="quiet" className="!px-2" onClick={() => remove(m.founder.id, m.founder.name)}>
+                  Remove
+                </Button>
                 <span className="t-num ml-2 text-xs text-dim">{o.body.trim().split(/\s+/).filter(Boolean).length} words</span>
               </div>
-              <div className="flex items-center gap-4">
+              <div className="flex flex-wrap items-center gap-4">
+                {o.stage === 'drafted' &&
+                  (o.scheduledAt ? (
+                    <span className="flex items-center gap-2 text-xs text-mute">
+                      <label htmlFor="sched-at">Send at</label>
+                      <input
+                        id="sched-at"
+                        type="datetime-local"
+                        value={toLocalInput(o.scheduledAt)}
+                        onChange={(e) => e.target.value && update(m.founder.id, { scheduledAt: new Date(e.target.value).toISOString() })}
+                        className="t-num h-7 rounded border border-line bg-bg px-1 text-xs text-fg"
+                      />
+                      <button className="link" onClick={() => update(m.founder.id, { scheduledAt: null }, 'Unscheduled')}>
+                        Unschedule
+                      </button>
+                    </span>
+                  ) : (
+                    <button className="link text-xs text-mute" onClick={() => slot([m], `${m.founder.name} scheduled for {first}`)}>
+                      Schedule
+                    </button>
+                  ))}
                 <a href={mailtoLink(sendTo, testDraft)} className="link text-xs text-mute">
                   Mail app
                 </a>

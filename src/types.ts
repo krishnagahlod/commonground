@@ -98,6 +98,7 @@ export interface Outreach {
   body: string
   stage: Stage
   sentAt: string | null
+  scheduledAt?: string | null // a drafted email waiting for its send slot
   history: { stage: Stage; at: string }[]
   note: string
 }

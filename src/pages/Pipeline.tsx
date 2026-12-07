@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Match, Outreach, Profile, Stage } from '../types'
 import { Avatar, Empty, PageHead, cx } from '../ui'
 import { followUp } from '../lib/compose'
+import { fmtSlot } from '../lib/schedule'
 
 const STAGES: [Stage, string, string][] = [
   ['drafted', 'Drafted', 'border border-line-strong'],
@@ -34,7 +35,7 @@ export default function Pipeline({ profile, matches, outreach, update, openDraft
     const o = outreach[m.founder.id]
     if (o.stage === stage) return
     const at = new Date().toISOString()
-    update(m.founder.id, { stage, history: [...o.history, { stage, at }], sentAt: stage === 'sent' && !o.sentAt ? at : o.sentAt }, `${m.founder.name} moved to ${STAGES.find(([s]) => s === stage)![1]}`)
+    update(m.founder.id, { stage, history: [...o.history, { stage, at }], scheduledAt: null, sentAt: stage === 'sent' && !o.sentAt ? at : o.sentAt }, `${m.founder.name} moved to ${STAGES.find(([s]) => s === stage)![1]}`)
   }
 
   return (
@@ -103,6 +104,7 @@ export default function Pipeline({ profile, matches, outreach, update, openDraft
                           <p className="truncate text-xs text-mute">{m.startup.name}</p>
                         </div>
                       </div>
+                      {stage === 'drafted' && o.scheduledAt && <p className="t-num mt-2 text-[11px] text-info">Scheduled {fmtSlot(o.scheduledAt)}</p>}
                       {o.sentAt && <p className="t-num mt-2 text-[11px] text-dim">Sent {daysSince(o.sentAt)}d ago</p>}
                       {due && <p className="mt-1 text-xs text-warn">Follow-up due</p>}
                       <textarea

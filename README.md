@@ -15,6 +15,7 @@ Built for the Proofr founding-engineer assignment, with [Mapped](https://mpped.c
 | 02 People | Every founder is scored with transparent weights (shared school 35, shared employer 30, fellow IITian 10, sector 15, skills up to 16, CTO 6, stage 6, city 5). Each row says *why*. | `src/lib/rank.ts`, `src/pages/People.tsx` |
 | Profile | Experience, education, what you have in common (with points), the company, email confidence, and every source URL. | `src/pages/ProfileDrawer.tsx` |
 | 03 Emails | A template-first draft: each sentence comes from one ranked reason or one field you typed, with a "facts used" panel. Optional **Polish with local AI** runs Qwen2.5-1.5B in the browser (WebLLM/WebGPU) and the rewrite is rejected if it adds any name or number not in the draft. | `src/lib/compose.ts`, `src/lib/llm.ts` |
+| Campaign | Send window (days, hours, daily cap, minutes apart), **schedule all drafts** in ranked order or re-time one, pause/resume (missed slots are re-slotted, never burst), Due-now tray, remove from campaign, all undoable. | `src/lib/schedule.ts`, `src/pages/Emails.tsx` |
 | 04 Pipeline | Drafted → Sent → Replied → Meeting → Closed, notes, reply rate, and follow-up nudges after 5 days. | `src/pages/Pipeline.tsx` |
 | Data | The database, email confidence, mail providers, sources. | `src/pages/DataPage.tsx` |
 

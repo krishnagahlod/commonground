@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import rawDb from './data/db.json'
 import type { DB, Match, Outreach, Profile } from './types'
 import { rankAll } from './lib/rank'
 import { compose } from './lib/compose'
 import { DEMO_PROFILE, EMPTY_PROFILE, blankOutreach, useStored } from './lib/store'
+import { DEFAULT_CAMPAIGN, type Campaign } from './lib/schedule'
 import { Avatar, cx } from './ui'
 import Background from './pages/Background'
 import People from './pages/People'
@@ -30,6 +31,12 @@ export default function App() {
   // ?demo opens the app with the demo profile, so a reviewer lands on a populated map.
   const [profile, setProfile] = useStored<Profile>('cg.profile', new URLSearchParams(location.search).has('demo') ? DEMO_PROFILE : EMPTY_PROFILE)
   const [outreach, setOutreach] = useStored<Record<string, Outreach>>('cg.outreach', {})
+  const [campaign, setCampaign] = useStored<Campaign>('cg.campaign', DEFAULT_CAMPAIGN)
+  const [now, setNow] = useState(() => Date.now())
+  useEffect(() => {
+    const i = setInterval(() => setNow(Date.now()), 30_000)
+    return () => clearInterval(i)
+  }, [])
   const [tab, setTabState] = useState<Tab>(() => parseTab(location.hash.slice(1)) ?? (profile.name ? 'people' : 'background'))
   const [open, setOpen] = useState<Match | null>(null)
   const [selected, setSelected] = useState<string | null>(null)
@@ -65,6 +72,23 @@ export default function App() {
     },
     [outreach, setOutreach, notify],
   )
+
+  const remove = (id: string, name: string) => {
+    const before = outreach
+    setOutreach((all) => {
+      const { [id]: _, ...rest } = all
+      return rest
+    })
+    notify(`${name} removed from the campaign`, () => setOutreach(before))
+  }
+
+  // Scheduling runs in the tab: when a slot passes, the email moves to "Due now" for a one-click send.
+  const due = campaign.paused ? 0 : Object.values(outreach).filter((o) => o.stage === 'drafted' && o.scheduledAt && Date.parse(o.scheduledAt) <= now).length
+  const lastDue = useRef(due)
+  useEffect(() => {
+    if (due > lastDue.current) notify(`${due} scheduled email${due > 1 ? 's are' : ' is'} due. Send from the Emails page.`)
+    lastDue.current = due
+  }, [due, notify])
 
   function draft(ms: Match[]) {
     const before = outreach
@@ -179,7 +203,7 @@ export default function App() {
         <main id="main" tabIndex={-1} key={view} className="rise mx-auto outline-none w-full max-w-[1180px] px-5 py-10 sm:px-10 lg:py-14">
           {view === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
           {view === 'people' && <People matches={matches} outreach={outreach} onOpen={setOpen} onDraft={draft} />}
-          {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} selected={selected} setSelected={setSelected} />}
+          {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} setOutreach={setOutreach} remove={remove} notify={notify} campaign={campaign} setCampaign={setCampaign} now={now} selected={selected} setSelected={setSelected} />}
           {view === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
           {view === 'data' && <DataPage db={db} />}
         </main>

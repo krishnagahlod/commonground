@@ -6,6 +6,7 @@ import { rankAll, rankOne } from './rank'
 import { compose, inventedTerms } from './compose'
 import { DEMO_PROFILE } from './store'
 import { canonSchool } from './dict'
+import { DEFAULT_CAMPAIGN, nextSlots } from './schedule'
 
 const D = db as unknown as DB
 
@@ -86,4 +87,25 @@ describe('compose', () => {
       expect(inventedTerms(d.body, d.body)).toEqual([])
     }
   })
+})
+
+describe('schedule', () => {
+  const c = { ...DEFAULT_CAMPAIGN, days: [1, 2, 3, 4, 5], start: 10, end: 12, perDay: 3, gapMin: 30 }
+  it('fills the window, keeps the gap and cap, and skips the weekend', () => {
+    // Friday 7 Aug 2026, 11:02 local
+    const s = nextSlots(c, [], 4, new Date(2026, 7, 7, 11, 2))
+    expect(s.map((d) => [d.getDay(), d.getHours(), d.getMinutes()])).toEqual([
+      [5, 11, 5],
+      [5, 11, 35],
+      [1, 10, 0], // window closed at 12, Sat/Sun skipped
+      [1, 10, 30],
+    ])
+  })
+  it('respects already-scheduled sends and the daily cap', () => {
+    const taken = [new Date(2026, 7, 10, 10, 0).toISOString(), new Date(2026, 7, 10, 10, 30).toISOString()]
+    const s = nextSlots(c, taken, 2, new Date(2026, 7, 10, 9, 0))
+    expect(s[0].getHours() * 60 + s[0].getMinutes()).toBe(11 * 60) // third send on Monday
+    expect(s[1].getDate()).toBe(11) // Monday is full at 3
+  })
+  it('returns nothing for an empty window', () => expect(nextSlots({ ...c, days: [] }, [], 3)).toEqual([]))
 })
