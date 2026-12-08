@@ -145,6 +145,10 @@
     {
      "address": "squawk@plane.so",
      "source": "https://plane.so/blog/plane-raises-4m-seed"
+    },
+    {
+     "address": "careers@plane.so",
+     "source": "https://plane.so/careers"
     }
    ],
    "whyWorkHere": "Fast-growing open-source product with an India base and founders who build in public.",
@@ -320,6 +324,10 @@
     {
      "address": "help@spotdraft.com",
      "source": "https://www.spotdraft.com/about-us"
+    },
+    {
+     "address": "hiring@spotdraft.com",
+     "source": "https://www.spotdraft.com/careers"
     }
    ],
    "whyWorkHere": "Well-funded India-rooted SaaS with an AI-heavy roadmap and offices in Bengaluru and New York.",

@@ -7,6 +7,8 @@ import { companyKey, visitsIITB } from '../lib/rules'
 import { fmtDay, fmtRound } from '../lib/funding'
 
 const PAGE = 60
+// Published addresses that reach whoever hires (from the companies' own careers or about pages).
+const HIRING_INBOX = /^(careers?|jobs?|hiring|talent|recruit\w*|hr|people|work|joinus)@/i
 
 export default function Jobs({ profile, matches, outreach, funding, iitb, onApply, onEmail }: { profile: Profile; matches: Match[]; outreach: Record<string, Outreach>; funding: Map<string, Round>; iitb: boolean; onApply: (j: Job) => void; onEmail: (j: Job, m: Match) => void }) {
   const [jobs, setJobs] = useState<Job[] | null>(null)
@@ -123,6 +125,7 @@ export default function Jobs({ profile, matches, outreach, funding, iitb, onAppl
                 const applied = outreach[`job:${j.id}`]
                 const emailed = f && outreach[f.founder.id]
                 const fr = funding.get(companyKey(j.org))
+                const inbox = f?.startup.genericEmails.find((e) => HIRING_INBOX.test(e.address))
                 return (
                   <tr key={j.id} className="border-b border-line align-top">
                     <td className="py-3.5 pr-4">
@@ -134,6 +137,16 @@ export default function Jobs({ profile, matches, outreach, funding, iitb, onAppl
                       {iitb && visitsIITB(j.org) && (
                         <p className="text-xs text-warn" title="Recruits at IIT Bombay. The placement policy bans contacting it directly.">
                           Recruits at IITB
+                        </p>
+                      )}
+                      {/* Who to contact, in order: a hiring inbox the company published, then the founder. shortcut: the
+                          hiring manager named in the post comes first in the plan, but the feed's descriptions are mostly empty. */}
+                      {inbox && (
+                        <p className="text-xs text-mute">
+                          Hiring inbox: {inbox.address}{' '}
+                          <a href={inbox.source} target="_blank" rel="noreferrer" className="link" title="Where it is published">
+                            source ↗
+                          </a>
                         </p>
                       )}
                       {f && <p className="text-xs text-mute">Founder here: {f.founder.name}</p>}
