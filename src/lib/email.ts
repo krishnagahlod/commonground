@@ -1,6 +1,34 @@
 import type { Founder, Startup } from '../types'
 import { PATTERNS, applyPattern } from '../../scripts/patterns.mjs'
 
+/** Guessed addresses are built here, in the user's own browser, from the company's published format; they never ship in db.json. */
+export function localAddress(f: Founder, s: Startup | undefined): Founder {
+  const st = f.emailStatus
+  if (!st || st.address || st.confidence === 'none' || !s?.mail?.mx) return f
+  return { ...f, emailStatus: { ...st, address: applyPattern(s.mail.pattern ?? PATTERNS[0], f.name, s.domain) } }
+}
+
+/** Hex SHA-256 of a trimmed, lowercased address: the form Gravatar and the opt-out list both use. */
+export async function sha256(email: string) {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(email.trim().toLowerCase()))
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+/** Gravatar existence check (SHA-256 of the address, 404 if none), run from the user's browser. Only hits are cached. */
+export async function hasGravatar(address: string): Promise<boolean> {
+  const key = 'cg.gravatar.' + address.toLowerCase()
+  if (localStorage.getItem(key)) return true
+  const hash = await sha256(address)
+  const ok = await new Promise<boolean>((done) => {
+    const img = new Image()
+    img.onload = () => done(true)
+    img.onerror = () => done(false)
+    img.src = `https://gravatar.com/avatar/${hash}?d=404&s=1`
+  })
+  if (ok) localStorage.setItem(key, '1')
+  return ok
+}
+
 /** Reacher's vocabulary (check-if-email-exists `is_reachable`), applied to the evidence we could gather without SMTP. */
 export type Reach = 'safe' | 'risky' | 'unknown' | 'invalid'
 

@@ -16,8 +16,15 @@ assert.equal(new Set(founders.map((f) => f.id)).size, founders.length, 'duplicat
 for (const s of startups) assert.ok(s.sources?.length && s.domain && s.name, `startup ${s.id} missing source/domain`)
 for (const f of founders) assert.ok(ids.has(f.startupId) && f.sources?.length, `founder ${f.id} orphaned or unsourced`)
 
+// Only addresses a founder published themselves ship to every visitor (DPDP Act s.3(c)). Guessed and
+// pattern addresses are rebuilt in each user's own browser (src/lib/email.ts: localAddress).
+const EMAIL = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/gi
+const shipStatus = (st) => (!st || st.confidence === 'published' ? st : { confidence: st.confidence, address: null, gravatar: false, note: st.note?.replace(EMAIL, 'the address') })
+const gravatarConfirmed = Object.values(verified?.people ?? {}).filter((p) => p.gravatar).length
+
 const db = {
   builtAt: new Date().toISOString(),
+  stats: { gravatarConfirmed },
   startups: startups.map((s) => {
     const d = verified?.domains[s.id]
     return { ...s, tags: s.tags ?? [], stack: s.stack ?? [], genericEmails: s.genericEmails ?? [], mail: d ? { mx: d.mx, provider: d.provider, pattern: d.pattern, evidence: d.patternEvidence, checkedAt: verified.checkedAt } : undefined }
@@ -27,9 +34,10 @@ const db = {
     education: f.education ?? [],
     pastCompanies: f.pastCompanies ?? [],
     expertise: f.expertise ?? [],
-    emailStatus: verified?.people[f.id],
+    emailStatus: shipStatus(verified?.people[f.id]),
   })),
 }
+assert.ok(db.founders.every((f) => f.emailStatus?.confidence === 'published' || !f.emailStatus?.address), 'a guessed address would ship')
 mkdirSync(new URL('../src/data', import.meta.url), { recursive: true })
 writeFileSync(new URL('../src/data/db.json', import.meta.url), JSON.stringify(db))
 console.log(`db.json: ${db.startups.length} startups, ${db.founders.length} founders, verification ${verified ? 'merged' : 'missing'}`)

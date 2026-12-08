@@ -3,12 +3,14 @@ import type { Match, Outreach, Profile, Stage } from '../types'
 import { Avatar, Empty, PageHead, cx } from '../ui'
 import { followUp } from '../lib/compose'
 import { fmtSlot } from '../lib/schedule'
+import { iitbRulesApply } from '../lib/rules'
 
 const STAGES: [Stage, string, string][] = [
   ['drafted', 'Drafted', 'border border-line-strong'],
   ['sent', 'Sent', 'bg-info'],
   ['replied', 'Replied', 'bg-ok'],
   ['meeting', 'Meeting', 'bg-fg'],
+  ['offer', 'Offer', 'bg-ok'],
   ['closed', 'Closed', 'bg-dim'],
 ]
 const FOLLOW_UP_DAYS = 5
@@ -30,12 +32,12 @@ export default function Pipeline({ profile, matches, outreach, update, openDraft
 
   const count = (s: Stage) => items.filter((m) => outreach[m.founder.id].stage === s).length
   const sent = items.filter((m) => outreach[m.founder.id].sentAt).length
-  const replied = count('replied') + count('meeting')
+  const replied = count('replied') + count('meeting') + count('offer')
   const move = (m: Match, stage: Stage) => {
     const o = outreach[m.founder.id]
     if (o.stage === stage) return
     const at = new Date().toISOString()
-    update(m.founder.id, { stage, history: [...o.history, { stage, at }], scheduledAt: null, sentAt: stage === 'sent' && !o.sentAt ? at : o.sentAt }, `${m.founder.name} moved to ${STAGES.find(([s]) => s === stage)![1]}`)
+    update(m.founder.id, { stage, history: [...o.history, { stage, at }], scheduledAt: null, sentAt: stage === 'sent' && !o.sentAt ? at : o.sentAt }, stage === 'offer' && iitbRulesApply(profile) ? `${m.startup.name}: offer logged. Report it to the Placement Office within one working day.` : `${m.founder.name} moved to ${STAGES.find(([s]) => s === stage)![1]}`)
   }
 
   return (
@@ -60,7 +62,7 @@ export default function Pipeline({ profile, matches, outreach, update, openDraft
         ))}
       </dl>
 
-      <div className="mt-8 grid gap-3 md:grid-cols-3 xl:grid-cols-5">
+      <div className="mt-8 grid gap-3 md:grid-cols-3 xl:grid-cols-6">
         {STAGES.map(([stage, label, dot]) => (
           <section
             key={stage}

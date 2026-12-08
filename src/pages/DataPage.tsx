@@ -8,7 +8,7 @@ export default function DataPage({ db }: { db: DB }) {
   const [open, setOpen] = useState<string | null>(null)
   const conf = db.founders.reduce<Record<string, number>>((t, f) => ({ ...t, [f.emailStatus?.confidence ?? 'none']: (t[f.emailStatus?.confidence ?? 'none'] ?? 0) + 1 }), {})
   const providers = Object.entries(db.startups.reduce<Record<string, number>>((t, s) => (s.mail?.provider ? { ...t, [s.mail.provider]: (t[s.mail.provider] ?? 0) + 1 } : t), {})).sort((a, b) => b[1] - a[1])
-  const gravatar = db.founders.filter((f) => f.emailStatus?.gravatar).length
+  const gravatar = db.stats?.gravatarConfirmed ?? 0
   const withSchool = db.founders.filter((f) => f.education.length).length
   const mx = db.startups.filter((s) => s.mail?.mx).length
 

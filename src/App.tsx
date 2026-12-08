@@ -3,6 +3,9 @@ import rawDb from './data/db.json'
 import type { DB, Match, Outreach, Profile } from './types'
 import { rankAll } from './lib/rank'
 import { compose } from './lib/compose'
+import { localAddress } from './lib/email'
+import { suppressed } from './lib/optout'
+import { iitbRulesApply } from './lib/rules'
 import { DEMO_PROFILE, EMPTY_PROFILE, blankOutreach, useStored } from './lib/store'
 import { DEFAULT_CAMPAIGN, type Campaign } from './lib/schedule'
 import { Avatar, cx } from './ui'
@@ -13,7 +16,9 @@ import Emails, { TEST_MODE } from './pages/Emails'
 import Pipeline from './pages/Pipeline'
 import DataPage from './pages/DataPage'
 
-const db = rawDb as unknown as DB
+const shipped = rawDb as unknown as DB
+const startupById = new Map(shipped.startups.map((s) => [s.id, s]))
+const db: DB = { ...shipped, founders: shipped.founders.map((f) => localAddress(f, startupById.get(f.startupId))) }
 const TABS = [
   ['background', '01', 'Background'],
   ['people', '02', 'People'],
@@ -55,6 +60,13 @@ export default function App() {
   }, [])
 
   const matches = useMemo(() => rankAll(profile, db.founders, db.startups), [profile])
+  const iitb = iitbRulesApply(profile)
+  // People who used the public opt-out page: hidden from People, and Emails refuses to send to them.
+  const [optedOut, setOptedOut] = useState<Set<string>>(() => new Set())
+  useEffect(() => {
+    suppressed([...new Set(db.founders.map((f) => f.emailStatus?.address).filter((a): a is string => !!a))]).then(setOptedOut)
+  }, [])
+  const reachable = useMemo(() => matches.filter((m) => !optedOut.has(m.founder.emailStatus?.address ?? '')), [matches, optedOut])
   const [toast, setToast] = useState<{ id: number; msg: string; undo?: () => void } | null>(null)
   const notify = useCallback((msg: string, undo?: () => void) => setToast({ id: Date.now(), msg, undo }), [])
   useEffect(() => {
@@ -137,12 +149,12 @@ export default function App() {
       </a>
     ))
   const brand = (
-    <a href="#background" className="flex items-center gap-2.5" aria-label="CommonGround home">
+    <a href="#background" className="flex items-center gap-2.5" aria-label="Way In home">
       <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden>
         <circle cx="12" cy="16" r="8" fill="none" stroke="currentColor" strokeWidth="2.2" />
         <circle cx="20" cy="16" r="8" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="2.2" />
       </svg>
-      <span className="text-[15px] font-semibold tracking-[-0.02em]">CommonGround</span>
+      <span className="text-[15px] font-semibold tracking-[-0.02em]">Way In</span>
     </a>
   )
 
@@ -157,7 +169,7 @@ export default function App() {
       </a>
       <aside className="sticky top-0 hidden h-dvh flex-col border-r border-line px-4 py-6 lg:flex">
         <div className="px-1.5">{brand}</div>
-        <p className="mt-2 px-1.5 text-xs leading-relaxed text-dim">Warm cold emails to founders of Indian startups</p>
+        <p className="mt-2 px-1.5 text-xs leading-relaxed text-dim">Find who is hiring, and your way in</p>
         <nav aria-label="Main" className="mt-8 space-y-0.5">{nav(false)}</nav>
 
         <div className="mt-auto space-y-4">
@@ -202,8 +214,8 @@ export default function App() {
 
         <main id="main" tabIndex={-1} key={view} className="rise mx-auto outline-none w-full max-w-[1180px] px-5 py-10 sm:px-10 lg:py-14">
           {view === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
-          {view === 'people' && <People matches={matches} outreach={outreach} onOpen={setOpen} onDraft={draft} />}
-          {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} setOutreach={setOutreach} remove={remove} notify={notify} campaign={campaign} setCampaign={setCampaign} now={now} selected={selected} setSelected={setSelected} />}
+          {view === 'people' && <People matches={reachable} outreach={outreach} onOpen={setOpen} onDraft={draft} iitb={iitb} />}
+          {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} setOutreach={setOutreach} remove={remove} notify={notify} campaign={campaign} setCampaign={setCampaign} now={now} optedOut={optedOut} selected={selected} setSelected={setSelected} />}
           {view === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
           {view === 'data' && <DataPage db={db} />}
         </main>
@@ -225,7 +237,7 @@ export default function App() {
         )}
       </div>
 
-      {open && <ProfileDrawer notify={notify} m={open} drafted={!!outreach[open.founder.id]} onClose={() => setOpen(null)} onDraft={() => (outreach[open.founder.id] ? (setSelected(open.founder.id), setOpen(null), setTab('emails')) : draft([open]))} />}
+      {open && <ProfileDrawer iitb={iitb} notify={notify} m={open} drafted={!!outreach[open.founder.id]} onClose={() => setOpen(null)} onDraft={() => (outreach[open.founder.id] ? (setSelected(open.founder.id), setOpen(null), setTab('emails')) : draft([open]))} />}
     </div>
   )
 }

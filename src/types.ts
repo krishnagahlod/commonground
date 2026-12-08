@@ -56,6 +56,7 @@ export interface EmailStatus {
 
 export interface DB {
   builtAt: string
+  stats?: { gravatarConfirmed: number }
   startups: Startup[]
   founders: Founder[]
 }
@@ -74,6 +75,7 @@ export interface Profile {
   proudestBuild: string
   link: string
   ask: 'internship' | 'full-time' | 'chat'
+  placementRegistered?: boolean // IITB students: registered with the Placement Office (the policy then applies)
 }
 
 export interface Reason {
@@ -90,7 +92,7 @@ export interface Match {
   reasons: Reason[]
 }
 
-export type Stage = 'drafted' | 'sent' | 'replied' | 'meeting' | 'closed'
+export type Stage = 'drafted' | 'sent' | 'replied' | 'meeting' | 'offer' | 'closed'
 
 export interface Outreach {
   founderId: string
@@ -101,4 +103,5 @@ export interface Outreach {
   scheduledAt?: string | null // a drafted email waiting for its send slot
   history: { stage: Stage; at: string }[]
   note: string
+  permission?: boolean // the user confirmed Placement Office permission to contact this company
 }

@@ -7,6 +7,7 @@ import { compose, inventedTerms } from './compose'
 import { DEMO_PROFILE } from './store'
 import { canonSchool } from './dict'
 import { DEFAULT_CAMPAIGN, nextSlots } from './schedule'
+import { campusListLoaded, iitbRulesApply, visitsIITB } from './rules'
 
 const D = db as unknown as DB
 
@@ -108,4 +109,20 @@ describe('schedule', () => {
     expect(s[1].getDate()).toBe(11) // Monday is full at 3
   })
   it('returns nothing for an empty window', () => expect(nextSlots({ ...c, days: [] }, [], 3)).toEqual([]))
+})
+
+describe('IITB placement rules', () => {
+  it.skipIf(!campusListLoaded)('flags campus recruiters by name, ignoring suffixes, and nothing else', () => {
+    expect(visitsIITB('Razorpay')).toBe(true)
+    expect(visitsIITB('Juspay')).toBe(true) // listed as "Juspay Technologies"
+    expect(visitsIITB('Composio')).toBe(false)
+    expect(visitsIITB('Labs')).toBe(false) // a name that is only a suffix never matches
+  })
+  it('applies to registered IITB students until 31 Mar 2027 only', () => {
+    const p = { ...DEMO_PROFILE, schools: ['IIT Bombay'] }
+    expect(iitbRulesApply(p, Date.parse('2027-03-31T23:00:00+05:30'))).toBe(true)
+    expect(iitbRulesApply(p, Date.parse('2027-04-01T00:00:00+05:30'))).toBe(false)
+    expect(iitbRulesApply({ ...p, placementRegistered: false }, Date.parse('2026-12-08'))).toBe(false)
+    expect(iitbRulesApply({ ...p, schools: ['IIT Delhi'] }, Date.parse('2026-12-08'))).toBe(false)
+  })
 })

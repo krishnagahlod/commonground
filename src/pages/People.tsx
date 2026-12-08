@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Match, Outreach } from '../types'
 import { Avatar, Button, Chip, EmailBadge, PageHead, ReasonTag, Score } from '../ui'
+import { visitsIITB } from '../lib/rules'
 
-export default function People({ matches, outreach, onOpen, onDraft }: { matches: Match[]; outreach: Record<string, Outreach>; onOpen: (m: Match) => void; onDraft: (ms: Match[]) => void }) {
+export default function People({ matches, outreach, onOpen, onDraft, iitb }: { matches: Match[]; outreach: Record<string, Outreach>; onOpen: (m: Match) => void; onDraft: (ms: Match[]) => void; iitb: boolean }) {
   const [q, setQ] = useState('')
   const [sector, setSector] = useState<string | null>(null)
   const [reachable, setReachable] = useState(false)
@@ -137,6 +138,11 @@ export default function People({ matches, outreach, onOpen, onDraft }: { matches
                   </td>
                   <td className="py-3.5 pr-4">
                     <p>{m.startup.name}</p>
+                    {iitb && visitsIITB(m.startup.name) && (
+                      <p className="text-xs text-warn" title="Recruits at IIT Bombay. The placement policy bans contacting it directly.">
+                        Recruits at IITB
+                      </p>
+                    )}
                     <p className="text-xs text-mute">{[m.startup.sector, m.startup.stage, m.startup.city].filter(Boolean).join(' · ')}</p>
                   </td>
                   <td className="py-3.5 pr-4">

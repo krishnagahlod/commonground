@@ -1,7 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Match } from '../types'
 import { Avatar, Button, EmailBadge, cx } from '../ui'
-import { assess, type Reach } from '../lib/email'
+import { assess, hasGravatar, type Reach } from '../lib/email'
+import { IITB_POLICY_URL, visitsIITB } from '../lib/rules'
 
 const REACH: Record<Reach, [string, string]> = {
   safe: ['Safe', 'bg-ok-tint text-ok'],
@@ -18,9 +19,16 @@ const host = (u: string) => {
   }
 }
 
-export default function ProfileDrawer({ m, onClose, onDraft, drafted, notify }: { m: Match; onClose: () => void; onDraft: () => void; drafted: boolean; notify: (msg: string) => void }) {
+export default function ProfileDrawer({ m, onClose, onDraft, drafted, notify, iitb }: { m: Match; onClose: () => void; onDraft: () => void; drafted: boolean; notify: (msg: string) => void; iitb: boolean }) {
   const { founder: f, startup: s } = m
-  const a = assess(f, s)
+  // The check is keyed by address, so a result for one person never shows on another.
+  const address = f.emailStatus?.address ?? ''
+  const [hit, setHit] = useState('')
+  useEffect(() => {
+    if (address) hasGravatar(address).then((ok) => ok && setHit(address))
+  }, [address])
+  const gravatar = !!address && hit === address
+  const a = assess(f.emailStatus ? { ...f, emailStatus: { ...f.emailStatus, gravatar } } : f, s)
   // Esc closes; the page behind stops scrolling; focus moves into the dialog and back to the opener on close.
   const close = useRef(onClose)
   useEffect(() => {
@@ -70,6 +78,16 @@ export default function ProfileDrawer({ m, onClose, onDraft, drafted, notify }: 
                 </a>
               ))}
             </div>
+          )}
+
+          {iitb && visitsIITB(s.name) && (
+            <p role="note" className="mt-6 rounded-md border border-warn/40 bg-warn-tint/60 p-3 text-sm text-warn">
+              {s.name} recruits at IIT Bombay. Until 31 March 2027 the{' '}
+              <a href={IITB_POLICY_URL} target="_blank" rel="noreferrer" className="link">
+                placement policy
+              </a>{' '}
+              bans contacting it directly; go through your Department Representative or the Placement Office.
+            </p>
           )}
 
           <section className="mt-8 rounded-lg border border-line bg-surface p-5">

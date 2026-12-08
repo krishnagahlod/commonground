@@ -24,4 +24,7 @@ dist-ssr
 *.sw?
 .vercel
 
-.vercel
+# Holds guessed founder addresses; kept local, never published (see scripts/build-db.mjs)
+data/email-verification.json
+# Private: IITB campus recruiters from InternPrep's placement data (scripts/build-campus.mjs)
+src/data/campus-iitb.json

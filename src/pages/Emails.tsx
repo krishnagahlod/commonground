@@ -4,6 +4,14 @@ import { Button, EmailBadge, Empty, PageHead, cx } from '../ui'
 import { compose, gmailLink, mailtoLink } from '../lib/compose'
 import { MODEL, hasWebGPU, polish } from '../lib/llm'
 import { type Campaign, fmtSlot, nextSlots, toLocalInput } from '../lib/schedule'
+import { IITB_POLICY_URL, iitbRulesApply, visitsIITB } from '../lib/rules'
+import { OPT_OUT_URL } from '../lib/optout'
+
+// Added to every email at send time, outside the editable draft, so neither edits nor the AI polish can drop it.
+const FOOTER = `
+
+--
+If you'd rather not get emails like this: ${OPT_OUT_URL}`
 
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 const HOURS = Array.from({ length: 24 }, (_, h) => h)
@@ -24,11 +32,12 @@ type Props = {
   campaign: Campaign
   setCampaign: (c: Campaign) => void
   now: number
+  optedOut: Set<string>
   selected: string | null
   setSelected: (id: string) => void
 }
 
-export default function Emails({ profile, setProfile, matches, outreach, update, setOutreach, remove, notify, campaign, setCampaign, now, selected, setSelected }: Props) {
+export default function Emails({ profile, setProfile, matches, outreach, update, setOutreach, remove, notify, campaign, setCampaign, now, optedOut, selected, setSelected }: Props) {
   const queue = matches.filter((m) => outreach[m.founder.id])
   const m = queue.find((x) => x.founder.id === selected) ?? queue[0]
   const [ai, setAi] = useState<{ busy: boolean; status: string; warn?: string }>({ busy: false, status: '' })
@@ -51,10 +60,16 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   const scheduled = drafts.filter(isScheduled).sort((a, b) => outreach[a.founder.id].scheduledAt!.localeCompare(outreach[b.founder.id].scheduledAt!))
   const dueNow = scheduled.filter(isDue)
   const sentCount = queue.filter((x) => outreach[x.founder.id].sentAt).length
-  const replied = queue.filter((x) => ['replied', 'meeting'].includes(outreach[x.founder.id].stage)).length
+  const replied = queue.filter((x) => ['replied', 'meeting', 'offer'].includes(outreach[x.founder.id].stage)).length
+
+  // IITB placement policy: nothing is sent or scheduled without the user confirming permission for that company.
+  const rules = iitbRulesApply(profile)
+  const blocked = (x: Match) => optedOut.has(x.founder.emailStatus?.address ?? '') || (rules && !outreach[x.founder.id].permission)
 
   // Give each listed draft the next free slot, in ranked order, as one undoable change.
-  function slot(list: Match[], label: string) {
+  function slot(all: Match[], label: string) {
+    const list = all.filter((x) => !blocked(x))
+    if (!list.length) return notify('Confirm Placement Office permission for each company first (above the email).')
     const ids = new Set(list.map((x) => x.founder.id))
     const taken = scheduled.filter((x) => !ids.has(x.founder.id)).map((x) => outreach[x.founder.id].scheduledAt!)
     const times = nextSlots(campaign, taken, list.length, new Date(now))
@@ -67,7 +82,9 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
       })
       return next
     })
-    notify(label.replace('{first}', fmtSlot(times[0].toISOString())), () => setOutreach(() => before))
+    const waiting = all.length - list.length
+    const msg = label.replace('{first}', fmtSlot(times[0].toISOString())).replace('{n}', `${list.length} email${list.length > 1 ? 's' : ''}`)
+    notify(waiting ? `${msg}. ${waiting} still need Placement Office permission.` : msg, () => setOutreach(() => before))
   }
   function clearSchedule() {
     const before = outreach
@@ -84,7 +101,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
   const facts = compose(profile, m).facts
   const to = m.founder.emailStatus?.address ?? ''
   const sendTo = TEST_MODE ? profile.email : to
-  const testDraft = { subject: `[TEST → ${to || 'no address'}] ${o.subject}`, body: o.body }
+  const testDraft = { subject: `[TEST → ${to || 'no address'}] ${o.subject}`, body: o.body + FOOTER }
 
   async function runPolish() {
     setAi({ busy: true, status: 'Loading model…' })
@@ -143,7 +160,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
             <Button variant="ghost" onClick={togglePause}>
               {campaign.paused ? 'Resume' : 'Pause'}
             </Button>
-            <Button variant="primary" onClick={() => slot(unscheduled, `Scheduled ${unscheduled.length} email${unscheduled.length > 1 ? 's' : ''}; first at {first}`)} disabled={!unscheduled.length}>
+            <Button variant="primary" onClick={() => slot(unscheduled, 'Scheduled {n}; first at {first}')} disabled={!unscheduled.length}>
               {unscheduled.length ? `Schedule ${unscheduled.length} draft${unscheduled.length > 1 ? 's' : ''}` : 'All drafts scheduled'}
             </Button>
           </div>
@@ -265,6 +282,28 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                 {profile.email && <span className="font-mono text-fg">{profile.email}</span>}
               </div>
             )}
+            {optedOut.has(to) && (
+              <p role="alert" className="border-b border-line bg-warn-tint/60 px-5 py-2.5 text-xs text-warn">
+                {m.founder.name} asked not to be contacted through Way In. This email can’t be sent.
+              </p>
+            )}
+            {rules && (
+              <div className="border-b border-line px-5 py-2.5 text-xs">
+                {visitsIITB(m.startup.name) && (
+                  <p className="mb-1.5 text-warn">
+                    {m.startup.name} recruits at IIT Bombay. The{' '}
+                    <a href={IITB_POLICY_URL} target="_blank" rel="noreferrer" className="link">
+                      placement policy
+                    </a>{' '}
+                    bans contacting it directly.
+                  </p>
+                )}
+                <label className="flex items-center gap-2 text-mute">
+                  <input type="checkbox" checked={!!o.permission} onChange={(e) => update(m.founder.id, { permission: e.target.checked })} />
+                  I have the Placement Office’s permission to contact {m.startup.name}
+                </label>
+              </div>
+            )}
             <label className="flex items-center gap-3 border-b border-line px-5 py-3">
               <span className="w-14 text-sm text-mute">Subject</span>
               <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 rounded-sm bg-transparent text-[15px] font-medium tracking-[-0.01em] focus-visible:outline-offset-4" />
@@ -276,6 +315,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
               rows={15}
               className="block w-full resize-y bg-transparent px-5 py-4 text-[15px] leading-relaxed focus-visible:outline-offset-[-6px]"
             />
+            <p className="px-5 pb-3 text-xs text-dim">Added below your signature: “If you’d rather not get emails like this: {OPT_OUT_URL.replace('https://', '')}”</p>
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3">
               <div className="flex flex-wrap items-center gap-1">
                 <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, compose(profile, m), 'Draft reset to the template')}>
@@ -306,14 +346,16 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                       </button>
                     </span>
                   ) : (
-                    <button className="link text-xs text-mute" onClick={() => slot([m], `${m.founder.name} scheduled for {first}`)}>
+                    <button className="link text-xs text-mute disabled:opacity-40" disabled={blocked(m)} onClick={() => slot([m], `${m.founder.name} scheduled for {first}`)}>
                       Schedule
                     </button>
                   ))}
-                <a href={mailtoLink(sendTo, testDraft)} className="link text-xs text-mute">
-                  Mail app
-                </a>
-                <Button variant="primary" onClick={send} disabled={!sendTo}>
+                {!blocked(m) && (
+                  <a href={mailtoLink(sendTo, testDraft)} className="link text-xs text-mute">
+                    Mail app
+                  </a>
+                )}
+                <Button variant="primary" onClick={send} disabled={!sendTo || blocked(m)} title={blocked(m) ? 'Confirm Placement Office permission first' : undefined}>
                   {o.stage === 'drafted' ? 'Send test via Gmail' : 'Send again'}
                 </Button>
               </div>

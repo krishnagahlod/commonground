@@ -1,4 +1,16 @@
-# CommonGround
+# Way In (formerly CommonGround)
+
+**Find who is hiring, the person there you share the most with, and send a short, true email.** A golash app (wayin.golash.in, in progress on the `platform` branch).
+
+> The version submitted to Proofr on 7 Dec 2026 is preserved at the tag [`proofr-submission`](https://github.com/krishnagahlod/commonground/tree/proofr-submission) and stays live at https://commonground-krishna.vercel.app.
+
+**New on this branch**
+- **IIT Bombay placement rules** (`src/lib/rules.ts`). Companies that recruit at IITB are flagged, using names only from `src/data/campus-iitb.json`, built by `scripts/build-campus.mjs`. That file is private and not in this repo; without it, the app says it can't flag them. Until 31 Mar 2027, registered students must confirm Placement Office permission for each company before a send or a scheduled send. Logging an offer reminds you to report it within one working day.
+- **Opt-out page** at `/opt-out` and a suppression list in the shared golash Supabase project (Opportunity OS migration 0029). Only SHA-256 hashes are stored. Every email gets a footer line linking to the page.
+- **Guessed addresses stay on the device.** `db.json` ships only addresses that founders published themselves. Guesses are built in the browser (`localAddress`), and the Gravatar check runs there too.
+
+---
+
 
 **Warm cold emails to founders of Indian startups.** Upload your CV, see 108 founders across 56 Indian startups ranked by what you actually share with them (school, employer, sector, skills), open each person's profile, review a short email built only from true, sourced facts, send it, and track what happens next.
 

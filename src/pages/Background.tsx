@@ -2,6 +2,9 @@ import { useState } from 'react'
 import type { Profile } from '../types'
 import { Button, Chip, PageHead, cx } from '../ui'
 import { CITIES, SECTORS, STAGES, canonSchool, canonSkill } from '../lib/dict'
+import { IITB_POLICY_URL, IITB_RULE_ENDS, campusListLoaded } from '../lib/rules'
+
+const IITB_SEASON = Date.now() < IITB_RULE_ENDS
 import { cvSections, extractProfile, pdfToText } from '../lib/extract'
 import { DEMO_PROFILE } from '../lib/store'
 
@@ -51,7 +54,7 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
     <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr]">
       <section>
         <PageHead n="01" kicker="Your background" title="Start with you.">
-          Upload your CV. It is read in your browser and never uploaded. CommonGround pulls out the facts that make an email warm, then ranks <span className="text-fg">108 founders of Indian startups</span> by what you share with them.
+          Upload your CV. It is read in your browser and never uploaded. Way In pulls out the facts that make an email warm, then ranks <span className="text-fg">108 founders of Indian startups</span> by what you share with them.
         </PageHead>
 
         <label
@@ -107,7 +110,7 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
 
       <section className="rounded-lg border border-line bg-surface p-6 sm:p-8">
         <div className="flex items-baseline justify-between gap-4">
-          <h2 className="t-big">What CommonGround read</h2>
+          <h2 className="t-big">What Way In read</h2>
           {readFrom && <span className="label truncate">from {readFrom}</span>}
         </div>
         <p className="mt-1.5 text-sm text-mute">Check and edit. Every fact here can end up in an email, so keep only what is true.</p>
@@ -157,6 +160,32 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
             </Chip>
           ))}
         </Group>
+        {profile.schools.includes('IIT Bombay') && IITB_SEASON && (
+          <div className="border-t border-line py-4 text-sm">
+            <p className="label">IIT Bombay placement rules</p>
+            <label className="mt-2.5 flex items-center gap-2">
+              <input type="checkbox" checked={profile.placementRegistered !== false} onChange={(e) => set('placementRegistered', e.target.checked)} />
+              I am registered with the Placement Office this season
+            </label>
+            {profile.placementRegistered !== false && (
+              <ul className="mt-2.5 list-disc space-y-1 pl-5 text-mute">
+                <li>Until 31 March 2027 you need the Placement Office’s permission to apply off-campus. Way In asks you to confirm it for each company before anything is sent.</li>
+                <li>
+                  Contacting companies that recruit at IIT Bombay directly is banned.{' '}
+                  {campusListLoaded ? 'Way In marks them.' : 'This version cannot mark them yet, so check each company with the Placement Office.'}
+                </li>
+                <li>Report any off-campus offer within one working day.</li>
+                <li>
+                  Read the{' '}
+                  <a href={IITB_POLICY_URL} target="_blank" rel="noreferrer" className="link text-fg">
+                    2026-27 student placement policy
+                  </a>
+                  . Breaking it can mean debarment from placements.
+                </li>
+              </ul>
+            )}
+          </div>
+        )}
         <label className="mt-5 block border-t border-line pt-4">
           <span className="label">One thing you built that you’re proud of</span>
           <textarea
