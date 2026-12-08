@@ -1,4 +1,5 @@
-import type { Match, Profile } from '../types'
+import type { Ask, JobRef, Match, Profile } from '../types'
+import { ROLES, rolesFor } from './roles'
 
 export interface Draft {
   subject: string
@@ -14,14 +15,22 @@ const clean = (s: string) => s.trim().replace(/\.$/, '')
  * Template-first email: every sentence is built from one ranked reason or one field the user
  * typed, so nothing in it can be untrue. Short on purpose: founders read on phones.
  */
-export function compose(p: Profile, m: Match): Draft {
+/** The ask a new draft starts with: a chat if that's what the user asked for, the job otherwise. */
+export const defaultAsk = (p: Profile): Ask => (p.ask === 'chat' ? 'chat' : 'job')
+
+export function compose(p: Profile, m: Match, x: { ask?: Ask; job?: JobRef } = {}): Draft {
+  const { job } = x
+  const want = x.ask ?? defaultAsk(p)
   const { founder: f, startup: s, reasons } = m
   const facts: Draft['facts'] = []
   const by = (k: string) => reasons.find((r) => r.kind === k)
   const mySchool = p.schools[0] ?? ''
   const final = p.gradYear && +p.gradYear - new Date().getFullYear() <= 1
   const me = final ? 'a final-year student' : `a student${p.gradYear ? ` (class of ${p.gradYear})` : ''}`
-  const role = p.ask === 'full-time' ? 'full-time engineering role' : 'engineering internship'
+  // The role this email is about: the job, else the role this company fits, else the first one picked, else engineering.
+  const fitId = reasons.find((r) => r.kind === 'role')?.hook
+  const noun = (ROLES.find((r) => r.id === fitId) ?? rolesFor(p)[0])?.noun ?? 'engineering'
+  const role = job ? `${clean(job.title)} role` : p.ask === 'full-time' ? `full-time ${noun} role` : `${noun} internship`
 
   // Opener: the strongest piece of common ground, said once, plainly.
   let opener: string
@@ -41,18 +50,25 @@ export function compose(p: Profile, m: Match): Draft {
 
   const why = `${s.name} is working on something I care about: ${clean(s.oneLiner).replace(/^./, (c) => c.toLowerCase())}.`
   facts.push({ fact: `${s.name}: ${s.oneLiner}`, source: s.sources[0] })
+  const opening = job ? `I saw the ${clean(job.title)} opening.` : ''
+  if (job) facts.push({ fact: `${s.name} is hiring: ${job.title}`, source: job.url })
 
   const skills = by('skills')
   const fit = skills ? `I build with ${skills.hook}, which is close to what your team works on.` : ''
   if (skills) facts.push({ fact: `Shared skills: ${skills.hook}`, source: null })
 
-  const proof = p.proudestBuild ? `Most recently I built ${clean(p.proudestBuild)}.` : ''
+  const url = p.proofUrl?.trim()
+  const proof = p.proudestBuild ? `Most recently I built ${clean(p.proudestBuild)}${url ? ` (${url})` : ''}.` : url ? `Here is some of my recent work: ${url}.` : ''
+  if (url) facts.push({ fact: 'Your proof of work', source: url })
+  const a = job ? 'the' : /^[aeiou]/i.test(role) ? 'an' : 'a'
   const ask =
-    p.ask === 'chat'
+    want === 'chat'
       ? `Would you be open to a 15-minute chat? I'd value your view on ${s.sector === 'AI' ? 'building AI' : s.sector.toLowerCase()} in India.`
-      : `Would you be open to a 15-minute call about an ${role} at ${s.name}? I can start immediately.`
+      : want === 'referral'
+        ? `Would you be open to referring me for ${a} ${role} at ${s.name}, or pointing me to the person hiring for it?`
+        : `Would you be open to a 15-minute call about ${a} ${role} at ${s.name}? I can start immediately.`
 
-  const body = [`Hi ${first(f.name)},`, [opener, why].join(' '), [fit, proof].filter(Boolean).join(' '), ask, `Thanks,\n${p.name}${p.link ? `\n${p.link}` : ''}`]
+  const body = [`Hi ${first(f.name)},`, [opener, why, opening].filter(Boolean).join(' '), [fit, proof].filter(Boolean).join(' '), ask, `Thanks,\n${p.name}${p.link ? `\n${p.link}` : ''}`]
     .filter(Boolean)
     .join('\n\n')
 
@@ -61,9 +77,10 @@ export function compose(p: Profile, m: Match): Draft {
   return { subject: subject.replace(/\s+/g, ' ').trim(), body, facts }
 }
 
-export function followUp(p: Profile, m: Match): Draft {
+/** A short bump in the same thread. `subject` is the one actually sent, so the reply threads. */
+export function followUp(p: Profile, m: Match, subject = compose(p, m).subject): Draft {
   return {
-    subject: `Re: ${compose(p, m).subject}`,
+    subject: subject.startsWith('Re: ') ? subject : `Re: ${subject}`,
     body: `Hi ${first(m.founder.name)},\n\nBumping this in case it got buried. Happy to send a short note on what I'd work on at ${m.startup.name} first, if that's easier.\n\nThanks,\n${p.name}`,
     facts: [],
   }

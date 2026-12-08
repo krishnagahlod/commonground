@@ -33,9 +33,11 @@ export const DEMO_PROFILE: Profile = {
   proudestBuild: 'golash.in, five AI tools for students, including an interview-prep coach and an opportunity tracker',
   link: 'https://golash.in',
   ask: 'internship',
+  roles: ['ai-pm', 'fde'],
+  proofUrl: '',
 }
 
-export const EMPTY_PROFILE: Profile = { ...DEMO_PROFILE, name: '', headline: '', schools: [], gradYear: '', skills: [], interests: [], cities: [], stages: [], proudestBuild: '', link: '' }
+export const EMPTY_PROFILE: Profile = { ...DEMO_PROFILE, name: '', headline: '', schools: [], gradYear: '', skills: [], interests: [], cities: [], stages: [], proudestBuild: '', link: '', roles: [], proofUrl: '' }
 
 export const blankOutreach = (founderId: string, subject: string, body: string): Outreach => ({
   founderId,

@@ -75,11 +75,13 @@ export interface Profile {
   proudestBuild: string
   link: string
   ask: 'internship' | 'full-time' | 'chat'
+  roles: string[] // ids from src/data/roles.json
+  proofUrl: string // proof of work the email links to (a demo, teardown, PRD)
   placementRegistered?: boolean // IITB students: registered with the Placement Office (the policy then applies)
 }
 
 export interface Reason {
-  kind: 'school' | 'alumni' | 'company' | 'skills' | 'sector' | 'expertise' | 'city' | 'stage'
+  kind: 'school' | 'alumni' | 'company' | 'skills' | 'sector' | 'role' | 'expertise' | 'city' | 'stage'
   text: string // shown in the UI
   hook: string // used in the email, written to the founder
   weight: number
@@ -92,10 +94,23 @@ export interface Match {
   reasons: Reason[]
 }
 
-export type Stage = 'drafted' | 'sent' | 'replied' | 'meeting' | 'offer' | 'closed'
+export type Stage = 'drafted' | 'applied' | 'sent' | 'replied' | 'meeting' | 'offer' | 'closed'
+
+/** What an email asks for. */
+export type Ask = 'job' | 'referral' | 'chat'
+
+/** A job from Opportunity OS's feed, as the pipeline and the email cite it. */
+export interface JobRef {
+  id: string
+  title: string
+  org: string
+  url: string
+}
 
 export interface Outreach {
-  founderId: string
+  founderId: string // or "job:<id>" for an application with no email
+  ask?: Ask
+  job?: JobRef
   subject: string
   body: string
   stage: Stage

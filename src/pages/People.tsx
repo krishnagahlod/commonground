@@ -44,7 +44,7 @@ export default function People({ matches, outreach, onOpen, onDraft, iitb }: { m
   return (
     <div>
       <PageHead
-        n="02"
+        n="03"
         kicker="Find people"
         title="The founders you share the most with"
         aside={

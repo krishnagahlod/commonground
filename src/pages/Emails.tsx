@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import type { Match, Outreach, Profile } from '../types'
-import { Button, EmailBadge, Empty, PageHead, cx } from '../ui'
-import { compose, gmailLink, mailtoLink } from '../lib/compose'
+import type { Ask, Match, Outreach, Profile } from '../types'
+import { Button, Chip, EmailBadge, Empty, PageHead, cx } from '../ui'
+import { compose, defaultAsk, gmailLink, mailtoLink } from '../lib/compose'
 import { MODEL, hasWebGPU, polish } from '../lib/llm'
 import { type Campaign, fmtSlot, nextSlots, toLocalInput } from '../lib/schedule'
 import { IITB_POLICY_URL, iitbRulesApply, visitsIITB } from '../lib/rules'
@@ -98,7 +98,8 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
     if (campaign.paused && missed.length) slot(missed, `Resumed. ${missed.length} missed slot${missed.length > 1 ? 's' : ''} moved; next at {first}`)
     else notify(campaign.paused ? 'Campaign resumed' : 'Campaign paused. Nothing comes due until you resume.')
   }
-  const facts = compose(profile, m).facts
+  const template = (ask: Ask = o.ask ?? defaultAsk(profile)) => compose(profile, m, { ask, job: o.job })
+  const facts = template().facts
   const to = m.founder.emailStatus?.address ?? ''
   const sendTo = TEST_MODE ? profile.email : to
   const testDraft = { subject: `[TEST → ${to || 'no address'}] ${o.subject}`, body: o.body + FOOTER }
@@ -127,7 +128,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
 
   return (
     <div>
-      <PageHead n="03" kicker="Review and send" title="Short, true, personal.">
+      <PageHead n="04" kicker="Review and send" title="Short, true, personal.">
         Each email is built only from facts on record. Edit freely; the panel on the right shows where every claim comes from.
       </PageHead>
 
@@ -304,6 +305,22 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
                 </label>
               </div>
             )}
+            {o.stage === 'drafted' && !o.subject.startsWith('Re: ') && (
+              <div className="flex flex-wrap items-center gap-1.5 border-b border-line px-5 py-2.5">
+                <span className="w-14 text-sm text-mute">Ask for</span>
+                {(
+                  [
+                    ['job', o.job ? 'This job' : 'A role'],
+                    ['referral', 'A referral'],
+                    ['chat', 'A 15-min chat'],
+                  ] as const
+                ).map(([k, l]) => (
+                  <Chip key={k} on={(o.ask ?? defaultAsk(profile)) === k} onClick={() => update(m.founder.id, { ...template(k), ask: k }, 'Draft rewritten for the new ask')}>
+                    {l}
+                  </Chip>
+                ))}
+              </div>
+            )}
             <label className="flex items-center gap-3 border-b border-line px-5 py-3">
               <span className="w-14 text-sm text-mute">Subject</span>
               <input value={o.subject} onChange={(e) => update(m.founder.id, { subject: e.target.value })} className="flex-1 rounded-sm bg-transparent text-[15px] font-medium tracking-[-0.01em] focus-visible:outline-offset-4" />
@@ -318,7 +335,7 @@ export default function Emails({ profile, setProfile, matches, outreach, update,
             <p className="px-5 pb-3 text-xs text-dim">Added below your signature: “If you’d rather not get emails like this: {OPT_OUT_URL.replace('https://', '')}”</p>
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3">
               <div className="flex flex-wrap items-center gap-1">
-                <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, compose(profile, m), 'Draft reset to the template')}>
+                <Button variant="quiet" className="!px-2" onClick={() => update(m.founder.id, template(), 'Draft reset to the template')}>
                   Reset
                 </Button>
                 <Button variant="quiet" className="!px-2" onClick={runPolish} disabled={ai.busy || !hasWebGPU()} title={hasWebGPU() ? `Runs ${MODEL} in your browser` : 'Needs a browser with WebGPU (Chrome/Edge)'}>

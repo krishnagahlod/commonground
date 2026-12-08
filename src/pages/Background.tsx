@@ -7,14 +7,16 @@ import { IITB_POLICY_URL, IITB_RULE_ENDS, campusListLoaded } from '../lib/rules'
 const IITB_SEASON = Date.now() < IITB_RULE_ENDS
 import { cvSections, extractProfile, pdfToText } from '../lib/extract'
 import { DEMO_PROFILE } from '../lib/store'
+import { ROLES, rolesFor } from '../lib/roles'
 
 type ListKey = 'schools' | 'companies' | 'skills'
 
 const STEPS = [
   ['01', 'Background', 'Your CV is read in this browser. You confirm every fact.'],
-  ['02', 'People', '108 founders of Indian startups, ranked by what you share.'],
-  ['03', 'Emails', 'Short drafts built only from sourced facts.'],
-  ['04', 'Pipeline', 'Track sends, replies and follow-ups.'],
+  ['02', 'Jobs', 'Open roles in India for the roles you pick, from the companies’ own job boards.'],
+  ['03', 'People', '108 founders of Indian startups, ranked by what you share.'],
+  ['04', 'Emails', 'Short drafts built only from sourced facts.'],
+  ['05', 'Pipeline', 'Track applications, sends, replies and follow-ups.'],
 ] as const
 
 export default function Background({ profile, setProfile, knownCompanies, onDone }: { profile: Profile; setProfile: (p: Profile) => void; knownCompanies: string[]; onDone: () => void }) {
@@ -24,7 +26,7 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
   const [readFrom, setReadFrom] = useState<string | null>(null)
   const [dragging, setDragging] = useState(false)
   const set = <K extends keyof Profile>(k: K, v: Profile[K]) => setProfile({ ...profile, [k]: v })
-  const toggle = (k: 'interests' | 'cities' | 'stages', v: string) => set(k, profile[k].includes(v) ? profile[k].filter((x) => x !== v) : [...profile[k], v])
+  const toggle = (k: 'interests' | 'cities' | 'stages' | 'roles', v: string) => set(k, profile[k].includes(v) ? profile[k].filter((x) => x !== v) : [...profile[k], v])
 
   function apply(text: string, from: string) {
     const x = extractProfile(text, knownCompanies)
@@ -126,6 +128,13 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
         <ListField label="Past companies" k="companies" profile={profile} set={set} suggest={[]} placeholder="e.g. Google, Razorpay…" />
         <ListField label="Skills" k="skills" profile={profile} set={set} suggest={[]} canon={canonSkill} placeholder="e.g. React, Go…" />
 
+        <Group label="Roles you want">
+          {ROLES.map((r) => (
+            <Chip key={r.id} on={profile.roles.includes(r.id)} onClick={() => toggle('roles', r.id)} title={r.sector}>
+              {r.label}
+            </Chip>
+          ))}
+        </Group>
         <Group label="Sectors you want to work in">
           {SECTORS.map(([s]) => (
             <Chip key={s} on={profile.interests.includes(s)} onClick={() => toggle('interests', s)}>
@@ -194,6 +203,18 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
             onChange={(e) => set('proudestBuild', e.target.value)}
             placeholder="e.g. a FastAPI + React tool that 2,000 students use to prep for interviews"
             className="mt-2 w-full resize-none border-b border-line-strong bg-transparent pb-2 text-sm outline-none focus:border-fg"
+          />
+        </label>
+
+        <label className="mt-5 block">
+          <span className="label">Proof of work link</span>
+          <input
+            type="url"
+            value={profile.proofUrl}
+            onChange={(e) => set('proofUrl', e.target.value)}
+            spellCheck={false}
+            placeholder={rolesFor(profile).length ? `For ${rolesFor(profile)[0].label}: ${rolesFor(profile)[0].proof}` : 'A demo, teardown or PRD the email can link to'}
+            className="mt-1 h-9 w-full border-b border-line-strong bg-transparent text-[15px] transition-colors focus:border-fg"
           />
         </label>
 

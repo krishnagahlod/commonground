@@ -6,7 +6,9 @@ import { rankAll, rankOne } from './rank'
 import { compose, inventedTerms } from './compose'
 import { DEMO_PROFILE } from './store'
 import { canonSchool } from './dict'
-import { DEFAULT_CAMPAIGN, nextSlots } from './schedule'
+import { DEFAULT_CAMPAIGN, followUpDue, nextSlots } from './schedule'
+import { titleRoles } from './roles'
+import { inIndia, level } from './jobs'
 import { campusListLoaded, iitbRulesApply, visitsIITB } from './rules'
 
 const D = db as unknown as DB
@@ -51,7 +53,7 @@ describe('rank', () => {
     expect(m.reasons[0].kind).toBe('school')
     expect(m.reasons.map((r) => r.kind)).toEqual(expect.arrayContaining(['sector', 'skills', 'stage', 'city']))
     expect(m.score).toBeGreaterThan(80)
-    const stranger = rankOne({ ...DEMO_PROFILE, schools: ['Harvard University'], interests: [], skills: [], cities: [], stages: [], ask: 'chat' }, founder, startup)
+    const stranger = rankOne({ ...DEMO_PROFILE, schools: ['Harvard University'], interests: [], skills: [], cities: [], stages: [], roles: [], ask: 'chat' }, founder, startup)
     expect(stranger.score).toBe(0)
   })
   it('ranks IIT Bombay founders near the top for the demo profile', () => {
@@ -124,5 +126,74 @@ describe('IITB placement rules', () => {
     expect(iitbRulesApply(p, Date.parse('2027-04-01T00:00:00+05:30'))).toBe(false)
     expect(iitbRulesApply({ ...p, placementRegistered: false }, Date.parse('2026-12-08'))).toBe(false)
     expect(iitbRulesApply({ ...p, schools: ['IIT Delhi'] }, Date.parse('2026-12-08'))).toBe(false)
+  })
+})
+
+describe('roles and jobs', () => {
+  const ids = (t: string) => titleRoles(t).map((r) => r.id)
+  it('maps job titles to target roles on whole words', () => {
+    expect(ids('Forward Deployed Engineer, Bengaluru')).toContain('fde')
+    expect(ids('Associate Product Manager - Growth')).toContain('ai-pm')
+    expect(ids("Founder's Office Intern")).toContain('founders-office')
+    expect(ids('Quantitative Researcher')).toContain('quant')
+    expect(ids('Quantity Surveyor')).not.toContain('quant')
+    expect(ids('Linux Administrator')).not.toContain('design') // "ux" inside a word
+  })
+  it('reads fresher-friendly and senior from the title', () => {
+    expect(level('Software Engineer Intern', 'internship')).toBe('fresher')
+    expect(level('SDE 1', 'fulltime')).toBe('fresher')
+    expect(level('Associate Product Manager', 'fulltime')).toBe('fresher')
+    expect(level('Senior Backend Engineer', 'fulltime')).toBe('senior')
+    expect(level('Engineering Manager', 'fulltime')).toBe('senior')
+    expect(level('Backend Engineer', 'fulltime')).toBe(null)
+    expect(level('Product Management (Experience 4-9 yrs)', 'internship')).toBe('senior')
+    expect(level('Analyst (0-1 years)', 'fulltime')).toBe('fresher')
+  })
+  it('keeps India and India-open remote roles only', () => {
+    expect(inIndia('Bengaluru, Karnataka, India')).toBe(true)
+    expect(inIndia('Remote')).toBe(true)
+    expect(inIndia(null)).toBe(true)
+    expect(inIndia('Atlanta, GA')).toBe(false)
+    expect(inIndia('Remote - US')).toBe(false)
+    expect(inIndia(null, 'SDR Intern (Summer 2027, Toronto)')).toBe(false)
+    expect(inIndia(null, 'Product Intern')).toBe(true)
+  })
+  it('ranks with the role and writes the email around the job', () => {
+    const p = { ...DEMO_PROFILE, roles: ['fde'], proofUrl: 'https://demo.example.dev' }
+    const m = rankOne(p, founder, startup)
+    expect(m.reasons.find((r) => r.kind === 'role')?.text).toBe('Fits Forward Deployed Engineer: works on agents') // from "Voice agents"
+    const job = { id: 'j', title: 'Forward Deployed Engineer', org: 'Acme AI', url: 'https://jobs.example/fde' }
+    const d = compose(p, m, { ask: 'referral', job })
+    expect(d.body).toContain('I saw the Forward Deployed Engineer opening.')
+    expect(d.body).toContain('referring me for the Forward Deployed Engineer role at Acme AI')
+    expect(d.body).toContain('https://demo.example.dev')
+    expect(d.facts).toEqual(expect.arrayContaining([{ fact: 'Acme AI is hiring: Forward Deployed Engineer', source: 'https://jobs.example/fde' }]))
+    expect(compose(p, m, { ask: 'chat' }).body).toContain('15-minute chat')
+  })
+})
+
+describe('follow-ups', () => {
+  const day = 86_400_000
+  const now = Date.parse('2026-12-20T10:00:00Z')
+  const sentAgo = (d: number, times = 1) => {
+    const at = new Date(now - d * day).toISOString()
+    return { founderId: 'f', subject: '', body: '', stage: 'sent' as const, sentAt: at, note: '', history: Array.from({ length: times }, () => ({ stage: 'sent' as const, at })) }
+  }
+  it('nudges at day 4, then day 14, then stops', () => {
+    expect(followUpDue(sentAgo(3), now)).toBe(false)
+    expect(followUpDue(sentAgo(4), now)).toBe(true)
+    expect(followUpDue(sentAgo(10, 2), now)).toBe(false)
+    expect(followUpDue(sentAgo(14, 2), now)).toBe(true)
+    expect(followUpDue(sentAgo(30, 3), now)).toBe(false)
+  })
+})
+
+describe('role-aware ranking', () => {
+  it('credits the CEO for CEO-led roles and the CTO for engineering ones', () => {
+    const ceo = { ...founder, role: 'Co-founder & CEO' }
+    const pm = { ...DEMO_PROFILE, roles: ['ai-pm'] }
+    expect(rankOne(pm, ceo, startup).reasons.find((r) => r.kind === 'expertise')?.hook).toBe('ceo')
+    expect(rankOne(pm, founder, startup).reasons.some((r) => r.kind === 'expertise')).toBe(false) // CTO, but PM is CEO-led
+    expect(rankOne({ ...DEMO_PROFILE, roles: ['swe'] }, founder, startup).reasons.find((r) => r.kind === 'expertise')?.hook).toBe('engineering')
   })
 })

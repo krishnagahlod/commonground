@@ -1,3 +1,5 @@
+import type { Outreach } from '../types'
+
 /** Campaign send window. Founders in the database are all in India, so slots use the browser's local time (IST for an Indian user). */
 export interface Campaign {
   paused: boolean
@@ -49,3 +51,9 @@ export const toLocalInput = (iso: string) => {
   const d = new Date(iso)
   return new Date(d.getTime() - d.getTimezoneOffset() * MIN).toISOString().slice(0, 16)
 }
+
+// Follow-ups in the same thread: the first 4 days after the email, the last at 14. Then stop.
+export const FOLLOW_UPS = [4, 14]
+export const sends = (o: Outreach) => Math.max(1, o.history.filter((h) => h.stage === 'sent').length)
+export const followUpDue = (o: Outreach, now = Date.now()) =>
+  o.stage === 'sent' && !!o.sentAt && sends(o) <= FOLLOW_UPS.length && now - Date.parse(o.sentAt) >= FOLLOW_UPS[sends(o) - 1] * 86_400_000

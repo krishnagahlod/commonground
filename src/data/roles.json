@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fde",
+    "label": "Forward Deployed Engineer",
+    "sector": "Software",
+    "noun": "forward deployed engineering",
+    "lead": "cto",
+    "titles": ["forward deployed", "solutions engineer", "customer engineer", "applied ai engineer", "ai deployment engineer", "deployment engineer", "implementation engineer", "deployment strategist", "member of technical staff"],
+    "signals": ["enterprise", "agents", "llm", "api", "developer platform", "integrations", "b2b"],
+    "proof": "a deployed AI demo (RAG, agents or evals)"
+  },
+  {
+    "id": "ai-pm",
+    "label": "AI / Associate PM",
+    "sector": "Product",
+    "noun": "product management",
+    "lead": "ceo",
+    "titles": ["associate product manager", "product manager", "apm", "ai pm", "pm intern", "product intern", "product management", "technical product manager"],
+    "signals": ["ai", "llm", "consumer", "saas", "productivity", "agents"],
+    "proof": "a product teardown, mock PRD or shipped prototype"
+  },
+  {
+    "id": "swe",
+    "label": "Software Engineer",
+    "sector": "Software",
+    "noun": "software engineering",
+    "lead": "cto",
+    "titles": ["software engineer", "software developer", "software development engineer", "sde", "full stack", "fullstack", "frontend", "front end", "backend", "back end", "mobile engineer", "android", "ios", "web developer", "engineering intern", "graduate engineer"],
+    "signals": ["developer tools", "infrastructure", "saas", "apis", "open source"],
+    "proof": "a GitHub repo or a deployed app"
+  },
+  {
+    "id": "ml",
+    "label": "ML / AI Engineer",
+    "sector": "AI, ML & Data",
+    "noun": "machine learning",
+    "lead": "cto",
+    "titles": ["machine learning", "ml engineer", "ai engineer", "ai/ml", "data scientist", "ai researcher", "research engineer", "applied scientist", "computer vision", "nlp", "deep learning", "llm engineer"],
+    "signals": ["ai", "llm", "speech", "generative ai", "mlops", "voice ai"],
+    "proof": "a model, eval or paper you can link"
+  },
+  {
+    "id": "data",
+    "label": "Data / Analytics",
+    "sector": "AI, ML & Data",
+    "noun": "data",
+    "lead": "cto",
+    "titles": ["data analyst", "data engineer", "analytics", "business intelligence", "bi analyst", "data intern"],
+    "signals": ["data", "analytics", "fintech", "marketplace", "consumer"],
+    "proof": "a dashboard or analysis you can link"
+  },
+  {
+    "id": "product-analyst",
+    "label": "Product Analyst",
+    "sector": "Product",
+    "noun": "product analytics",
+    "lead": "ceo",
+    "titles": ["product analyst", "growth analyst", "product operations"],
+    "signals": ["consumer", "marketplace", "fintech", "subscription"],
+    "proof": "a metrics teardown of the product"
+  },
+  {
+    "id": "founders-office",
+    "label": "Founder's Office",
+    "sector": "Consulting & Strategy",
+    "noun": "founder's office",
+    "lead": "ceo",
+    "titles": ["founder's office", "founders office", "founder’s office", "chief of staff", "ceo office", "ceo's office", "strategy & operations", "strategy and operations", "bizops", "business operations", "special projects"],
+    "signals": [],
+    "proof": "a growth or strategy memo on the company"
+  },
+  {
+    "id": "consulting",
+    "label": "Consulting & Strategy",
+    "sector": "Consulting & Strategy",
+    "noun": "strategy",
+    "lead": "ceo",
+    "titles": ["consultant", "consulting", "strategy analyst", "business analyst", "management trainee", "corporate strategy"],
+    "signals": ["b2b", "enterprise", "marketplace"],
+    "proof": "a market or strategy memo"
+  },
+  {
+    "id": "design",
+    "label": "Product Designer",
+    "sector": "Design",
+    "noun": "product design",
+    "lead": "ceo",
+    "titles": ["product designer", "ux", "ui/ux", "ui designer", "interaction designer", "visual designer", "design intern"],
+    "signals": ["consumer", "creator tools", "app builder", "frontend"],
+    "proof": "a portfolio or redesign case study"
+  },
+  {
+    "id": "quant",
+    "label": "Quant / Trading",
+    "sector": "Finance & Quant",
+    "noun": "quant",
+    "lead": "cto",
+    "titles": ["quantitative", "quant", "trader", "trading", "desk strat", "strategist"],
+    "signals": ["investing", "brokerage", "trading", "wealthtech", "mutual funds"],
+    "proof": "a backtest or research note"
+  },
+  {
+    "id": "finance",
+    "label": "Finance & IB",
+    "sector": "Finance & Quant",
+    "noun": "finance",
+    "lead": "ceo",
+    "titles": ["investment banking", "investment analyst", "research analyst", "equity research", "financial analyst", "finance intern", "finance associate", "actuarial", "venture capital", "vc analyst", "credit analyst", "fp&a"],
+    "signals": ["fintech", "credit", "lending", "payments", "banking", "vc", "investing"],
+    "proof": "an investment memo or financial model"
+  },
+  {
+    "id": "core",
+    "label": "Core Engineering",
+    "sector": "Core Engineering",
+    "noun": "hardware engineering",
+    "lead": "cto",
+    "titles": ["hardware", "embedded", "firmware", "electrical engineer", "electronics", "mechanical", "robotics", "vlsi", "asic", "rf engineer", "design engineer"],
+    "signals": ["hardware", "drones", "uav", "wearables", "defence", "robotics"],
+    "proof": "a hardware build log or project page"
+  },
+  {
+    "id": "ops",
+    "label": "Operations",
+    "sector": "Operations",
+    "noun": "operations",
+    "lead": "ceo",
+    "titles": ["operations", "supply chain", "program manager", "programme manager", "category", "procurement", "logistics"],
+    "signals": ["quick commerce", "logistics", "marketplace", "home services", "grocery"],
+    "proof": "an ops teardown of the company"
+  }
+]

@@ -1,9 +1,10 @@
 import type { Founder, Match, Profile, Reason, Startup } from '../types'
 import { SKILLS, canonSchool, canonCity, isIIT, norm } from './dict'
+import { roleSignals, rolesFor } from './roles'
 
 // Weights: a shared school or employer is what turns a cold email warm, so it dominates.
 // Topic fit (sector, skills) decides whether the founder should care. City/stage are tie-breakers.
-const W = { school: 35, company: 30, alumni: 10, sector: 15, skill: 4, skillMax: 16, role: 6, city: 5, stage: 6 }
+const W = { school: 35, company: 30, alumni: 10, sector: 15, fit: 10, skill: 4, skillMax: 16, role: 6, city: 5, stage: 6 }
 const MAX = 80 // a founder scoring 80+ raw is as good as it gets: shared school + sector + skills
 
 const skillRe = (s: string) => SKILLS.find(([n]) => n === s)?.[1] ?? new RegExp(`\\b${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
@@ -35,8 +36,16 @@ export function rankOne(p: Profile, f: Founder, s: Startup): Match {
   if (sharedSkills.length)
     reasons.push({ kind: 'skills', weight: Math.min(W.skillMax, sharedSkills.length * W.skill), text: `Overlap in ${sharedSkills.slice(0, 4).join(', ')}`, hook: sharedSkills.slice(0, 2).join(' and ') })
 
-  if (/CTO|technolog|engineer/i.test(f.role) && p.ask !== 'chat')
+  // Target roles: does the company work on what the role needs, and is this founder the one who hires for it?
+  const roles = rolesFor(p)
+  const fit = roles.map((r) => ({ r, hits: roleSignals(r, theirText) })).find((x) => x.hits.length)
+  if (fit) reasons.push({ kind: 'role', weight: W.fit, text: `Fits ${fit.r.label}: works on ${fit.hits.slice(0, 3).join(', ')}`, hook: fit.r.id })
+  const wantsTech = !roles.length || roles.some((r) => r.lead === 'cto')
+  const ceoRole = roles.find((r) => r.lead === 'ceo')
+  if (/CTO|technolog|engineer/i.test(f.role) && wantsTech && p.ask !== 'chat')
     reasons.push({ kind: 'expertise', weight: W.role, text: `Technical co-founder: runs the team you'd join`, hook: 'engineering' })
+  else if (ceoRole && /\bCEO\b|chief executive|managing director/i.test(f.role))
+    reasons.push({ kind: 'expertise', weight: W.role, text: `CEO: at a startup, usually hires for ${ceoRole.label}`, hook: 'ceo' })
 
   const city = canonCity(s.city)
   if (city && p.cities.some((c) => city.includes(c) || c === city))

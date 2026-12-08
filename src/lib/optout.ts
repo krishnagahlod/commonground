@@ -2,8 +2,8 @@ import { sha256 } from './email'
 
 // The shared golash Supabase project (Opportunity OS), migration 0029. The anon key is public by design;
 // row-level security only lets it add hashes and ask about specific ones.
-const URL = import.meta.env.VITE_SUPABASE_URL as string | undefined
-const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
+export const URL = import.meta.env.VITE_SUPABASE_URL as string | undefined
+export const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 export const OPT_OUT_URL = 'https://wayin.golash.in/opt-out'
 export const optOutReady = !!(URL && KEY)
 

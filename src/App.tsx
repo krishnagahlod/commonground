@@ -1,16 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import rawDb from './data/db.json'
-import type { DB, Match, Outreach, Profile } from './types'
+import type { DB, JobRef, Match, Outreach, Profile } from './types'
 import { rankAll } from './lib/rank'
-import { compose } from './lib/compose'
+import { compose, defaultAsk } from './lib/compose'
 import { localAddress } from './lib/email'
 import { suppressed } from './lib/optout'
 import { iitbRulesApply } from './lib/rules'
+import type { Job } from './lib/jobs'
 import { DEMO_PROFILE, EMPTY_PROFILE, blankOutreach, useStored } from './lib/store'
 import { DEFAULT_CAMPAIGN, type Campaign } from './lib/schedule'
 import { Avatar, cx } from './ui'
 import Background from './pages/Background'
 import People from './pages/People'
+import Jobs from './pages/Jobs'
 import ProfileDrawer from './pages/ProfileDrawer'
 import Emails, { TEST_MODE } from './pages/Emails'
 import Pipeline from './pages/Pipeline'
@@ -21,10 +23,11 @@ const startupById = new Map(shipped.startups.map((s) => [s.id, s]))
 const db: DB = { ...shipped, founders: shipped.founders.map((f) => localAddress(f, startupById.get(f.startupId))) }
 const TABS = [
   ['background', '01', 'Background'],
-  ['people', '02', 'People'],
-  ['emails', '03', 'Emails'],
-  ['pipeline', '04', 'Pipeline'],
-  ['data', '05', 'Data'],
+  ['jobs', '02', 'Jobs'],
+  ['people', '03', 'People'],
+  ['emails', '04', 'Emails'],
+  ['pipeline', '05', 'Pipeline'],
+  ['data', '06', 'Data'],
 ] as const
 type Tab = (typeof TABS)[number][0]
 
@@ -102,15 +105,16 @@ export default function App() {
     lastDue.current = due
   }, [due, notify])
 
-  function draft(ms: Match[]) {
+  function draft(ms: Match[], job?: JobRef) {
     const before = outreach
     const added = ms.filter((m) => !outreach[m.founder.id]).length
     if (added) notify(`Drafted ${added} email${added > 1 ? 's' : ''}`, () => setOutreach(before))
     setOutreach((all) => {
       const next = { ...all }
       for (const m of ms) if (!next[m.founder.id]) {
-        const d = compose(profile, m)
-        next[m.founder.id] = blankOutreach(m.founder.id, d.subject, d.body)
+        const ask = job ? 'job' : defaultAsk(profile)
+        const d = compose(profile, m, { ask, job })
+        next[m.founder.id] = { ...blankOutreach(m.founder.id, d.subject, d.body), ask, job }
       }
       return next
     })
@@ -119,8 +123,23 @@ export default function App() {
     setTab('emails')
   }
 
-  const drafted = Object.keys(outreach).length
-  const sent = Object.values(outreach).filter((o) => o.sentAt).length
+  // Applying logs the job to the pipeline under "job:<id>"; it has no email, so Emails ignores it.
+  function apply(j: Job) {
+    if (iitb && !confirm(`Until 31 March 2027, IIT Bombay needs the Placement Office's permission before you apply off-campus. Do you have it for ${j.org}?`)) return
+    window.open(j.url, '_blank', 'noopener')
+    const id = `job:${j.id}`
+    if (outreach[id]) return
+    const at = new Date().toISOString()
+    update(id, { founderId: id, subject: '', body: '', stage: 'applied', sentAt: null, history: [{ stage: 'applied', at }], note: '', job: { id: j.id, title: j.title, org: j.org, url: j.url } }, `${j.title} at ${j.org} logged as Applied`)
+  }
+  function emailAbout(j: Job, m: Match) {
+    if (!outreach[m.founder.id]) return draft([m], { id: j.id, title: j.title, org: j.org, url: j.url })
+    setSelected(m.founder.id)
+    setTab('emails')
+  }
+
+  const drafted = Object.keys(outreach).filter((id) => !id.startsWith('job:')).length
+  const sent = Object.values(outreach).filter((o) => o.sentAt || o.stage === 'applied').length
   const counts: Partial<Record<Tab, number>> = { people: profile.name ? matches.length : undefined, emails: drafted || undefined, pipeline: sent || undefined }
   // Pages that need a profile first; a deep link to one of them shows Background instead of an empty page.
   const locked = (id: Tab) => id !== 'background' && id !== 'data' && !profile.name
@@ -214,6 +233,7 @@ export default function App() {
 
         <main id="main" tabIndex={-1} key={view} className="rise mx-auto outline-none w-full max-w-[1180px] px-5 py-10 sm:px-10 lg:py-14">
           {view === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
+          {view === 'jobs' && <Jobs profile={profile} matches={reachable} outreach={outreach} iitb={iitb} onApply={apply} onEmail={emailAbout} />}
           {view === 'people' && <People matches={reachable} outreach={outreach} onOpen={setOpen} onDraft={draft} iitb={iitb} />}
           {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} setOutreach={setOutreach} remove={remove} notify={notify} campaign={campaign} setCampaign={setCampaign} now={now} optedOut={optedOut} selected={selected} setSelected={setSelected} />}
           {view === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
