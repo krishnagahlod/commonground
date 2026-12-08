@@ -1,15 +1,17 @@
-import type { Founder, Match, Profile, Reason, Startup } from '../types'
+import type { Founder, Match, Profile, Reason, Round, Startup } from '../types'
 import { SKILLS, canonSchool, canonCity, isIIT, norm } from './dict'
 import { roleSignals, rolesFor } from './roles'
+import { fmtDay, isRecent } from './funding'
+import { companyKey } from './rules'
 
 // Weights: a shared school or employer is what turns a cold email warm, so it dominates.
 // Topic fit (sector, skills) decides whether the founder should care. City/stage are tie-breakers.
-const W = { school: 35, company: 30, alumni: 10, sector: 15, fit: 10, skill: 4, skillMax: 16, role: 6, city: 5, stage: 6 }
+const W = { school: 35, company: 30, alumni: 10, sector: 15, fit: 10, funding: 8, skill: 4, skillMax: 16, role: 6, city: 5, stage: 6 }
 const MAX = 80 // a founder scoring 80+ raw is as good as it gets: shared school + sector + skills
 
 const skillRe = (s: string) => SKILLS.find(([n]) => n === s)?.[1] ?? new RegExp(`\\b${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
 
-export function rankOne(p: Profile, f: Founder, s: Startup): Match {
+export function rankOne(p: Profile, f: Founder, s: Startup, funding?: Round): Match {
   const reasons: Reason[] = []
   const mySchools = p.schools.map(canonSchool)
 
@@ -51,17 +53,24 @@ export function rankOne(p: Profile, f: Founder, s: Startup): Match {
   if (city && p.cities.some((c) => city.includes(c) || c === city))
     reasons.push({ kind: 'city', weight: W.city, text: `Based in ${city}`, hook: city })
 
+  // Right after a round is when startups hire, and the round is a sourced fact the email can mention.
+  if (funding && isRecent(funding))
+    reasons.push({ kind: 'funding', weight: W.funding, text: `Raised ${funding.round && funding.round !== 'Debt' ? `a ${funding.round} round` : 'funding'} on ${fmtDay(funding.on)}: a good time to reach out`, hook: funding.round ?? 'funding' })
+
   if (s.stage && p.stages.includes(s.stage))
     reasons.push({ kind: 'stage', weight: W.stage, text: `${s.stage}: the stage you want`, hook: s.stage })
 
   reasons.sort((a, b) => b.weight - a.weight)
   const raw = reasons.reduce((t, r) => t + r.weight, 0)
-  return { founder: f, startup: s, reasons, score: Math.min(100, Math.round((raw / MAX) * 100)) }
+  return { founder: f, startup: s, reasons, score: Math.min(100, Math.round((raw / MAX) * 100)), funding }
 }
 
-export function rankAll(p: Profile, founders: Founder[], startups: Startup[]): Match[] {
+export function rankAll(p: Profile, founders: Founder[], startups: Startup[], funding: Map<string, Round> = new Map()): Match[] {
   const byId = new Map(startups.map((s) => [s.id, s]))
   return founders
-    .map((f) => rankOne(p, f, byId.get(f.startupId)!))
+    .map((f) => {
+      const s = byId.get(f.startupId)!
+      return rankOne(p, f, s, funding.get(companyKey(s.name)))
+    })
     .sort((a, b) => b.score - a.score || a.founder.name.localeCompare(b.founder.name))
 }

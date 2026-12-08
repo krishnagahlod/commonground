@@ -1,5 +1,6 @@
 import type { Ask, JobRef, Match, Profile } from '../types'
 import { ROLES, rolesFor } from './roles'
+import { fmtDay, fmtRound, isRecent } from './funding'
 
 export interface Draft {
   subject: string
@@ -52,6 +53,11 @@ export function compose(p: Profile, m: Match, x: { ask?: Ask; job?: JobRef } = {
   facts.push({ fact: `${s.name}: ${s.oneLiner}`, source: s.sources[0] })
   const opening = job ? `I saw the ${clean(job.title)} opening.` : ''
   if (job) facts.push({ fact: `${s.name} is hiring: ${job.title}`, source: job.url })
+  // A recent round, from the news, with its link: matched to Way In's own hand-checked startup list only.
+  const fr = m.funding && isRecent(m.funding) ? m.funding : null
+  const named = fr?.round && fr.round !== 'Debt' ? `${fr.round} round` : 'new funding'
+  const congrats = fr ? `Congrats on the ${named}.` : ''
+  if (fr) facts.push({ fact: `${s.name} raised ${fmtRound(fr)} on ${fmtDay(fr.on)}`, source: fr.url })
 
   const skills = by('skills')
   const fit = skills ? `I build with ${skills.hook}, which is close to what your team works on.` : ''
@@ -68,7 +74,7 @@ export function compose(p: Profile, m: Match, x: { ask?: Ask; job?: JobRef } = {
         ? `Would you be open to referring me for ${a} ${role} at ${s.name}, or pointing me to the person hiring for it?`
         : `Would you be open to a 15-minute call about ${a} ${role} at ${s.name}? I can start immediately.`
 
-  const body = [`Hi ${first(f.name)},`, [opener, why, opening].filter(Boolean).join(' '), [fit, proof].filter(Boolean).join(' '), ask, `Thanks,\n${p.name}${p.link ? `\n${p.link}` : ''}`]
+  const body = [`Hi ${first(f.name)},`, [opener, congrats, why, opening].filter(Boolean).join(' '), [fit, proof].filter(Boolean).join(' '), ask, `Thanks,\n${p.name}${p.link ? `\n${p.link}` : ''}`]
     .filter(Boolean)
     .join('\n\n')
 

@@ -81,7 +81,7 @@ export interface Profile {
 }
 
 export interface Reason {
-  kind: 'school' | 'alumni' | 'company' | 'skills' | 'sector' | 'role' | 'expertise' | 'city' | 'stage'
+  kind: 'school' | 'alumni' | 'company' | 'skills' | 'sector' | 'role' | 'funding' | 'expertise' | 'city' | 'stage'
   text: string // shown in the UI
   hook: string // used in the email, written to the founder
   weight: number
@@ -92,6 +92,19 @@ export interface Match {
   startup: Startup
   score: number // 0-100
   reasons: Reason[]
+  funding?: Round // the startup's latest round in the news, if any
+}
+
+/** A funding round from Opportunity OS's `funding_rounds` (news feeds; facts plus the citing link). */
+export interface Round {
+  company: string
+  key: string // companyKey(company)
+  round: string | null // "Series A", "Seed", "Debt"...
+  amount: string | null // as reported: "$13 Mn", "₹125 Cr"
+  investors: string[]
+  on: string // YYYY-MM-DD
+  source: string // "Inc42 Funding Galore", "Entrackr"...
+  url: string
 }
 
 export type Stage = 'drafted' | 'applied' | 'sent' | 'replied' | 'meeting' | 'offer' | 'closed'

@@ -1,16 +1,20 @@
 import { Fragment, useState } from 'react'
-import type { DB } from '../types'
+import type { DB, Round } from '../types'
 import { EmailBadge, PageHead, cx } from '../ui'
+import { companyKey } from '../lib/rules'
+import { fmtDay, fmtRound } from '../lib/funding'
 
 const CONF_BAR = { published: 'bg-ok', pattern: 'bg-info', guess: 'bg-warn/70', none: 'bg-line-strong' } as const
 
-export default function DataPage({ db }: { db: DB }) {
+export default function DataPage({ db, funding }: { db: DB; funding: Map<string, Round> }) {
   const [open, setOpen] = useState<string | null>(null)
   const conf = db.founders.reduce<Record<string, number>>((t, f) => ({ ...t, [f.emailStatus?.confidence ?? 'none']: (t[f.emailStatus?.confidence ?? 'none'] ?? 0) + 1 }), {})
   const providers = Object.entries(db.startups.reduce<Record<string, number>>((t, s) => (s.mail?.provider ? { ...t, [s.mail.provider]: (t[s.mail.provider] ?? 0) + 1 } : t), {})).sort((a, b) => b[1] - a[1])
   const gravatar = db.stats?.gravatarConfirmed ?? 0
   const withSchool = db.founders.filter((f) => f.education.length).length
   const mx = db.startups.filter((s) => s.mail?.mx).length
+  const ours = new Set(db.startups.map((s) => companyKey(s.name)))
+  const newlyFunded = [...funding.values()].filter((r) => !ours.has(r.key)).sort((a, b) => b.on.localeCompare(a.on)).slice(0, 40)
 
   return (
     <div>
@@ -132,6 +136,26 @@ export default function DataPage({ db }: { db: DB }) {
           </tbody>
         </table>
       </div>
+
+      {/* The review list for growing the database: funded in the news, not in it yet. Each one still needs a hand check. */}
+      {newlyFunded.length > 0 && (
+        <section className="mt-14">
+          <h2 className="border-b border-fg pb-2.5 text-sm font-medium">Recently funded, not in Way In yet</h2>
+          <p className="mt-2 text-xs text-mute">From Inc42, Entrackr, YourStory, ET Tech and TechCrunch India, via Opportunity OS. Candidates to add, after checking each one by hand.</p>
+          <ul className="mt-3 divide-y divide-line text-sm">
+            {newlyFunded.map((r) => (
+              <li key={r.key} className="flex flex-wrap items-baseline gap-x-4 py-2">
+                <span className="t-num w-16 text-xs text-dim">{fmtDay(r.on)}</span>
+                <span className="font-medium">{r.company}</span>
+                <span className="text-mute">{fmtRound(r)}</span>
+                <a href={r.url} target="_blank" rel="noreferrer" className="link ml-auto text-xs text-mute">
+                  {r.source} ↗
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   )
 }

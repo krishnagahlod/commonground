@@ -9,7 +9,8 @@ import { canonSchool } from './dict'
 import { DEFAULT_CAMPAIGN, followUpDue, nextSlots } from './schedule'
 import { titleRoles } from './roles'
 import { inIndia, level } from './jobs'
-import { campusListLoaded, iitbRulesApply, visitsIITB } from './rules'
+import { campusListLoaded, companyKey, iitbRulesApply, visitsIITB } from './rules'
+import { latestRounds } from './funding'
 
 const D = db as unknown as DB
 
@@ -195,5 +196,32 @@ describe('role-aware ranking', () => {
     expect(rankOne(pm, ceo, startup).reasons.find((r) => r.kind === 'expertise')?.hook).toBe('ceo')
     expect(rankOne(pm, founder, startup).reasons.some((r) => r.kind === 'expertise')).toBe(false) // CTO, but PM is CEO-led
     expect(rankOne({ ...DEMO_PROFILE, roles: ['swe'] }, founder, startup).reasons.find((r) => r.kind === 'expertise')?.hook).toBe('engineering')
+  })
+})
+
+describe('funding rounds', () => {
+  const row = (company_key: string, announced_on: string, round: string | null, amount: string | null, source_name = 'Entrackr') => ({ company: company_key, company_key, round, amount, investors: [], announced_on, source_name, source_url: `https://news.example/${company_key}/${announced_on}` })
+  it('keeps the latest round per company and fills gaps from another report of the same deal', () => {
+    const m = latestRounds([row('acme', '2026-12-03', null, '$8 Mn'), row('acme', '2026-11-30', 'Series A', '$8 Mn', 'Inc42 Funding Galore'), row('acme', '2025-01-01', 'Seed', '$1 Mn'), row('beta', '2026-10-01', 'Seed', null)])
+    expect(m.get('acme')).toMatchObject({ on: '2026-12-03', round: 'Series A', amount: '$8 Mn', source: 'Entrackr' }) // the 2025 seed is a different deal
+    expect(m.get('beta')?.round).toBe('Seed')
+  })
+  it('uses the same company key as Opportunity OS (lib/funding/parse.ts)', () => {
+    expect(companyKey('Ripik.ai')).toBe('ripik')
+    expect(companyKey('Juspay Technologies Pvt Ltd')).toBe('juspay')
+    expect(companyKey('Magic Inc')).toBe('magic')
+  })
+  it('ranks a recent round and congratulates with a cited fact; an old one is ignored', () => {
+    const day = (n: number) => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10)
+    const fresh = { company: 'Acme AI', key: 'acme', round: 'Series A', amount: '$8 Mn', investors: ['Z47'], on: day(20), source: 'Entrackr', url: 'https://news.example/acme' }
+    const m = rankOne(DEMO_PROFILE, founder, startup, fresh)
+    expect(m.reasons.find((r) => r.kind === 'funding')?.text).toMatch(/^Raised a Series A round on /)
+    const d = compose(DEMO_PROFILE, m)
+    expect(d.body).toContain('Congrats on the Series A round.')
+    expect(d.facts).toEqual(expect.arrayContaining([expect.objectContaining({ source: 'https://news.example/acme' })]))
+    const old = rankOne(DEMO_PROFILE, founder, startup, { ...fresh, on: day(400) })
+    expect(old.reasons.some((r) => r.kind === 'funding')).toBe(false)
+    expect(compose(DEMO_PROFILE, old).body).not.toContain('Congrats')
+    expect(compose(DEMO_PROFILE, rankOne(DEMO_PROFILE, founder, startup, { ...fresh, round: 'Debt' })).body).toContain('Congrats on the new funding.')
   })
 })

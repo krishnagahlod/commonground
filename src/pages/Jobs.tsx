@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
-import type { Match, Outreach, Profile } from '../types'
+import type { Match, Outreach, Profile, Round } from '../types'
 import { Button, Chip, Empty, PageHead, cx } from '../ui'
 import { DAY, STALE_DAYS, fetchJobs, jobsReady, type Job } from '../lib/jobs'
 import { rolesFor } from '../lib/roles'
 import { companyKey, visitsIITB } from '../lib/rules'
+import { fmtDay, fmtRound } from '../lib/funding'
 
 const PAGE = 60
 
-export default function Jobs({ profile, matches, outreach, iitb, onApply, onEmail }: { profile: Profile; matches: Match[]; outreach: Record<string, Outreach>; iitb: boolean; onApply: (j: Job) => void; onEmail: (j: Job, m: Match) => void }) {
+export default function Jobs({ profile, matches, outreach, funding, iitb, onApply, onEmail }: { profile: Profile; matches: Match[]; outreach: Record<string, Outreach>; funding: Map<string, Round>; iitb: boolean; onApply: (j: Job) => void; onEmail: (j: Job, m: Match) => void }) {
   const [jobs, setJobs] = useState<Job[] | null>(null)
   const [error, setError] = useState('')
   const mine = rolesFor(profile)
@@ -121,6 +122,7 @@ export default function Jobs({ profile, matches, outreach, iitb, onApply, onEmai
                 const f = founderAt.get(companyKey(j.org))
                 const applied = outreach[`job:${j.id}`]
                 const emailed = f && outreach[f.founder.id]
+                const fr = funding.get(companyKey(j.org))
                 return (
                   <tr key={j.id} className="border-b border-line align-top">
                     <td className="py-3.5 pr-4">
@@ -139,6 +141,13 @@ export default function Jobs({ profile, matches, outreach, iitb, onApply, onEmai
                     <td className="py-3.5 pr-4 text-xs whitespace-nowrap">
                       {j.level === 'fresher' && <p className="text-ok">Fresher-friendly</p>}
                       {j.level === 'senior' && <p className="text-mute">Senior title</p>}
+                      {fr && (
+                        // Outside Way In's own startups the match is by name only, so say so and link the source.
+                        <a href={fr.url} target="_blank" rel="noreferrer" className="link block text-info" title={f ? `${fr.source}: ${fr.company}` : `${fr.source}: a company named ${fr.company}. Matched by name only, so open it to check it's this one.`}>
+                          Raised {fmtRound(fr)} · {fmtDay(fr.on)}
+                          {!f && ' ?'}
+                        </a>
+                      )}
                       <p className={cx('t-num', days > STALE_DAYS ? 'text-warn' : 'text-dim')} title="When Opportunity OS first saw it">
                         {days < 1 ? 'Found today' : `Found ${days}d ago`}
                         {days > STALE_DAYS && ' · may be stale'}

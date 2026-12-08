@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Match, Outreach } from '../types'
 import { Avatar, Button, Chip, EmailBadge, PageHead, ReasonTag, Score } from '../ui'
 import { visitsIITB } from '../lib/rules'
+import { fmtDay, fmtRound } from '../lib/funding'
 
 export default function People({ matches, outreach, onOpen, onDraft, iitb }: { matches: Match[]; outreach: Record<string, Outreach>; onOpen: (m: Match) => void; onDraft: (ms: Match[]) => void; iitb: boolean }) {
   const [q, setQ] = useState('')
@@ -144,6 +145,11 @@ export default function People({ matches, outreach, onOpen, onDraft, iitb }: { m
                       </p>
                     )}
                     <p className="text-xs text-mute">{[m.startup.sector, m.startup.stage, m.startup.city].filter(Boolean).join(' · ')}</p>
+                    {m.funding && (
+                      <a href={m.funding.url} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="link text-xs text-info" title={`${m.funding.source}, ${m.funding.on}`}>
+                        Raised {fmtRound(m.funding)} · {fmtDay(m.funding.on)}
+                      </a>
+                    )}
                   </td>
                   <td className="py-3.5 pr-4">
                     <div className="flex max-w-xs flex-col gap-1">

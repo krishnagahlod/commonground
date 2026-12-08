@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import rawDb from './data/db.json'
-import type { DB, JobRef, Match, Outreach, Profile } from './types'
+import type { DB, JobRef, Match, Outreach, Profile, Round } from './types'
 import { rankAll } from './lib/rank'
 import { compose, defaultAsk } from './lib/compose'
 import { localAddress } from './lib/email'
 import { suppressed } from './lib/optout'
 import { iitbRulesApply } from './lib/rules'
 import type { Job } from './lib/jobs'
+import { fetchFunding } from './lib/funding'
 import { DEMO_PROFILE, EMPTY_PROFILE, blankOutreach, useStored } from './lib/store'
 import { DEFAULT_CAMPAIGN, type Campaign } from './lib/schedule'
 import { Avatar, cx } from './ui'
@@ -62,7 +63,12 @@ export default function App() {
     return () => window.removeEventListener('hashchange', on)
   }, [])
 
-  const matches = useMemo(() => rankAll(profile, db.founders, db.startups), [profile])
+  // Funding rounds from the news (Opportunity OS, migration 0030); empty until that table exists.
+  const [funding, setFunding] = useState<Map<string, Round>>(() => new Map())
+  useEffect(() => {
+    fetchFunding().then(setFunding)
+  }, [])
+  const matches = useMemo(() => rankAll(profile, db.founders, db.startups, funding), [profile, funding])
   const iitb = iitbRulesApply(profile)
   // People who used the public opt-out page: hidden from People, and Emails refuses to send to them.
   const [optedOut, setOptedOut] = useState<Set<string>>(() => new Set())
@@ -233,11 +239,11 @@ export default function App() {
 
         <main id="main" tabIndex={-1} key={view} className="rise mx-auto outline-none w-full max-w-[1180px] px-5 py-10 sm:px-10 lg:py-14">
           {view === 'background' && <Background profile={profile} setProfile={setProfile} knownCompanies={knownCompanies} onDone={() => setTab('people')} />}
-          {view === 'jobs' && <Jobs profile={profile} matches={reachable} outreach={outreach} iitb={iitb} onApply={apply} onEmail={emailAbout} />}
+          {view === 'jobs' && <Jobs profile={profile} matches={reachable} outreach={outreach} funding={funding} iitb={iitb} onApply={apply} onEmail={emailAbout} />}
           {view === 'people' && <People matches={reachable} outreach={outreach} onOpen={setOpen} onDraft={draft} iitb={iitb} />}
           {view === 'emails' && <Emails profile={profile} setProfile={setProfile} matches={matches} outreach={outreach} update={update} setOutreach={setOutreach} remove={remove} notify={notify} campaign={campaign} setCampaign={setCampaign} now={now} optedOut={optedOut} selected={selected} setSelected={setSelected} />}
           {view === 'pipeline' && <Pipeline profile={profile} matches={matches} outreach={outreach} update={update} openDraft={(id) => (setSelected(id), setTab('emails'))} />}
-          {view === 'data' && <DataPage db={db} />}
+          {view === 'data' && <DataPage db={db} funding={funding} />}
         </main>
       </div>
 

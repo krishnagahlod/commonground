@@ -24,13 +24,13 @@ Built for the Proofr founding-engineer assignment, with [Mapped](https://mpped.c
 | Step | What happens | Where |
 | --- | --- | --- |
 | 01 Background | CV (PDF/text) is parsed **in the browser** with pdf.js and rule-based extraction: schools, companies, skills, sectors, year. Everything is shown back for editing, plus target roles (`src/data/roles.json`: 13 roles over InternPrep's 8 IITB placement sectors, with title synonyms), sectors, cities, stage, ask and a proof-of-work link. | `src/pages/Background.tsx`, `src/lib/extract.ts` |
-| 02 Jobs | Open roles in India from Opportunity OS's public job feed (Supabase `opportunities`, anon key), filtered to your roles, internship or full-time, and fresher-friendly titles. Shows when it was found, and flags IITB campus recruiters. **Apply** opens the post and logs it to the pipeline; **Email** drafts to the best-matched founder there, citing the job. | `src/lib/jobs.ts`, `src/pages/Jobs.tsx` |
-| 03 People | Every founder is scored with transparent weights (shared school 35, shared employer 30, fellow IITian 10, sector 15, role fit 10, skills up to 16, CTO or CEO for your role 6, stage 6, city 5). Each row says *why*. | `src/lib/rank.ts`, `src/pages/People.tsx` |
+| 02 Jobs | Open roles in India from Opportunity OS's public job feed (Supabase `opportunities`, anon key), filtered to your roles, internship or full-time, and fresher-friendly titles. Shows when it was found, the company's latest funding round from the news (marked `?` when matched by name only), and flags IITB campus recruiters. **Apply** opens the post and logs it to the pipeline; **Email** drafts to the best-matched founder there, citing the job. | `src/lib/jobs.ts`, `src/pages/Jobs.tsx` |
+| 03 People | Every founder is scored with transparent weights (shared school 35, shared employer 30, fellow IITian 10, sector 15, role fit 10, skills up to 16, CTO or CEO for your role 6, a round in the last 180 days 8, stage 6, city 5). Each row says *why*. Funding rounds come from Opportunity OS's `funding_rounds` (Inc42, Entrackr, YourStory, ET Tech, TechCrunch India; regex, no AI), joined only to the hand-checked startups here, so the email can say "Congrats on the Series A round" and cite the article. | `src/lib/rank.ts`, `src/lib/funding.ts`, `src/pages/People.tsx` |
 | Profile | Experience, education, what you have in common (with points), the company, email confidence, and every source URL. | `src/pages/ProfileDrawer.tsx` |
 | 04 Emails | A template-first draft that asks for the job, a referral or a 15-minute chat: each sentence comes from one ranked reason or one field you typed, with a "facts used" panel. Optional **Polish with local AI** runs Qwen2.5-1.5B in the browser (WebLLM/WebGPU) and the rewrite is rejected if it adds any name or number not in the draft. | `src/lib/compose.ts`, `src/lib/llm.ts` |
 | Campaign | Send window (days, hours, daily cap, minutes apart), **schedule all drafts** in ranked order or re-time one, pause/resume (missed slots are re-slotted, never burst), Due-now tray, remove from campaign, all undoable. | `src/lib/schedule.ts`, `src/pages/Emails.tsx` |
 | 05 Pipeline | Drafted / Applied → Sent → Replied → Meeting → Offer → Closed, job links on cards, notes, reply rate, and in-thread follow-up nudges at day 4 and day 14. | `src/pages/Pipeline.tsx` |
-| Data | The database, email confidence, mail providers, sources. | `src/pages/DataPage.tsx` |
+| Data | The database, email confidence, mail providers, sources, and a review list of recently funded startups not in it yet. | `src/pages/DataPage.tsx` |
 
 **Test mode is on.** The brief forbids emailing real founders, so every send opens Gmail compose addressed to *you*, with the founder's address in the subject line.
 
@@ -65,7 +65,7 @@ Vite + React 19 + TypeScript + Tailwind v4 · pdf.js · WebLLM (Qwen2.5-1.5B-Ins
 ## Structure
 
 ```
-src/lib/        extract.ts · rank.ts · roles.ts · jobs.ts · compose.ts · llm.ts · dict.ts · store.ts · core.test.ts
+src/lib/        extract.ts · rank.ts · roles.ts · jobs.ts · funding.ts · compose.ts · llm.ts · dict.ts · store.ts · core.test.ts
 src/pages/      Background · Jobs · People · ProfileDrawer · Emails · Pipeline · DataPage
 scripts/        verify-emails.mjs · build-db.mjs
 data/raw/       researched batches + published-email evidence
