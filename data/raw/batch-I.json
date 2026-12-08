@@ -1,0 +1,2151 @@
+{
+ "startups": [
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.ultraviolette.com/careers",
+   "genericEmails": [],
+   "founded": 2016,
+   "name": "Ultraviolette Automotive",
+   "website": "https://www.ultraviolette.com",
+   "domain": "ultraviolette.com",
+   "oneLiner": "Makes electric performance motorcycles such as the F77 in Bengaluru.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Motorcycles",
+    "Battery tech",
+    "Hardware"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series C+",
+   "fundingNote": "$85M Series E co-led by Yali Capital and TDK Ventures (Sept 2026)",
+   "whyWorkHere": "Engineers work on electric motorcycle hardware, battery technology and onboard software for the F77 range.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ultraviolette_Automotive",
+    "https://dealroom.co/news/155640-ultraviolette-raises-85m-series-e-to-take-its-electric-motorcycles-globa/",
+    "https://www.ultraviolette.com/careers"
+   ],
+   "id": "ultraviolette-automotive"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "care@simpleenergy.in"
+   ],
+   "founded": 2019,
+   "name": "Simple Energy",
+   "website": "https://www.simpleenergy.in",
+   "domain": "simpleenergy.in",
+   "oneLiner": "Bengaluru electric two-wheeler maker that develops its chassis, battery, motor and vehicle software in-house.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Scooters",
+    "Motors",
+    "Hardware"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series C+",
+   "fundingNote": "Rs 1,750 crore (about $180M) Series C led by the Dr A Velumani Family Office (Sept 2026)",
+   "whyWorkHere": "Engineers work on in-house EV powertrain, battery, motor (including rare-earth-free motors) and vehicle software.",
+   "sources": [
+    "https://evreporter.com/simple-energy-raises-%E2%82%B91750-crore-in-series-c-funding-round/",
+    "https://en.wikipedia.org/wiki/Simple_Energy_(vehicle_company)",
+    "https://www.simpleenergy.in"
+   ],
+   "id": "simple-energy"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2017,
+   "name": "Yulu",
+   "website": "https://www.yulu.bike",
+   "domain": "yulu.bike",
+   "oneLiner": "Rents shared electric two-wheelers and runs delivery-focused EV fleets on an in-house IoT and fleet platform.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Micromobility",
+    "IoT",
+    "Fleet"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series C+",
+   "fundingNote": "$93M Series C ($63M equity led by GEF Capital Partners, $30M debt), Aug 2026",
+   "whyWorkHere": "Engineers work on IoT, machine learning and fleet-management software for shared and delivery EV fleets.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+    "https://yourstory.com/2026/08/ev-mobility-service-startup-yulu-raises-93-million-led-by-gef-capital"
+   ],
+   "id": "yulu"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2021,
+   "name": "River",
+   "id": "river-mobility",
+   "website": "https://river.bike",
+   "domain": "river.bike",
+   "oneLiner": "Bengaluru electric scooter maker behind the River Indie.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Scooters",
+    "Hardware"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series C+",
+   "fundingNote": "$120M Series C (equity plus venture debt) led by Elev8 Venture Partners and Claypond Capital, Aug 2026",
+   "whyWorkHere": "Engineers work on electric scooter hardware, with a new factory and new products planned.",
+   "sources": [
+    "https://www.forbesindia.com/article/news/river-mobility-raises-120-million-to-build-new-factory-launch-2-scooters/2996775/1"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2019,
+   "name": "Baaz",
+   "website": "https://www.baaz.in",
+   "domain": "baaz.in",
+   "oneLiner": "Gives gig delivery riders electric scooters, swappable batteries and fleet software on a weekly subscription.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Battery swapping",
+    "Fleet software",
+    "Gig workers"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series B",
+   "fundingNote": "$5M Series B first close led by BIG Capital, with Kalaari Capital and Aravind Sanka (Dec 2026)",
+   "whyWorkHere": "Engineers work on scooters, battery-swapping stations and fleet management software for delivery riders.",
+   "sources": [
+    "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+    "https://www.baaz.in"
+   ],
+   "id": "baaz"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2022,
+   "name": "altM",
+   "website": "https://www.altm.com",
+   "domain": "altm.com",
+   "oneLiner": "Turns agricultural residue such as bagasse and rice straw into specialty chemicals and materials.",
+   "sector": "Climate",
+   "tags": [
+    "Biochemicals",
+    "Materials",
+    "Process engineering"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$10.3M Series A co-led by Rainmatter and Mela Ventures (Nov 2026)",
+   "whyWorkHere": "Engineers move bio-based chemical processes from pilot to commercial manufacturing.",
+   "sources": [
+    "https://indianstartupnews.com/funding/former-tesla-executives-startup-altm-raises-103-million-to-make-chemicals-from-rice-straw-and-bagasse-12785986"
+   ],
+   "id": "altm"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://solarsquare.keka.com/careers/",
+   "genericEmails": [
+    "welisten@solarsquare.in"
+   ],
+   "founded": 2015,
+   "name": "SolarSquare",
+   "website": "https://www.solarsquare.in",
+   "domain": "solarsquare.in",
+   "oneLiner": "Sells and installs residential rooftop solar, covering design, installation, financing support and maintenance.",
+   "sector": "Climate",
+   "tags": [
+    "Solar",
+    "Residential energy",
+    "Home energy"
+   ],
+   "city": "Mumbai",
+   "stage": "Series C+",
+   "fundingNote": "$53M Series C led by B Capital with Lightspeed (June 2026)",
+   "whyWorkHere": "Builds a residential solar platform with 3D rooftop design and a monitoring app.",
+   "sources": [
+    "https://indianstartupnews.com/funding/indian-residential-solar-brand-solarsquare-raises-53-million-to-expand-into-new-cities-hire-talent-12044721",
+    "https://www.solarsquare.in"
+   ],
+   "id": "solarsquare"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "reachus@e3electric.ai"
+   ],
+   "founded": 2024,
+   "name": "E3 Electric.AI",
+   "id": "e3-electric-ai",
+   "website": "https://www.e3electric.ai",
+   "domain": "e3electric.ai",
+   "oneLiner": "Building the E3 TRION, an electric scooter with AI features such as battery safety monitoring and predictive maintenance.",
+   "sector": "Climate",
+   "tags": [
+    "EVs",
+    "Scooters",
+    "AI",
+    "Hardware"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "Rs 100 crore (about $10.4M) Series A led by BluVenture Holdings, equity and debt (July 2026)",
+   "whyWorkHere": "Engineers work on an electric scooter with its own motor, battery, IntelliRideOS software and machine-learning features.",
+   "sources": [
+    "https://inc42.com/buzz/e3-electric-ai-nets-%E2%82%B9100-cr-to-launch-electric-scooter-range/",
+    "https://www.e3electric.ai"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@batx.in"
+   ],
+   "founded": 2020,
+   "name": "BatX Energies",
+   "website": "https://www.batxenergies.com",
+   "domain": "batxenergies.com",
+   "oneLiner": "Recycles lithium-ion batteries and recovers lithium, cobalt, nickel and graphite for reuse.",
+   "sector": "Climate",
+   "tags": [
+    "Battery recycling",
+    "Hydrometallurgy",
+    "Critical minerals"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series A",
+   "fundingNote": "Rs 105 crore (about $11M) Series A led by IvyCap Ventures (July 2026)",
+   "whyWorkHere": "Engineers work on battery shredding, hydrometallurgy and cathode material processes.",
+   "sources": [
+    "https://indianstartupnews.com/funding/batx-energies-raises-rs-105-crore-to-expand-battery-recycling-and-critical-minerals-business-12127235",
+    "https://www.batxenergies.com"
+   ],
+   "id": "batx-energies"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2016,
+   "name": "Recykal",
+   "website": "https://www.recykal.com",
+   "domain": "recykal.com",
+   "oneLiner": "Runs a digital marketplace linking waste collectors with recyclers, plus EPR compliance and deposit refund systems.",
+   "sector": "Climate",
+   "tags": [
+    "Recycling",
+    "Marketplace",
+    "EPR",
+    "Circular economy"
+   ],
+   "city": "Hyderabad",
+   "stage": null,
+   "fundingNote": "Reported $23M bridge round (June 2026), extended with Sachin Tendulkar as strategic investor (Nov 2026); round figures not confirmed on a page I opened",
+   "whyWorkHere": "Builds a waste and recycling marketplace and a digital deposit refund system.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Recykal",
+    "https://www.recykal.com"
+   ],
+   "id": "recykal"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "contact@digitalpaani.com"
+   ],
+   "founded": 2020,
+   "name": "DigitalPaani",
+   "website": "https://www.digitalpaani.com",
+   "domain": "digitalpaani.com",
+   "oneLiner": "IoT and software platform for managing effluent and sewage treatment plants.",
+   "sector": "Climate",
+   "tags": [
+    "Water",
+    "IoT",
+    "Wastewater",
+    "Industrial software"
+   ],
+   "city": "Delhi NCR",
+   "stage": null,
+   "fundingNote": "Rs 22 crore (about $2.3M) round led by Navam Capital (Sept 2026); stage not disclosed",
+   "whyWorkHere": "Engineers build IoT monitoring and dashboards for water treatment plants.",
+   "sources": [
+    "https://inc42.com/buzz/digitalpaani-bags-%E2%82%B922-cr-to-expand-water-management-platform/",
+    "https://www.digitalpaani.com"
+   ],
+   "id": "digitalpaani"
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "CAN",
+    "PFC and LLC resonant converters"
+   ],
+   "careersUrl": "https://leanwatts.com/explore-careeres-at-leanwatts/",
+   "genericEmails": [
+    "startup@leanwatts.com"
+   ],
+   "founded": 2023,
+   "name": "Leanwatts",
+   "website": "https://leanwatts.com",
+   "domain": "leanwatts.com",
+   "oneLiner": "Designs power electronics and EV chargers from 500W to 6.6kW for two-wheelers, L5 vehicles and e-tractors.",
+   "sector": "Climate",
+   "tags": [
+    "EV charging",
+    "Power electronics",
+    "Hardware"
+   ],
+   "city": "Hyderabad",
+   "stage": "Seed",
+   "fundingNote": "About $2M seed led by Trivest Partners (Aug-Sept 2026)",
+   "whyWorkHere": "Engineers design high-frequency power converters and EV chargers and test them in-house.",
+   "sources": [
+    "https://evreporter.com/power-electronics-startup-leanwatts-raises-2-million-in-seed-funding/",
+    "https://leanwatts.com"
+   ],
+   "id": "leanwatts"
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "Silicon carbide",
+    "Firmware"
+   ],
+   "careersUrl": null,
+   "genericEmails": [
+    "contact@zenergize.in"
+   ],
+   "founded": null,
+   "name": "Zenergize",
+   "website": "https://www.zenergize.in",
+   "domain": "zenergize.in",
+   "oneLiner": "Develops silicon carbide power electronics, solar inverters and EV chargers.",
+   "sector": "Climate",
+   "tags": [
+    "Power electronics",
+    "SiC",
+    "Solar inverters",
+    "EV charging"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Seed",
+   "fundingNote": "$4M pre-Series A (equity and venture debt) led by Giraffe Studios (Sept 2026)",
+   "whyWorkHere": "Engineers do in-house PCB, firmware and enclosure design for SiC-based inverters and chargers.",
+   "sources": [
+    "https://indianstartupnews.com/funding/rd-driven-deeptech-startup-zenergize-technologies-raises-4-million-in-pre-series-a-funding-12479681",
+    "https://www.zenergize.in"
+   ],
+   "id": "zenergize"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2016,
+   "name": "FarMart",
+   "website": "https://www.farmart.co",
+   "domain": "farmart.co",
+   "oneLiner": "AI-powered agri supply chain that connects farms, processors and food buyers.",
+   "sector": "Commerce",
+   "tags": [
+    "Agritech",
+    "Supply chain",
+    "AI",
+    "Marketplace"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series C+",
+   "fundingNote": "$35M Series C led by IFDK, Orios Capital and BIO (Dec 2026)",
+   "whyWorkHere": "Builds a sourcing platform with automated KYC, invoicing, e-way bills and batch traceability.",
+   "sources": [
+    "https://foundnxt.com/farmart-raises-35-million-series-c/",
+    "https://www.farmart.co"
+   ],
+   "id": "farmart"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://ninjacart.com/careers",
+   "genericEmails": [],
+   "founded": 2015,
+   "name": "Ninjacart",
+   "website": "https://ninjacart.com",
+   "domain": "ninjacart.com",
+   "oneLiner": "B2B fresh produce supply chain selling mainly to quick-commerce platforms.",
+   "sector": "Commerce",
+   "tags": [
+    "Agritech",
+    "Supply chain",
+    "Fresh produce"
+   ],
+   "city": "Bengaluru",
+   "stage": null,
+   "fundingNote": "$6M first tranche from Accel, Tiger Global and Nandan Nilekani (July 2026)",
+   "whyWorkHere": "Engineers work on a supply chain moving 1,500+ tonnes of produce a day across 40+ cities.",
+   "sources": [
+    "https://inc42.com/buzz/ninjacart-nets-6-mn-from-accel-nandan-nilekani-eyes-ipo-in-2-years/",
+    "https://ninjacart.com"
+   ],
+   "id": "ninjacart"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://apply.workable.com/mitti-labs/",
+   "genericEmails": [],
+   "founded": 2023,
+   "name": "Mitti Labs",
+   "website": "https://www.mitti-labs.com",
+   "domain": "mitti-labs.com",
+   "oneLiner": "Uses satellite radar data and field practices to cut methane from rice farming and generate carbon credits for farmers.",
+   "sector": "Climate",
+   "tags": [
+    "Agritech",
+    "Carbon credits",
+    "Satellite data",
+    "GeoAI"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$9.5M Series A led by Aramco Ventures (Aug 2026)",
+   "whyWorkHere": "Engineers build a GeoAI platform that combines SAR satellite data with ground data for rice fields.",
+   "sources": [
+    "https://yourstory.com/2026/08/mitti-labs-raised-over-9-million-aramco-saudi",
+    "https://www.mitti-labs.com"
+   ],
+   "id": "mitti-labs"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.raaho.in/careers",
+   "genericEmails": [
+    "help@raaho.in"
+   ],
+   "founded": 2017,
+   "name": "RAAHO",
+   "website": "https://www.raaho.in",
+   "domain": "raaho.in",
+   "oneLiner": "Online marketplace for booking full-truckload freight, with shipper and trucker apps.",
+   "sector": "Commerce",
+   "tags": [
+    "Logistics",
+    "Trucking",
+    "Marketplace"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Seed",
+   "fundingNote": "Rs 20 crore pre-Series A extension led by Inflection Point Ventures (Mar 2023); the Oct 2026 round was not detailed on any page I opened",
+   "whyWorkHere": "Builds freight matching, live truck tracking and apps for shippers and truckers.",
+   "sources": [
+    "https://indianstartupnews.com/news/trucking-marketplace-raaho-raises-rs-20cr-from-inflection-point-ventures-others/",
+    "https://www.raaho.in"
+   ],
+   "id": "raaho"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "connect@freightfox.ai"
+   ],
+   "founded": 2020,
+   "name": "FreightFox",
+   "website": "https://www.freightfox.ai",
+   "domain": "freightfox.ai",
+   "oneLiner": "AI transportation management and control tower platform for large manufacturers and consumer goods companies.",
+   "sector": "Commerce",
+   "tags": [
+    "Logistics",
+    "TMS",
+    "AI",
+    "Enterprise software"
+   ],
+   "city": "Pune",
+   "stage": "Seed",
+   "fundingNote": "Rs 5 crore (about $524K) pre-Series A led by HighLeaf (Aug 2026)",
+   "whyWorkHere": "Builds freight procurement, tracking and invoice audit software integrated with SAP and Oracle ERPs.",
+   "sources": [
+    "https://globalindianalpha.com/highleaf-leads-rs-5-cr-pre-series-a-round-in-freightfox/",
+    "https://www.freightfox.ai"
+   ],
+   "id": "freightfox"
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "REST API",
+    "Webhooks",
+    "ONDC"
+   ],
+   "careersUrl": "https://www.dispatchnetwork.co/#careers",
+   "genericEmails": [],
+   "founded": 2023,
+   "name": "Dispatch Network",
+   "website": "https://www.dispatchnetwork.co",
+   "domain": "dispatchnetwork.co",
+   "oneLiner": "AI-driven last-mile delivery network in Pune serving food and quick-commerce platforms.",
+   "sector": "Commerce",
+   "tags": [
+    "Logistics",
+    "Last mile",
+    "AI",
+    "ONDC"
+   ],
+   "city": "Pune",
+   "stage": "Seed",
+   "fundingNote": "Rs 5 crore pre-seed led by Antler India (Nov 2026)",
+   "whyWorkHere": "Builds LLSTM, an AI model for order allocation and rider positioning, and delivery APIs.",
+   "sources": [
+    "https://entrackr.com/snippets/antler-india-leads-pre-seed-round-in-last-mile-delivery-startup-dispatch-network-12775883",
+    "https://www.dispatchnetwork.co/"
+   ],
+   "id": "dispatch-network"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2024,
+   "name": "Carrum Mobility",
+   "website": "https://www.carrum.co.in",
+   "domain": "carrum.co.in",
+   "oneLiner": "Fleet technology platform running CNG and electric vehicles with driver partners, including for Uber.",
+   "sector": "Commerce",
+   "tags": [
+    "Mobility",
+    "Fleet management",
+    "EVs"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series B",
+   "fundingNote": "$10M Series B led by Uber (Sept 2026), second tranche after $7M in Jan 2026",
+   "whyWorkHere": "Builds fleet operations software for 5,000+ vehicles and 18,000+ drivers.",
+   "sources": [
+    "https://yourstory.com/2026/09/carrum-mobility-raises-10-million-in-series-b-led-by-uber"
+   ],
+   "id": "carrum-mobility"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2018,
+   "name": "TravClan",
+   "website": "https://www.travclan.com",
+   "domain": "travclan.com",
+   "oneLiner": "B2B travel platform for agents covering pricing, itineraries, bookings, payments and fulfilment.",
+   "sector": "Commerce",
+   "tags": [
+    "Travel tech",
+    "B2B",
+    "Marketplace"
+   ],
+   "city": "Delhi NCR",
+   "stage": null,
+   "fundingNote": "$5M from Flipkart and August One plus Trifecta Capital debt (Oct 2026)",
+   "whyWorkHere": "Builds a platform used by 15,000+ travel agents for flights, hotels and holiday packages.",
+   "sources": [
+    "https://yourstory.com/2026/10/travclan-raises-5-million-funding-flipkart-others",
+    "https://www.travclan.com"
+   ],
+   "id": "travclan"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.zetwerk.com/careers/",
+   "genericEmails": [],
+   "founded": 2018,
+   "name": "Zetwerk",
+   "website": "https://www.zetwerk.com",
+   "domain": "zetwerk.com",
+   "oneLiner": "Manufacturing and supply chain company running its work on Zetwerk OS, a proprietary digital platform.",
+   "sector": "Commerce",
+   "tags": [
+    "Manufacturing",
+    "Supply chain",
+    "Marketplace"
+   ],
+   "city": "Bengaluru",
+   "stage": "Public",
+   "fundingNote": "Listed on NSE and BSE on 23 Oct 2026; Rs 5,012 crore IPO at Rs 151 a share",
+   "whyWorkHere": "Engineers work on Zetwerk OS modules such as supplier matching, pricing and production planning.",
+   "sources": [
+    "https://groww.in/blog/zetwerk-manufacturing-businesses-shares-list-at-5-percent-premium-on-nse",
+    "https://www.zetwerk.com"
+   ],
+   "id": "zetwerk"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.scimplify.com/careers",
+   "genericEmails": [
+    "info@scimplify.com"
+   ],
+   "founded": 2023,
+   "name": "Scimplify",
+   "website": "https://www.scimplify.com",
+   "domain": "scimplify.com",
+   "oneLiner": "B2B platform for sourcing and making specialty chemicals, with an AI platform called SciNode.",
+   "sector": "Commerce",
+   "tags": [
+    "Manufacturing",
+    "Specialty chemicals",
+    "AI"
+   ],
+   "city": "Bengaluru",
+   "stage": null,
+   "fundingNote": "$25M round led by Hitachi Ventures (Oct 2026); stage not stated in the Inc42 article",
+   "whyWorkHere": "Builds SciNode, an agentic AI platform linking research, process development and manufacturing.",
+   "sources": [
+    "https://inc42.com/buzz/scimplify-bags-25-mn-to-scale-its-semiconductor-chemicals-business/",
+    "https://www.scimplify.com"
+   ],
+   "id": "scimplify"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.capgrid.in/careers/",
+   "genericEmails": [
+    "sales@capgridsolutions.com"
+   ],
+   "founded": 2021,
+   "name": "CapGrid",
+   "website": "https://www.capgrid.in",
+   "domain": "capgrid.in",
+   "oneLiner": "Cloud manufacturing platform that coordinates parts design, production and delivery through third-party factories.",
+   "sector": "Commerce",
+   "tags": [
+    "Manufacturing",
+    "Supply chain",
+    "AI"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series A",
+   "fundingNote": "Rs 50 crore (about $5.2M) pre-Series B led by Hero Enterprise Venture Partners (Oct 2026)",
+   "whyWorkHere": "Uses AI and ML to match orders with suppliers and runs a supply chain control tower for OEMs.",
+   "sources": [
+    "https://inc42.com/buzz/capgrid-secures-%E2%82%B950-cr-funding-to-deepen-its-manufacturing-play/",
+    "https://www.capgrid.in"
+   ],
+   "id": "capgrid"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2024,
+   "name": "Factrika",
+   "website": "https://www.factrika.com",
+   "domain": "factrika.com",
+   "oneLiner": "On-demand platform connecting businesses with skilled industrial workers.",
+   "sector": "Careers & HR",
+   "tags": [
+    "Industrial workforce",
+    "Marketplace",
+    "Staffing"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Seed",
+   "fundingNote": "Seed of about $928K (Rs 8.9 crore), Sept 2026; lead investor not named on the page I opened",
+   "whyWorkHere": "Builds a workforce marketplace for factories across industrial clusters.",
+   "sources": [
+    "https://inc42.com/company/factrika/",
+    "https://inc42.com/buzz/from-flam-to-verifaix-indian-startups-raised-about-59-mn-this-week/"
+   ],
+   "id": "factrika"
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.stylework.city/career",
+   "genericEmails": [
+    "hello@stylework.city"
+   ],
+   "founded": 2016,
+   "name": "Stylework",
+   "website": "https://www.stylework.city",
+   "domain": "stylework.city",
+   "oneLiner": "Technology platform connecting businesses to flexible workspace providers, with Flexboard and Stylework.ai.",
+   "sector": "Commerce",
+   "tags": [
+    "Coworking",
+    "Marketplace",
+    "Workspace tech"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series A",
+   "fundingNote": "$1M second close of pre-Series B led by Auxano Capital (July 2026)",
+   "whyWorkHere": "Builds a booking app and the Flexboard dashboard for workspace operators.",
+   "sources": [
+    "https://indianstartupnews.com/funding/stylework-raises-1-million-in-pre-series-b-funding-led-by-auxano-capital-12154576",
+    "https://www.stylework.city"
+   ],
+   "id": "stylework"
+  }
+ ],
+ "founders": [
+  {
+   "id": "narayan-subramaniam",
+   "startupId": "ultraviolette-automotive",
+   "name": "Narayan Subramaniam",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "electric vehicles",
+    "product leadership"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Ultraviolette Automotive in 2016 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ultraviolette_Automotive"
+   ]
+  },
+  {
+   "id": "niraj-rajmohan",
+   "startupId": "ultraviolette-automotive",
+   "name": "Niraj Rajmohan",
+   "role": "Co-founder and CTO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "electric vehicles",
+    "engineering"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Ultraviolette Automotive in 2016 and is its CTO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ultraviolette_Automotive",
+    "https://dealroom.co/news/155640-ultraviolette-raises-85m-series-e-to-take-its-electric-motorcycles-globa/"
+   ]
+  },
+  {
+   "id": "suhas-rajkumar",
+   "startupId": "simple-energy",
+   "name": "Suhas Rajkumar",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "electric vehicles",
+    "hardware startups"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded Simple Energy in 2019 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://evreporter.com/simple-energy-raises-%E2%82%B91750-crore-in-series-c-funding-round/",
+    "https://en.wikipedia.org/wiki/Simple_Energy_(vehicle_company)"
+   ]
+  },
+  {
+   "id": "ankit-gupta-simple-energy",
+   "startupId": "simple-energy",
+   "name": "Ankit Gupta",
+   "role": "Co-founder and CFO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "finance",
+    "EV business"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CFO of Simple Energy.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://evreporter.com/simple-energy-raises-%E2%82%B91750-crore-in-series-c-funding-round/"
+   ]
+  },
+  {
+   "id": "amit-gupta-yulu",
+   "startupId": "yulu",
+   "name": "Amit Gupta",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "Harvard Business School",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "InMobi",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "micromobility",
+    "consumer tech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Yulu in 2017; earlier co-founded InMobi.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+    "https://yourstory.com/2026/08/ev-mobility-service-startup-yulu-raises-93-million-led-by-gef-capital",
+    "https://yourstory.com/2020/07/inmobi-yulu-cofounder-amit-gupta-covid19"
+   ]
+  },
+  {
+   "id": "naveen-dachuri",
+   "startupId": "yulu",
+   "name": "Naveen Dachuri",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Learnora",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "micromobility",
+    "operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Yulu, named in its Wikipedia entry.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+    "https://inc42.com/person/naveen-dachuri/"
+   ]
+  },
+  {
+   "id": "aravind-mani",
+   "startupId": "river-mobility",
+   "name": "Aravind Mani",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "electric vehicles",
+    "hardware startups"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded River in 2021 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.forbesindia.com/article/news/river-mobility-raises-120-million-to-build-new-factory-launch-2-scooters/2996775/1"
+   ]
+  },
+  {
+   "id": "vipin-george",
+   "startupId": "river-mobility",
+   "name": "Vipin George",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "MIT Institute of Design",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "electric vehicles",
+    "engineering"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of River.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.forbesindia.com/article/news/river-mobility-raises-120-million-to-build-new-factory-launch-2-scooters/2996775/1",
+    "https://inc42.com/person/vipingeorge/"
+   ]
+  },
+  {
+   "id": "anubhav-sharma",
+   "startupId": "baaz",
+   "name": "Anubhav Sharma",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "EV fleets",
+    "battery swapping"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of Baaz, which started in 2019.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+    "https://inc42.com/buzz/meet-the-five-social-impact-tech-startups-from-9unicorns-dday-3-cohort/"
+   ]
+  },
+  {
+   "id": "shubham-srivastava",
+   "startupId": "baaz",
+   "name": "Shubham Srivastava",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "EV fleets",
+    "mobility infrastructure"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of Baaz, which started in 2019.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+    "https://inc42.com/buzz/meet-the-five-social-impact-tech-startups-from-9unicorns-dday-3-cohort/"
+   ]
+  },
+  {
+   "id": "apoorv-garg",
+   "startupId": "altm",
+   "name": "Apoorv Garg",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Tesla",
+     "role": "Manufacturing"
+    }
+   ],
+   "expertise": [
+    "manufacturing",
+    "biochemicals"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded altM in 2022 after working in manufacturing at Tesla.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/former-tesla-executives-startup-altm-raises-103-million-to-make-chemicals-from-rice-straw-and-bagasse-12785986"
+   ]
+  },
+  {
+   "id": "yugal-raj-jain",
+   "startupId": "altm",
+   "name": "Yugal Raj Jain",
+   "role": "Co-founder and COO",
+   "education": [
+    {
+     "school": "Massachusetts Institute of Technology",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Tesla",
+     "role": "Manufacturing"
+    }
+   ],
+   "expertise": [
+    "manufacturing",
+    "operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded altM in 2022 after working in manufacturing at Tesla.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/former-tesla-executives-startup-altm-raises-103-million-to-make-chemicals-from-rice-straw-and-bagasse-12785986",
+    "https://inc42.com/person/yugalrajjain/"
+   ]
+  },
+  {
+   "id": "shreya-mishra",
+   "startupId": "solarsquare",
+   "name": "Shreya Mishra",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "residential solar",
+    "operations"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder and CEO of SolarSquare.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/indian-residential-solar-brand-solarsquare-raises-53-million-to-expand-into-new-cities-hire-talent-12044721",
+    "https://yourstory.com/2022/11/b2c-startup-solarsquare-series-a-funding-elevation-capital-lowercarbon-chris-sacca"
+   ]
+  },
+  {
+   "id": "neeraj-jain-solarsquare",
+   "startupId": "solarsquare",
+   "name": "Neeraj Jain",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "residential solar"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder of SolarSquare.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/indian-residential-solar-brand-solarsquare-raises-53-million-to-expand-into-new-cities-hire-talent-12044721",
+    "https://yourstory.com/2022/11/b2c-startup-solarsquare-series-a-funding-elevation-capital-lowercarbon-chris-sacca"
+   ]
+  },
+  {
+   "id": "p-sanjeev",
+   "startupId": "e3-electric-ai",
+   "name": "P Sanjeev",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "IIM Bangalore",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "TVS Motor",
+     "role": "Head of EV business"
+    }
+   ],
+   "expertise": [
+    "electric vehicles",
+    "product"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded E3 Electric.Ai; earlier headed the EV business at TVS Motor.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/e3-electric-ai-nets-%E2%82%B9100-cr-to-launch-electric-scooter-range/",
+    "https://inc42.com/person/sanjeev-p/"
+   ]
+  },
+  {
+   "id": "utkarsh-singh",
+   "startupId": "batx-energies",
+   "name": "Utkarsh Singh",
+   "role": "CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "battery recycling",
+    "critical minerals"
+   ],
+   "location": "Gurugram",
+   "bio": "CEO of BatX Energies.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/batx-energies-raises-rs-105-crore-to-expand-battery-recycling-and-critical-minerals-business-12127235"
+   ]
+  },
+  {
+   "id": "vikrant-singh",
+   "startupId": "batx-energies",
+   "name": "Vikrant Singh",
+   "role": "CTO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "battery recycling",
+    "process technology"
+   ],
+   "location": "Gurugram",
+   "bio": "CTO of BatX Energies.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/batx-energies-raises-rs-105-crore-to-expand-battery-recycling-and-critical-minerals-business-12127235"
+   ]
+  },
+  {
+   "id": "abhay-deshpande",
+   "startupId": "recykal",
+   "name": "Abhay Deshpande",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "circular economy",
+    "waste marketplaces"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founded Recykal in 2016.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Recykal"
+   ]
+  },
+  {
+   "id": "anirudha-jalan",
+   "startupId": "recykal",
+   "name": "Anirudha Jalan",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "circular economy"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of Recykal.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Recykal"
+   ]
+  },
+  {
+   "id": "mansi-jain",
+   "startupId": "digitalpaani",
+   "name": "Mansi Jain",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Stanford University",
+     "degree": "Environmental economics",
+     "year": 2019
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "water management",
+    "IoT"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founded DigitalPaani in 2020 with her father.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/digitalpaani-bags-%E2%82%B922-cr-to-expand-water-management-platform/",
+    "https://thebetterindia.com/352664/water-treatment-plants-digital-paani-startup-standford-university-mansi-jain-tata-britannia-leela-hotel/"
+   ]
+  },
+  {
+   "id": "rajesh-jain-digitalpaani",
+   "startupId": "digitalpaani",
+   "name": "Rajesh Jain",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": "B.Tech, Chemical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "water treatment"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founded DigitalPaani in 2020 with his daughter.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/digitalpaani-bags-%E2%82%B922-cr-to-expand-water-management-platform/",
+    "https://thebetterindia.com/352664/water-treatment-plants-digital-paani-startup-standford-university-mansi-jain-tata-britannia-leela-hotel/"
+   ]
+  },
+  {
+   "id": "pradeep-chowdary",
+   "startupId": "leanwatts",
+   "name": "Pradeep Chowdary",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "power electronics",
+    "EV charging"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founded Leanwatts in October 2023.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://evreporter.com/power-electronics-startup-leanwatts-raises-2-million-in-seed-funding/",
+    "https://www.energetica-india.net/news/leanwatts-raises-usd-2-million-seed-funding-to-scale-power-electronics-manufacturing"
+   ]
+  },
+  {
+   "id": "abhilash-reddy",
+   "startupId": "leanwatts",
+   "name": "Abhilash Reddy",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "power electronics"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founded Leanwatts in October 2023.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://evreporter.com/power-electronics-startup-leanwatts-raises-2-million-in-seed-funding/",
+    "https://www.energetica-india.net/news/leanwatts-raises-usd-2-million-seed-funding-to-scale-power-electronics-manufacturing"
+   ]
+  },
+  {
+   "id": "navneet-daga",
+   "startupId": "zenergize",
+   "name": "Navneet Daga",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": "B.Tech",
+     "year": null
+    },
+    {
+     "school": "IIM Bangalore",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Delhivery",
+     "role": null
+    },
+    {
+     "company": "Accenture",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "power electronics",
+    "business"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founder and CEO of Zenergize.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/rd-driven-deeptech-startup-zenergize-technologies-raises-4-million-in-pre-series-a-funding-12479681",
+    "https://zenergize.in/llms.txt",
+    "https://www.adgully.com/post/18936/startup-firm-zenergizes-founders-on-the-2-mn-bet-on-indias-homegrown-ev-technology"
+   ]
+  },
+  {
+   "id": "veer-karan-goel",
+   "startupId": "zenergize",
+   "name": "Veer Karan Goyal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": "PhD, Power Electronics",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "power electronics"
+   ],
+   "location": "Gurugram",
+   "bio": "Named as a Zenergize founder in coverage of its pre-Series A.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/rd-driven-deeptech-startup-zenergize-technologies-raises-4-million-in-pre-series-a-funding-12479681",
+    "https://www.adgully.com/post/18936/startup-firm-zenergizes-founders-on-the-2-mn-bet-on-indias-homegrown-ev-technology",
+    "https://zenergize.in/llms.txt"
+   ]
+  },
+  {
+   "id": "alekh-sanghera",
+   "startupId": "farmart",
+   "name": "Alekh Sanghera",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Sir M. Visvesvaraya Institute of Technology",
+     "degree": "B.E., Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "MicroSave",
+     "role": "Digital payment consultant"
+    }
+   ],
+   "expertise": [
+    "agri supply chain"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founded FarMart in 2016.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://foundnxt.com/farmart-raises-35-million-series-c/",
+    "https://yourstory.com/2016/06/farmart"
+   ]
+  },
+  {
+   "id": "mehtab-singh-hans",
+   "startupId": "farmart",
+   "name": "Mehtab Singh Hans",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Christ University",
+     "degree": "BBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "National Institute of Public Finance and Policy",
+     "role": "Consultant"
+    }
+   ],
+   "expertise": [
+    "agri supply chain"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founded FarMart in 2016.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://foundnxt.com/farmart-raises-35-million-series-c/",
+    "https://yourstory.com/2016/06/farmart"
+   ]
+  },
+  {
+   "id": "kartheeswaran-kk",
+   "startupId": "ninjacart",
+   "name": "Kartheeswaran KK",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "College of Engineering Guindy",
+     "degree": "B.E., Computer Science",
+     "year": null
+    },
+    {
+     "school": "IIM Ahmedabad",
+     "degree": "PGP, General Management",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Microsoft",
+     "role": "Program Manager"
+    },
+    {
+     "company": "TaxiforSure",
+     "role": "Program Manager"
+    }
+   ],
+   "expertise": [
+    "agri supply chain"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Ninjacart.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/ninjacart-nets-6-mn-from-accel-nandan-nilekani-eyes-ipo-in-2-years/",
+    "https://startuptalky.com/ninjacart-success-story/"
+   ]
+  },
+  {
+   "id": "thirukumaran-nagarajan",
+   "startupId": "ninjacart",
+   "name": "Thirukumaran Nagarajan",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "College of Engineering Guindy",
+     "degree": "B.E., Electrical and Electronics Engineering",
+     "year": null
+    },
+    {
+     "school": "IIM Kozhikode",
+     "degree": "PGDM",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "ABB",
+     "role": "Sales and marketing"
+    },
+    {
+     "company": "Axis Bank",
+     "role": null
+    },
+    {
+     "company": "Aavishkaar",
+     "role": "Investment associate"
+    },
+    {
+     "company": "TaxiforSure",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "agri supply chain"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Ninjacart.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/ninjacart-nets-6-mn-from-accel-nandan-nilekani-eyes-ipo-in-2-years/",
+    "https://startuptalky.com/ninjacart-success-story/",
+    "https://foundersfeed.in/founder/thirukumaran-nagarajan/"
+   ]
+  },
+  {
+   "id": "xavier-laguarta",
+   "startupId": "mitti-labs",
+   "name": "Xavier Laguarta",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "Harvard Business School",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "climate tech",
+    "carbon markets"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Mitti Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/08/mitti-labs-raised-over-9-million-aramco-saudi",
+    "https://indiatechreport.substack.com/p/decarbonising-rice-mitti-labs-founders-f81"
+   ]
+  },
+  {
+   "id": "devdut-dalal",
+   "startupId": "mitti-labs",
+   "name": "Devdut Dalal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "University of Cambridge",
+     "degree": "Land Economy",
+     "year": null
+    },
+    {
+     "school": "Harvard Business School",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "climate tech",
+    "agriculture"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Mitti Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/08/mitti-labs-raised-over-9-million-aramco-saudi",
+    "https://www.mittilabs.earth/about"
+   ]
+  },
+  {
+   "id": "mohammed-imthiaz",
+   "startupId": "raaho",
+   "name": "Mohammed Imthiaz",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "freight marketplaces"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founder of Raaho, which started in 2017.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/news/trucking-marketplace-raaho-raises-rs-20cr-from-inflection-point-ventures-others/"
+   ]
+  },
+  {
+   "id": "muralidharan-c",
+   "startupId": "raaho",
+   "name": "Muralidharan C",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "freight marketplaces"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founder of Raaho.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/news/trucking-marketplace-raaho-raises-rs-20cr-from-inflection-point-ventures-others/"
+   ]
+  },
+  {
+   "id": "nitish-rai",
+   "startupId": "freightfox",
+   "name": "Nitish Rai",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "Army Institute of Technology, Pune",
+     "degree": "B.E., Mechanical Engineering",
+     "year": 2009
+    },
+    {
+     "school": "Symbiosis Institute of Business Management",
+     "degree": "MBA",
+     "year": 2016
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Kirloskar Brothers",
+     "role": "Assistant Manager, Global Marketing"
+    },
+    {
+     "company": "Thermax",
+     "role": null
+    },
+    {
+     "company": "Fortum",
+     "role": "Business Development Manager"
+    },
+    {
+     "company": "udChalo",
+     "role": "Chief Business Officer"
+    }
+   ],
+   "expertise": [
+    "logistics software"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of FreightFox, which started in 2020.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://globalindianalpha.com/highleaf-leads-rs-5-cr-pre-series-a-round-in-freightfox/",
+    "https://www.werisebyliftingothers.in/2024/09/biography-of-nitish-rai-founder-and-ceo.html"
+   ]
+  },
+  {
+   "id": "sandeep-mukhopadhyay",
+   "startupId": "freightfox",
+   "name": "Sandeep Mukhopadhyay",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "logistics software"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of FreightFox.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://globalindianalpha.com/highleaf-leads-rs-5-cr-pre-series-a-round-in-freightfox/"
+   ]
+  },
+  {
+   "id": "rajit-arya",
+   "startupId": "dispatch-network",
+   "name": "Rajit Arya",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "electric mobility",
+    "last-mile delivery"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of Dispatch Network; has worked in electric mobility since 2009.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/antler-india-leads-pre-seed-round-in-last-mile-delivery-startup-dispatch-network-12775883"
+   ]
+  },
+  {
+   "id": "navneeth-kannan",
+   "startupId": "dispatch-network",
+   "name": "Navneeth Kannan",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "product",
+    "mobility systems"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of Dispatch Network; product architect and engineer in mobility systems.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/antler-india-leads-pre-seed-round-in-last-mile-delivery-startup-dispatch-network-12775883"
+   ]
+  },
+  {
+   "id": "karan-jain",
+   "startupId": "carrum-mobility",
+   "name": "Karan Jain",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "fleet mobility"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founded Carrum Mobility in 2024.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/09/carrum-mobility-raises-10-million-in-series-b-led-by-uber"
+   ]
+  },
+  {
+   "id": "arun-bagaria",
+   "startupId": "travclan",
+   "name": "Arun Bagaria",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIM Bangalore",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "travel tech"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder and CEO of TravClan.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/travclan-raises-5-million-funding-flipkart-others",
+    "https://inc42.com/person/arunbagaria/"
+   ]
+  },
+  {
+   "id": "sachin-santhosh",
+   "startupId": "scimplify",
+   "name": "Sachin Santhosh",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "OfBusiness",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "specialty chemicals"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Scimplify in 2023.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/scimplify-bags-25-mn-to-scale-its-semiconductor-chemicals-business/",
+    "https://www.forbesindia.com/article/enterprise/startups/how-three-founders-built-scimplify-to-fill-indias-chemical-supply-gap/2988300/1"
+   ]
+  },
+  {
+   "id": "salil-srivastava",
+   "startupId": "scimplify",
+   "name": "Salil Srivastava",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "MANAGE Hyderabad",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Zetwerk",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "specialty chemicals"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Scimplify in 2023.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/scimplify-bags-25-mn-to-scale-its-semiconductor-chemicals-business/",
+    "https://www.forbesindia.com/article/enterprise/startups/how-three-founders-built-scimplify-to-fill-indias-chemical-supply-gap/2988300/1"
+   ]
+  },
+  {
+   "id": "dheeraj-tiwari",
+   "startupId": "capgrid",
+   "name": "Dheeraj Tiwari",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "manufacturing supply chain"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder and CEO of CapGrid.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/capgrid-secures-%E2%82%B950-cr-funding-to-deepen-its-manufacturing-play/"
+   ]
+  },
+  {
+   "id": "himanshu-raghuvanshi",
+   "startupId": "capgrid",
+   "name": "Himanshu Raghuvanshi",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "manufacturing supply chain"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of CapGrid.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/capgrid-secures-%E2%82%B950-cr-funding-to-deepen-its-manufacturing-play/"
+   ]
+  },
+  {
+   "id": "gaurav-asthana",
+   "startupId": "factrika",
+   "name": "Gaurav Asthana",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "IIM Ahmedabad",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "workforce platforms"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of Factrika.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/factrika/",
+    "https://indianstartupnews.com/funding/industrial-workforce-startup-factrika-raises-rs-89-crore-in-seed-funding-led-by-info-edge-12545143"
+   ]
+  },
+  {
+   "id": "kshitij-puri",
+   "startupId": "factrika",
+   "name": "Kshitij Puri",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Institute of Chartered Accountants of India",
+     "degree": "Chartered Accountancy",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "ZipLoan",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "workforce platforms"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of Factrika.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/factrika/",
+    "https://indianstartupnews.com/funding/industrial-workforce-startup-factrika-raises-rs-89-crore-in-seed-funding-led-by-info-edge-12545143"
+   ]
+  },
+  {
+   "id": "spaarsh-khandelwaal",
+   "startupId": "stylework",
+   "name": "Spaarsh Khandelwaal",
+   "role": "Founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "flexible workspace"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founded Stylework in 2016.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/stylework-raises-1-million-in-pre-series-b-funding-led-by-auxano-capital-12154576"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Yuma Energy",
+   "reason": "Magna-Yulu battery-swapping joint venture; no founders named on any page I opened"
+  },
+  {
+   "name": "Away AI",
+   "reason": "Indian travel startup, but I could not find its own website (away.ai is a different company)"
+  }
+ ]
+}

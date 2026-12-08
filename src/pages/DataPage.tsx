@@ -18,7 +18,7 @@ export default function DataPage({ db, funding }: { db: DB; funding: Map<string,
 
   return (
     <div>
-      <PageHead n="06" kicker="The database" title="Sourced by hand, cited line by line.">
+      <PageHead n="06" kicker="The database" title="Sourced from public pages, cited line by line.">
         {db.startups.length} startups in India, picked as places a student engineer would want to work, and their {db.founders.length} founders. Every record links to the public page it came from. Built {new Date(db.builtAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}.
       </PageHead>
 

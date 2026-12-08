@@ -8,13 +8,16 @@ const IITB_SEASON = Date.now() < IITB_RULE_ENDS
 import { cvSections, extractProfile, pdfToText } from '../lib/extract'
 import { DEMO_PROFILE } from '../lib/store'
 import { ROLES, rolesFor } from '../lib/roles'
+import db from '../data/db.json'
+
+const FOUNDERS = db.founders.length
 
 type ListKey = 'schools' | 'companies' | 'skills'
 
 const STEPS = [
   ['01', 'Background', 'Your CV is read in this browser. You confirm every fact.'],
   ['02', 'Jobs', 'Open roles in India for the roles you pick, from the companies’ own job boards.'],
-  ['03', 'People', '108 founders of Indian startups, ranked by what you share.'],
+  ['03', 'People', `${FOUNDERS} founders of Indian startups, ranked by what you share.`],
   ['04', 'Emails', 'Short drafts built only from sourced facts.'],
   ['05', 'Pipeline', 'Track applications, sends, replies and follow-ups.'],
 ] as const
@@ -56,7 +59,7 @@ export default function Background({ profile, setProfile, knownCompanies, onDone
     <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr]">
       <section>
         <PageHead n="01" kicker="Your background" title="Start with you.">
-          Upload your CV. It is read in your browser and never uploaded. Way In pulls out the facts that make an email warm, then ranks <span className="text-fg">108 founders of Indian startups</span> by what you share with them.
+          Upload your CV. It is read in your browser and never uploaded. Way In pulls out the facts that make an email warm, then ranks <span className="text-fg">{FOUNDERS} founders of Indian startups</span> by what you share with them.
         </PageHead>
 
         <label

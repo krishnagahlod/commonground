@@ -1,0 +1,2069 @@
+{
+ "startups": [
+  {
+   "id": "astrobase",
+   "name": "Astrobase",
+   "website": "https://www.astrobase.space",
+   "domain": "astrobase.space",
+   "oneLiner": "Builds medium-lift, reusable stainless-steel orbital rockets powered by its own methane/liquid-oxygen engine.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Launch vehicles",
+    "Rocket engines",
+    "Propulsion"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "$75M Series A led by Peak XV Partners (2026); about $84M total equity raised",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on a reusable orbital rocket and its Everest engine, a 3D-printed full-flow staged combustion design.",
+   "sources": [
+    "https://www.startupwire.in/post/astrobase-raises-75m-series-a-to-develop-reusable-rockets"
+   ]
+  },
+  {
+   "id": "green-aero",
+   "name": "Green Aero",
+   "website": "https://www.greenaero.in",
+   "domain": "greenaero.in",
+   "oneLiner": "Builds transonic and supersonic drones with its own turbojet engines, airframes and avionics.",
+   "sector": "Deeptech",
+   "tags": [
+    "Drones",
+    "Jet engines",
+    "Defence",
+    "Avionics"
+   ],
+   "city": "Bengaluru",
+   "founded": 2023,
+   "stage": "Series A",
+   "fundingNote": "$14M Series A led by Crane Ventures with 3one4 Capital and Antler Elevate (2026); $1.6M seed led by pi Ventures (2025)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.greenaero.in/careers/",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on turbojet engines, GPS-denied navigation and in-house flight software for high-speed drones.",
+   "sources": [
+    "https://www.greenaero.in/",
+    "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280"
+   ]
+  },
+  {
+   "id": "satsure",
+   "name": "SatSure",
+   "website": "https://www.satsure.co",
+   "domain": "satsure.co",
+   "oneLiner": "Earth observation company that turns satellite, aerial and LiDAR imagery into analytics for banks, agriculture, insurance and infrastructure.",
+   "sector": "Deeptech",
+   "tags": [
+    "Earth observation",
+    "Geospatial AI",
+    "Satellite data",
+    "Remote sensing"
+   ],
+   "city": "Bengaluru",
+   "founded": 2017,
+   "stage": "Series B",
+   "fundingNote": "About $7M (Rs 60 crore) first close of Series B led by Antariksh Venture Capital Fund at Rs 870 crore valuation (2026); $15M Series A (2023)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.satsure.co/careers/",
+   "genericEmails": [
+    "info@satsure.co"
+   ],
+   "whyWorkHere": "Engineers work on AI models over satellite, LiDAR and drone imagery for agriculture, lending and insurance products.",
+   "sources": [
+    "https://www.satsure.co",
+    "https://www.indianstartupstory.com/2026/11/satsure-raises-7-million-in-series-b.html"
+   ]
+  },
+  {
+   "id": "botsync",
+   "name": "Botsync",
+   "website": "https://www.botsync.co",
+   "domain": "botsync.co",
+   "oneLiner": "Makes autonomous mobile robots and the SyncOS software that coordinates robots from several vendors in factories.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "AMR",
+    "Factory automation",
+    "Fleet software"
+   ],
+   "city": "Bengaluru",
+   "founded": 2019,
+   "stage": "Series B",
+   "fundingNote": "$11M round led by IvyCap Ventures (2026); over $20M raised in total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.botsync.co/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on autonomous mobile robots and fleet orchestration software; most of the engineering team is in India.",
+   "sources": [
+    "https://www.botsync.co",
+    "https://indianstartupnews.com/funding/factory-robots-maker-botsync-raises-11-million-plans-us-go-to-market-and-bigger-india-team-12820484"
+   ]
+  },
+  {
+   "id": "bharat-semi",
+   "name": "Bharat Semi",
+   "website": "https://bharatsemi.ai",
+   "domain": "bharatsemi.ai",
+   "oneLiner": "Designs programmable AI image sensors that put capture, processing and AI on one chip.",
+   "sector": "Deeptech",
+   "tags": [
+    "Semiconductors",
+    "Image sensors",
+    "Edge AI",
+    "Chip design"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2021,
+   "stage": "Seed",
+   "fundingNote": "$24M seed led by Info Edge, South Park Commons and Indusbridge Ventures (2026)",
+   "teamSize": 75,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@bharatsemi.ai"
+   ],
+   "whyWorkHere": "Engineers design fabless image sensor chips, with first commercial production targeted for 2027.",
+   "sources": [
+    "https://bharatsemi.ai/",
+    "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
+   ]
+  },
+  {
+   "id": "peppermint-robotics",
+   "name": "Peppermint Robotics",
+   "website": "https://www.peppermintrobotics.com",
+   "domain": "peppermintrobotics.com",
+   "oneLiner": "Builds autonomous floor-cleaning robots that run on its own Peppermint OS.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "Autonomous cleaning",
+    "Computer vision",
+    "LiDAR"
+   ],
+   "city": "Pune",
+   "founded": 2019,
+   "stage": "Seed",
+   "fundingNote": "Rs 100 crore (about $10.5M) pre-Series B led by pi Ventures and Crane Venture Partners (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@peppermintrobotics.com"
+   ],
+   "whyWorkHere": "Engineers work on robot navigation using LiDAR and computer vision, with robots assembled in Pune.",
+   "sources": [
+    "https://yourstory.com/2026/11/peppermint-robotics-bags-rs-100-cr-in-pre-series-b-funding-round",
+    "https://www.peppermintrobotics.com"
+   ]
+  },
+  {
+   "id": "ottonomy",
+   "name": "Ottonomy",
+   "website": "https://ottonomy.io",
+   "domain": "ottonomy.io",
+   "oneLiner": "Makes autonomous delivery robots for logistics and hospitals.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "Delivery robots",
+    "Autonomous navigation",
+    "Logistics"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2020,
+   "stage": "Seed",
+   "fundingNote": "About Rs 40.6 crore ($4.2M) post-seed round led by Enrission India Capital (2026); $3.3M seed led by pi Ventures (2022)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Engineers build autonomous delivery robots; most of the 60-plus staff and a production facility are in Delhi NCR and Noida.",
+   "sources": [
+    "https://indianstartupnews.com/funding/robots-carrying-blood-samples-inside-hospitals-ottonomy-raises-rs-406-crore-to-scale-globally-12785505"
+   ]
+  },
+  {
+   "id": "paar-autonomy",
+   "name": "Paar Autonomy",
+   "website": "https://www.paar-autonomy.com",
+   "domain": "paar-autonomy.com",
+   "oneLiner": "Builds AI camera systems and navigation software for drones and other unmanned platforms.",
+   "sector": "Deeptech",
+   "tags": [
+    "Drones",
+    "Defence",
+    "Computer vision",
+    "Navigation"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "About $1M seed round (Oct 2026); over $1.39M raised across 2 rounds",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.paar-autonomy.com/career",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on AI vision and GPS-free navigation for drones.",
+   "sources": [
+    "https://www.paar-autonomy.com/",
+    "https://inc42.com/company/paar-autonomy/"
+   ]
+  },
+  {
+   "id": "galaxeye",
+   "name": "GalaxEye",
+   "website": "https://galaxeye.space",
+   "domain": "galaxeye.space",
+   "oneLiner": "Builds Mission Drishti, a satellite that carries both SAR and multispectral sensors for fused imagery.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Satellites",
+    "SAR imaging",
+    "Earth observation"
+   ],
+   "city": "Bengaluru",
+   "founded": 2020,
+   "stage": "Seed",
+   "fundingNote": "$6.7M reported in Sept 2026 by Inc42; earlier $6.5M round co-led by Mela Ventures and Speciale Invest (2024)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://galaxeye.space/job-portal",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on a satellite payload that fuses X-band SAR and multispectral imagery.",
+   "sources": [
+    "https://galaxeye.space",
+    "https://india.entrepreneur.com/news-and-trends/spacetech-startup-galaxeye-space-raises-usd-65-mn-funding/477944",
+    "https://inc42.com/buzz/from-ultraviolette-automotive-to-galaxeye-indian-startups-raised-over-203-mn-this-week/"
+   ]
+  },
+  {
+   "id": "qnu-labs",
+   "name": "QNu Labs",
+   "website": "https://www.qnulabs.com",
+   "domain": "qnulabs.com",
+   "oneLiner": "Sells quantum-safe security products: quantum random number generation, quantum key distribution and post-quantum cryptography.",
+   "sector": "Deeptech",
+   "tags": [
+    "Quantum security",
+    "Cryptography",
+    "QKD",
+    "Cybersecurity"
+   ],
+   "city": "Bengaluru",
+   "founded": 2016,
+   "stage": "Series A",
+   "fundingNote": "Rs 200 crore (about $21M) Series A1 co-led by National Quantum Mission and Speciale Invest (2026)",
+   "teamSize": 180,
+   "stack": [],
+   "careersUrl": "https://www.qnulabs.com/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on quantum key distribution hardware and post-quantum cryptography products.",
+   "sources": [
+    "https://inc42.com/buzz/quantum-cybersecurity-startup-qnu-labs-nets-%E2%82%B9200-cr-to-scale-rd/",
+    "https://www.qnulabs.com"
+   ]
+  },
+  {
+   "id": "pixxel",
+   "name": "Pixxel",
+   "website": "https://www.pixxel.space",
+   "domain": "pixxel.space",
+   "oneLiner": "Builds hyperspectral Earth observation satellites and software to analyse their imagery.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Satellites",
+    "Hyperspectral imaging",
+    "Earth observation"
+   ],
+   "city": "Bengaluru",
+   "founded": 2019,
+   "stage": "Series C+",
+   "fundingNote": "$100M Series C co-led by Temasek and Seraphim Space (2026); about $195M total",
+   "teamSize": 200,
+   "stack": [],
+   "careersUrl": "https://www.pixxel.space/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on satellites, a manufacturing facility and an Earth intelligence software platform.",
+   "sources": [
+    "https://indianstartupnews.com/funding/spacetech-startup-pixxel-raises-100-million-in-indias-biggest-spacetech-funding-round-12501599",
+    "https://www.pixxel.space/careers"
+   ]
+  },
+  {
+   "id": "makr-microsystems",
+   "name": "Makr Microsystems",
+   "website": "https://makrmicro.com",
+   "domain": "makrmicro.com",
+   "oneLiner": "Develops acoustic atomic force microscopy tools to inspect buried structures in chips.",
+   "sector": "Deeptech",
+   "tags": [
+    "Semiconductors",
+    "Metrology",
+    "Microscopy",
+    "Chip inspection"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "Rs 10.2 crore (about $1.1M) seed led by Bluehill VC with Artha Venture Fund (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on acoustic AFM hardware, optical tomography and 3D data analysis software for chip metrology.",
+   "sources": [
+    "https://makrmicro.com/",
+    "https://indianstartupnews.com/funding/semiconductor-startup-makr-microsystems-raises-rs-102-crore-for-chip-inspection-technology-12487038"
+   ]
+  },
+  {
+   "id": "aeron-systems",
+   "name": "Aeron Systems",
+   "website": "https://www.aeronsystems.com",
+   "domain": "aeronsystems.com",
+   "oneLiner": "Makes inertial navigation systems, air data computers and flight test instrumentation for aircraft, helicopters and unmanned platforms.",
+   "sector": "Deeptech",
+   "tags": [
+    "Avionics",
+    "Navigation systems",
+    "Defence",
+    "Sensors"
+   ],
+   "city": "Pune",
+   "founded": 2008,
+   "stage": "Series A",
+   "fundingNote": "$4.7M (Rs 45 crore) pre-Series B led by Riverwalk Holdings and MGF-Kavachh (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.aeronsystems.com/careers/",
+   "genericEmails": [
+    "hr@aeronsystems.com",
+    "sales@aeronsystems.com",
+    "support@aeronsystems.com"
+   ],
+   "whyWorkHere": "Engineers work on inertial navigation, air data and avionics products built at its Pune design centre and plant.",
+   "sources": [
+    "https://www.aeronsystems.com/media/aeron-systems-raises-4-7-million-in-pre-series-b-funding/"
+   ]
+  },
+  {
+   "id": "inspecity",
+   "name": "InspeCity",
+   "website": "https://www.inspecity.com",
+   "domain": "inspecity.com",
+   "oneLiner": "Builds in-orbit satellite servicing and deorbiting systems covering propulsion, robotics, sensing and docking.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Satellite servicing",
+    "Propulsion",
+    "Robotics"
+   ],
+   "city": "Thane",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "Rs 100 crore (about $10.4M) pre-Series A co-led by Ashish Kacholia and Speciale Invest (2026); $5.6M seed (2025)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.inspecity.com/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on green propulsion, a robotic arm and relative navigation sensors for servicing satellites in orbit.",
+   "sources": [
+    "https://www.inspecity.com/",
+    "https://inc42.com/buzz/inspecity-raises-%E2%82%B9100-cr-to-fund-four-space-missions/"
+   ]
+  },
+  {
+   "id": "airbound",
+   "name": "Airbound",
+   "website": "https://www.airbound.com",
+   "domain": "airbound.com",
+   "oneLiner": "Builds autonomous tail-sitter delivery drones, used so far for hospital sample transport.",
+   "sector": "Deeptech",
+   "tags": [
+    "Drones",
+    "Delivery",
+    "Autonomy",
+    "Aerospace"
+   ],
+   "city": "Bengaluru",
+   "founded": null,
+   "stage": "Series A",
+   "fundingNote": "$37M Series A led by Greenoaks with DoorDash, Lachy Groom, Lightspeed and Humba Ventures (2026); nearly $50M raised",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.airbound.com/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on carbon-fibre tail-sitter aircraft design, onboard autonomy and precision navigation.",
+   "sources": [
+    "https://www.airbound.com",
+    "https://www.outlookbusiness.com/corporate/airbound-founder-ceo-naman-pushp-usd-37-mn-funding-scaling-ops-research-human-movement"
+   ]
+  },
+  {
+   "id": "algofet",
+   "name": "AlgoFET",
+   "website": "https://www.algofet.com",
+   "domain": "algofet.com",
+   "oneLiner": "Makes autonomous docking, charging and battery management stations for drones.",
+   "sector": "Deeptech",
+   "tags": [
+    "Drones",
+    "Charging",
+    "Docking stations",
+    "Battery management"
+   ],
+   "city": "Bengaluru",
+   "founded": 2023,
+   "stage": "Seed",
+   "fundingNote": "Rs 15 crore (about $1.5M) pre-Series A led by Piper Serica (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on drone docks, chargers and fleet monitoring so drones can recover, recharge and relaunch.",
+   "sources": [
+    "https://www.algofet.com",
+    "https://entrackr.com/snippets/piper-serica-leads-rs-15-cr-pre-series-a-round-in-deep-tech-startup-algofet-12395742"
+   ]
+  },
+  {
+   "id": "neogeo",
+   "name": "NeoGeo",
+   "website": "https://neogeoinfo.com",
+   "domain": "neogeoinfo.com",
+   "oneLiner": "Geospatial technology company combining satellite imagery, LiDAR, drones and AI for government and enterprise clients.",
+   "sector": "Deeptech",
+   "tags": [
+    "Geospatial",
+    "LiDAR",
+    "Drones",
+    "AI analytics"
+   ],
+   "city": "Delhi NCR",
+   "founded": null,
+   "stage": "Series A",
+   "fundingNote": "$20M Series A co-led by Neev Fund II and Aavishkaar Capital (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://neogeoinfo.com/join-the-team.html",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on geospatial platforms such as OptiFleet, GeoBalance, UrbanVista and InfraSync.",
+   "sources": [
+    "https://neogeoinfo.com",
+    "https://indianstartupnews.com/funding/neogeo-raises-20-million-in-series-a-funding-co-led-by-neev-fund-ii-aavishkaar-capital-12392608"
+   ]
+  },
+  {
+   "id": "solinas-integrity",
+   "name": "Solinas Integrity",
+   "website": "https://solinas.in",
+   "domain": "solinas.in",
+   "oneLiner": "Builds robots and AI software to inspect, clean and map sewer and water pipelines.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "Water infrastructure",
+    "Computer vision",
+    "GIS"
+   ],
+   "city": "Chennai",
+   "founded": null,
+   "stage": "Series A",
+   "fundingNote": "$5.5M Series A1 led by Hero Enterprise Partner Ventures and Mela Ventures (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://solinas.in/careers/",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on pipe-crawling robots and the Swasth AI cloud platform for defect detection and GIS mapping.",
+   "sources": [
+    "https://solinas.in/",
+    "https://yourstory.com/2026/08/iitm-incubated-deeptech-startup-solinas-integrity-raises-series-a1"
+   ]
+  },
+  {
+   "id": "kepler-aerospace",
+   "name": "Kepler Aerospace",
+   "website": "https://kepleraero.com",
+   "domain": "kepleraero.com",
+   "oneLiner": "Builds satellites, avionics and ground systems, and is developing swarming ISR satellite constellations for Indian defence.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Satellites",
+    "Avionics",
+    "Ground stations"
+   ],
+   "city": "Bengaluru",
+   "founded": 2018,
+   "stage": "Seed",
+   "fundingNote": "$8M seed led by Blue Ashva Capital with Finvolve India Accelerator (2026); first external funding",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://careers.kepleraero.com/",
+   "genericEmails": [],
+   "whyWorkHere": "Engineers work on satellite subsystems, ground station networks and mission operations software.",
+   "sources": [
+    "https://kepleraero.com/",
+    "https://indianstartupnews.com/funding/bengaluru-based-spacetech-startup-kepler-aerospace-raises-8-million-led-by-blue-ashva-capital-others-12479724"
+   ]
+  },
+  {
+   "id": "suind",
+   "name": "SUIND",
+   "website": "https://suind.com",
+   "domain": "suind.com",
+   "oneLiner": "Builds autonomous drones that navigate mainly by computer vision, starting with agricultural spraying.",
+   "sector": "Deeptech",
+   "tags": [
+    "Drones",
+    "Computer vision",
+    "Agriculture",
+    "Autonomy"
+   ],
+   "city": "Bengaluru",
+   "founded": null,
+   "stage": "Seed",
+   "fundingNote": "Rs 20.5 crore (about $2.1M) seed led by Transition VC with IIMA Ventures (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://suind.com/careers-at-suind/",
+   "genericEmails": [
+    "info@suind.com"
+   ],
+   "whyWorkHere": "Engineers work on vision-first perception and low-GPS navigation for the Bumblebee and WASP drones.",
+   "sources": [
+    "https://suind.com",
+    "https://inc42.com/buzz/suind-bags-%E2%82%B920-5-cr-to-build-autonomous-surveillance-drones/"
+   ]
+  },
+  {
+   "id": "dhruva-space",
+   "name": "Dhruva Space",
+   "website": "https://www.dhruvaspace.com",
+   "domain": "dhruvaspace.com",
+   "oneLiner": "Builds small satellite platforms, ground stations, launch deployers and a satellite imagery service.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Satellites",
+    "Ground stations",
+    "Launch"
+   ],
+   "city": "Hyderabad",
+   "founded": 2012,
+   "stage": "Series A",
+   "fundingNote": "$6.3M pre-Series B tranche (2026), as reported by Inc42",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.dhruvaspace.com/careers",
+   "genericEmails": [
+    "info@dhruvaspace.com"
+   ],
+   "whyWorkHere": "Engineers work on the P-30 satellite bus, ground station software and the AstraView imaging service.",
+   "sources": [
+    "https://www.dhruvaspace.com",
+    "https://officechai.com/startups/dhruva-space-the-hyderabad-startup-building-indias-full-stack-space-infrastructure/"
+   ]
+  },
+  {
+   "id": "manastu-space",
+   "name": "Manastu Space",
+   "website": "https://manastuspace.com",
+   "domain": "manastuspace.com",
+   "oneLiner": "Builds green propulsion systems for satellites and launch vehicles using a hydrogen peroxide-based propellant.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Propulsion",
+    "Satellites",
+    "Green propellant"
+   ],
+   "city": "Mumbai",
+   "founded": 2017,
+   "stage": "Series A",
+   "fundingNote": "About Rs 22 crore ($2.3M) in a Series A extension (2026); over $9M raised in total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://manastuspace.com/careers",
+   "genericEmails": [
+    "contact@manastuspace.com"
+   ],
+   "whyWorkHere": "Engineers work on thrusters and propellant systems such as I-Booster and Sharanga.",
+   "sources": [
+    "https://manastuspace.com",
+    "https://dealroom.co/news/168346-manastu-space-raises-2-31m-in-series-a-extension-for-green-satellite-pro/"
+   ]
+  },
+  {
+   "id": "coratia-technologies",
+   "name": "Coratia Technologies",
+   "website": "https://www.coratia.com",
+   "domain": "coratia.com",
+   "oneLiner": "Builds underwater robots (ROVs, AUVs) and an autonomous surface vessel for defence and industry.",
+   "sector": "Deeptech",
+   "tags": [
+    "Underwater robotics",
+    "Defence",
+    "Marine tech",
+    "Autonomy"
+   ],
+   "city": "Rourkela",
+   "founded": 2021,
+   "stage": "Seed",
+   "fundingNote": "About $1.9M round led by MGF Kavachh (2026); earlier pre-Series A also led by MGF Kavachh",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.coratia.com/career",
+   "genericEmails": [
+    "contact@coratia.com"
+   ],
+   "whyWorkHere": "Engineers work on ROVs with stereo vision, sonar and USBL/DVL positioning; offices in Rourkela, Bengaluru and Bhubaneswar.",
+   "sources": [
+    "https://www.coratia.com",
+    "https://inc42.com/buzz/former-defence-secretarys-venture-fund-backs-robotics-startup-coratia-technologies/",
+    "https://startuppedia.in/tech-innovation/these-founders-from-odisha-turned-their-college-project-into-a-deep-tech-startup-that-builds-make-in-india-underwater-robots-for-indian-navy-10918602"
+   ]
+  },
+  {
+   "id": "tensrai",
+   "name": "Tensrai",
+   "website": "https://www.tensrai.com",
+   "domain": "tensrai.com",
+   "oneLiner": "Builds general-purpose autonomy software for robots.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "Autonomy",
+    "Physical AI"
+   ],
+   "city": "Hyderabad",
+   "founded": null,
+   "stage": "Seed",
+   "fundingNote": "$357K pre-seed from India Accelerator, Finvolve and Hyderabad Angels (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@tensrai.com"
+   ],
+   "whyWorkHere": "Engineers work on autonomy for robots in the physical world.",
+   "sources": [
+    "https://www.tensrai.com",
+    "https://inc42.com/buzz/from-to-cent-to-matiks-indian-startups-raised-over-132-mn-this-week/"
+   ]
+  },
+  {
+   "id": "nova-spectral-ai",
+   "name": "Nova Spectral AI",
+   "website": "https://www.novaspectral.ai",
+   "domain": "novaspectral.ai",
+   "oneLiner": "Develops short-wave infrared image sensor chips using colloidal quantum dots on silicon CMOS.",
+   "sector": "Deeptech",
+   "tags": [
+    "Semiconductors",
+    "Image sensors",
+    "SWIR",
+    "Quantum dots"
+   ],
+   "city": "Bengaluru",
+   "founded": 2026,
+   "stage": "Seed",
+   "fundingNote": "Rs 21.15 crore (about $2.25M) seed led by Shastra VC with Equirus InnovateX Fund (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "careers@dhrisyatech.com",
+    "info@dhrisyatech.com"
+   ],
+   "whyWorkHere": "Engineers work on SWIR sensor ink and device R&D toward a prototype.",
+   "sources": [
+    "https://www.novaspectral.ai",
+    "https://www.siliconindia.com/startup/startup-funding/nova-spectral-ai-raises-rs-2115-crore-in-seed-funding-nwid-55740.html"
+   ]
+  },
+  {
+   "id": "mowito",
+   "name": "Mowito",
+   "website": "https://www.mowito.ai",
+   "domain": "mowito.ai",
+   "oneLiner": "Builds AI foundation models that let industrial robot arms learn manufacturing tasks from demonstrations.",
+   "sector": "Deeptech",
+   "tags": [
+    "Robotics",
+    "Computer vision",
+    "Foundation models",
+    "Manufacturing"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "$3M pre-seed led by Version One Ventures with All In Capital, Unisol and iSeed (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "careers@mowito.in"
+   ],
+   "whyWorkHere": "Engineers work on vision AI and robot learning software for factory robot arms.",
+   "sources": [
+    "https://www.mowito.ai",
+    "https://theaiinsider.tech/2026/07/07/robotics-startup-mowito-raises-3m-in-pre-seed-funding-to-expand-ai-foundation-models-for-industrial-robotic-arms/"
+   ]
+  },
+  {
+   "id": "cosmoserve-space",
+   "name": "Cosmoserve Space",
+   "website": "https://www.cosmoserve.space",
+   "domain": "cosmoserve.space",
+   "oneLiner": "Builds robotic spacecraft to capture and remove dead satellites from orbit.",
+   "sector": "Deeptech",
+   "tags": [
+    "Space",
+    "Space debris",
+    "Robotics",
+    "Satellite servicing"
+   ],
+   "city": "Hyderabad",
+   "founded": 2025,
+   "stage": "Seed",
+   "fundingNote": "$6M seed led by Rebright Partners with Aranya Holdings and Naandi Ventures (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.cosmoserve.space/#Careers",
+   "genericEmails": [
+    "contact@cosmoserve.space"
+   ],
+   "whyWorkHere": "Engineers work on a soft robotic capture system and a two-spacecraft debris removal design, tested at its Hyderabad facility.",
+   "sources": [
+    "https://www.cosmoserve.space",
+    "https://indianstartupnews.com/funding/former-isro-scientists-space-debris-startup-cosmoserve-raises-6-million-opens-base-1-in-hyderabad-12788172"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "id": "neeraj-khandelwal",
+   "startupId": "astrobase",
+   "name": "Neeraj Khandelwal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "CoinDCX",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "startups",
+    "fundraising"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Astrobase and of CoinDCX.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.startupwire.in/post/astrobase-raises-75m-series-a-to-develop-reusable-rockets",
+    "https://inc42.com/person/neeraj-khandelwal/"
+   ]
+  },
+  {
+   "id": "devakumar-thammisetty",
+   "startupId": "astrobase",
+   "name": "Devakumar Thammisetty",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "ISRO",
+     "role": "Propulsion scientist"
+    }
+   ],
+   "expertise": [
+    "rocket propulsion",
+    "liquid engines"
+   ],
+   "location": "Bengaluru",
+   "bio": "Former ISRO propulsion scientist who co-founded Astrobase in 2024.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.startupwire.in/post/astrobase-raises-75m-series-a-to-develop-reusable-rockets"
+   ]
+  },
+  {
+   "id": "prithwish-kundu",
+   "startupId": "green-aero",
+   "name": "Prithwish Kundu",
+   "role": "Founder & CEO",
+   "education": [
+    {
+     "school": "North Carolina State University",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Euler Motors",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "jet propulsion",
+    "drones"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founder and CEO of Green Aero.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.greenaero.in/",
+    "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
+    "https://inc42.com/person/kunduprithwish/"
+   ]
+  },
+  {
+   "id": "prateep-basu",
+   "startupId": "satsure",
+   "name": "Prateep Basu",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "Indian Institute of Space Science and Technology (IIST)",
+     "degree": "Aerospace Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "earth observation",
+    "geospatial analytics"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of SatSure, with an aerospace engineering degree from IIST.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.indianstartupstory.com/2026/11/satsure-raises-7-million-in-series-b.html"
+   ]
+  },
+  {
+   "id": "rashmit-singh-sukhmani",
+   "startupId": "satsure",
+   "name": "Rashmit Singh Sukhmani",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "Indian Institute of Space Science and Technology",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "Thompson Rivers University",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "remote sensing",
+    "geospatial technology"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CTO of SatSure.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.indianstartupstory.com/2026/11/satsure-raises-7-million-in-series-b.html",
+    "https://www.satsure.co/press-release/satsure-welcomes-icici-bank-kotak-mahindra-bank-and-hdfc-ltd-as-investors-2/",
+    "https://inc42.com/person/rsukhmani/"
+   ]
+  },
+  {
+   "id": "rahul-nambiar",
+   "startupId": "botsync",
+   "name": "Rahul Nambiar",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "Nanyang Technological University",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "factory automation"
+   ],
+   "location": "Singapore",
+   "bio": "Co-founder and CEO of Botsync, an NTU graduate.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/factory-robots-maker-botsync-raises-11-million-plans-us-go-to-market-and-bigger-india-team-12820484"
+   ]
+  },
+  {
+   "id": "nikhil-venkatesh",
+   "startupId": "botsync",
+   "name": "Nikhil Venkatesh",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Nanyang Technological University",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "autonomous systems"
+   ],
+   "location": "Singapore",
+   "bio": "Co-founder of Botsync, an NTU graduate.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/factory-robots-maker-botsync-raises-11-million-plans-us-go-to-market-and-bigger-india-team-12820484"
+   ]
+  },
+  {
+   "id": "vrinda-kapoor",
+   "startupId": "bharat-semi",
+   "name": "Vrinda Kapoor",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "image sensors",
+    "semiconductors"
+   ],
+   "location": "Delhi NCR",
+   "bio": "South Park Commons fellow who previously worked in healthcare technology and co-founded Bharat Semi.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
+   ]
+  },
+  {
+   "id": "vinayak-dalmia",
+   "startupId": "bharat-semi",
+   "name": "Vinayak Dalmia",
+   "role": "Co-founder & Managing Director",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "McKinsey",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "business strategy",
+    "semiconductors"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder and managing director of Bharat Semi; previously at McKinsey and in private equity.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
+   ]
+  },
+  {
+   "id": "runal-dahiwade",
+   "startupId": "peppermint-robotics",
+   "name": "Runal Dahiwade",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "autonomous cleaning"
+   ],
+   "location": "Pune",
+   "bio": "Founded Peppermint Robotics in 2019 at the Society for Innovation and Entrepreneurship at IIT Bombay.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/11/peppermint-robotics-bags-rs-100-cr-in-pre-series-b-funding-round"
+   ]
+  },
+  {
+   "id": "ritukar-vijay",
+   "startupId": "ottonomy",
+   "name": "Ritukar Vijay",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "delivery robots",
+    "autonomy"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founded Ottonomy in 2020 with a college friend and two former colleagues.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/robots-carrying-blood-samples-inside-hospitals-ottonomy-raises-rs-406-crore-to-scale-globally-12785505"
+   ]
+  },
+  {
+   "id": "pradyot-korupolu",
+   "startupId": "ottonomy",
+   "name": "Pradyot Korupolu",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "autonomy"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founded Ottonomy in 2020.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/robots-carrying-blood-samples-inside-hospitals-ottonomy-raises-rs-406-crore-to-scale-globally-12785505"
+   ]
+  },
+  {
+   "id": "vignesh-jayaraman",
+   "startupId": "paar-autonomy",
+   "name": "Vignesh Jayaraman",
+   "role": "Founder",
+   "education": [
+    {
+     "school": "Washington University in St. Louis",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Asteria Aerospace",
+     "role": "Product development lead"
+    }
+   ],
+   "expertise": [
+    "drones",
+    "robotics"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded Paar Autonomy in 2024.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/paar-autonomy/",
+    "https://yourstory.com/2026/07/paar-autonomy-vision-indian-drones-robots"
+   ]
+  },
+  {
+   "id": "suyash-singh",
+   "startupId": "galaxeye",
+   "name": "Suyash Singh",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "SAR imaging"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of GalaxEye.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/news-and-trends/spacetech-startup-galaxeye-space-raises-usd-65-mn-funding/477944",
+    "https://inc42.com/person/suyashaoc/"
+   ]
+  },
+  {
+   "id": "denil-chawda",
+   "startupId": "galaxeye",
+   "name": "Denil Chawda",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "space systems"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of GalaxEye.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/news-and-trends/spacetech-startup-galaxeye-space-raises-usd-65-mn-funding/477944",
+    "https://inc42.com/person/denil-chawda-6b613b126/"
+   ]
+  },
+  {
+   "id": "sunil-gupta",
+   "startupId": "qnu-labs",
+   "name": "Sunil Gupta",
+   "role": "Co-founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "quantum security",
+    "cryptography"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of QNu Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/quantum-cybersecurity-startup-qnu-labs-nets-%E2%82%B9200-cr-to-scale-rd/"
+   ]
+  },
+  {
+   "id": "srinivasa-rao-aluri",
+   "startupId": "qnu-labs",
+   "name": "Srinivasa Rao Aluri",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "quantum security",
+    "cryptography"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of QNu Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/quantum-cybersecurity-startup-qnu-labs-nets-%E2%82%B9200-cr-to-scale-rd/"
+   ]
+  },
+  {
+   "id": "awais-ahmed",
+   "startupId": "pixxel",
+   "name": "Awais Ahmed",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "hyperspectral imaging"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Pixxel in 2019.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/spacetech-startup-pixxel-raises-100-million-in-indias-biggest-spacetech-funding-round-12501599",
+    "https://yourstory.com/2022/12/pixxels-path-making-space-history"
+   ]
+  },
+  {
+   "id": "kshitij-khandelwal",
+   "startupId": "pixxel",
+   "name": "Kshitij Khandelwal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "space systems"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Pixxel in 2019.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/spacetech-startup-pixxel-raises-100-million-in-indias-biggest-spacetech-funding-round-12501599",
+    "https://yourstory.com/2022/12/pixxels-path-making-space-history"
+   ]
+  },
+  {
+   "id": "ashwin-lal",
+   "startupId": "makr-microsystems",
+   "name": "Ashwin Lal",
+   "role": "Founder & CEO",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": "MSc, Physics",
+     "year": null
+    },
+    {
+     "school": "EPFL",
+     "degree": "PhD, Microtechnology",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Shilps Sciences",
+     "role": "Founder"
+    },
+    {
+     "company": "Applied Materials",
+     "role": "Engineer"
+    }
+   ],
+   "expertise": [
+    "semiconductor metrology",
+    "microscopy"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founder and CEO of Makr Microsystems; earlier founded Shilps Sciences and worked at Applied Materials.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://makrmicro.com/",
+    "https://indianstartupnews.com/funding/semiconductor-startup-makr-microsystems-raises-rs-102-crore-for-chip-inspection-technology-12487038"
+   ]
+  },
+  {
+   "id": "ashvani-shukla",
+   "startupId": "aeron-systems",
+   "name": "Ashvani Shukla",
+   "role": "Co-founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "avionics",
+    "navigation systems"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder and CEO of Aeron Systems, founded in 2008.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.aeronsystems.com/media/aeron-systems-raises-4-7-million-in-pre-series-b-funding/"
+   ]
+  },
+  {
+   "id": "abhijeet-bokil",
+   "startupId": "aeron-systems",
+   "name": "Abhijeet Bokil",
+   "role": "Co-founder & Managing Director",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "avionics",
+    "defence systems"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder and managing director of Aeron Systems.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.aeronsystems.com/media/aeron-systems-raises-4-7-million-in-pre-series-b-funding/"
+   ]
+  },
+  {
+   "id": "arindrajit-chowdhury",
+   "startupId": "inspecity",
+   "name": "Arindrajit Chowdhury",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "space systems",
+    "satellite servicing"
+   ],
+   "location": "Thane",
+   "bio": "Co-founder of InspeCity, founded in 2022.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/inspecity-raises-%E2%82%B9100-cr-to-fund-four-space-missions/"
+   ]
+  },
+  {
+   "id": "tausif-shaikh",
+   "startupId": "inspecity",
+   "name": "Tausif Shaikh",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "space systems",
+    "satellite servicing"
+   ],
+   "location": "Thane",
+   "bio": "Co-founder of InspeCity, founded in 2022.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/inspecity-raises-%E2%82%B9100-cr-to-fund-four-space-missions/",
+    "https://inc42.com/person/tausif12345/"
+   ]
+  },
+  {
+   "id": "naman-pushp",
+   "startupId": "airbound",
+   "name": "Naman Pushp",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "drones",
+    "aerospace"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founder and CEO of Airbound.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.outlookbusiness.com/corporate/airbound-founder-ceo-naman-pushp-usd-37-mn-funding-scaling-ops-research-human-movement"
+   ]
+  },
+  {
+   "id": "ankit-mishra",
+   "startupId": "algofet",
+   "name": "Ankit Mishra",
+   "role": "Founder",
+   "education": [
+    {
+     "school": "IIT Guwahati",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "drones",
+    "hardware"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded AlgoFET in December 2023.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/piper-serica-leads-rs-15-cr-pre-series-a-round-in-deep-tech-startup-algofet-12395742",
+    "https://yourstory.com/2026/08/algofet-drone-docking-stations"
+   ]
+  },
+  {
+   "id": "sreeramam-gv",
+   "startupId": "neogeo",
+   "name": "Sreeramam GV",
+   "role": "Founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "geospatial technology"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founder and CEO of NeoGeo.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/neogeo-raises-20-million-in-series-a-funding-co-led-by-neev-fund-ii-aavishkaar-capital-12392608"
+   ]
+  },
+  {
+   "id": "divanshu-kumar",
+   "startupId": "solinas-integrity",
+   "name": "Divanshu Kumar",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": "Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "water infrastructure"
+   ],
+   "location": "Chennai",
+   "bio": "Co-founder and CEO of Solinas Integrity, an IIT Madras-incubated startup.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/08/iitm-incubated-deeptech-startup-solinas-integrity-raises-series-a1",
+    "https://www.forbesindia.com/article/30-under-30-2025/forbes-india-30-under-30-2025-divanshu-kumar-finding-a-permanent-solution-to-manual-scavenging/95400/1"
+   ]
+  },
+  {
+   "id": "moinak-banerjee",
+   "startupId": "solinas-integrity",
+   "name": "Moinak Banerjee",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "water infrastructure"
+   ],
+   "location": "Chennai",
+   "bio": "Co-founder of Solinas Integrity.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/08/iitm-incubated-deeptech-startup-solinas-integrity-raises-series-a1"
+   ]
+  },
+  {
+   "id": "navneet-singh",
+   "startupId": "kepler-aerospace",
+   "name": "Navneet Singh",
+   "role": "Co-founder & CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "defence space"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Kepler Aerospace, founded in 2018.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/bengaluru-based-spacetech-startup-kepler-aerospace-raises-8-million-led-by-blue-ashva-capital-others-12479724"
+   ]
+  },
+  {
+   "id": "kiran-v-sharma",
+   "startupId": "kepler-aerospace",
+   "name": "Kiran V. Sharma",
+   "role": "Co-founder & Chief Strategy Officer",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "space strategy"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and chief strategy officer of Kepler Aerospace.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/bengaluru-based-spacetech-startup-kepler-aerospace-raises-8-million-led-by-blue-ashva-capital-others-12479724"
+   ]
+  },
+  {
+   "id": "kunal-shrivastava",
+   "startupId": "suind",
+   "name": "Kunal Shrivastava",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "ETH Zurich",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "drones",
+    "autonomy"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of SUIND.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/suind-bags-%E2%82%B920-5-cr-to-build-autonomous-surveillance-drones/",
+    "https://suind.com/media/"
+   ]
+  },
+  {
+   "id": "kevin-kleber",
+   "startupId": "suind",
+   "name": "Kevin Kleber",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "ETH Zurich",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "drones",
+    "autonomy"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of SUIND.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/suind-bags-%E2%82%B920-5-cr-to-build-autonomous-surveillance-drones/",
+    "https://suind.com/media/"
+   ]
+  },
+  {
+   "id": "sanjay-nekkanti",
+   "startupId": "dhruva-space",
+   "name": "Sanjay Nekkanti",
+   "role": "Founder & CEO",
+   "education": [
+    {
+     "school": "SRM Institute of Science and Technology",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "space systems"
+   ],
+   "location": "Hyderabad",
+   "bio": "Started Dhruva Space in 2012 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://officechai.com/startups/dhruva-space-the-hyderabad-startup-building-indias-full-stack-space-infrastructure/",
+    "https://www.dhruvaspace.com/press-releases/dhruva-space-official-sponsor-for-srm-aaruush-for-aerospanza-challenge-2022"
+   ]
+  },
+  {
+   "id": "abhay-egoor",
+   "startupId": "dhruva-space",
+   "name": "Abhay Egoor",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "satellites",
+    "space systems"
+   ],
+   "location": "Hyderabad",
+   "bio": "Joined Dhruva Space as co-founder and CTO in 2018.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://officechai.com/startups/dhruva-space-the-hyderabad-startup-building-indias-full-stack-space-infrastructure/",
+    "https://inc42.com/person/abhayegoor/"
+   ]
+  },
+  {
+   "id": "tushar-jadhav",
+   "startupId": "manastu-space",
+   "name": "Tushar Jadhav",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": "M.Tech, Aerospace Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "DRDO",
+     "role": "Scientist"
+    }
+   ],
+   "expertise": [
+    "space propulsion"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder of Manastu Space, founded in 2017.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://dealroom.co/news/168346-manastu-space-raises-2-31m-in-series-a-extension-for-green-satellite-pro/",
+    "https://manastuspace.com/about"
+   ]
+  },
+  {
+   "id": "ashtesh-kumar",
+   "startupId": "manastu-space",
+   "name": "Ashtesh Kumar",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": "M.Tech, Thermal and Combustion Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "space propulsion"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder of Manastu Space, founded in 2017.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://dealroom.co/news/168346-manastu-space-raises-2-31m-in-series-a-extension-for-green-satellite-pro/",
+    "https://manastuspace.com/about"
+   ]
+  },
+  {
+   "id": "debendra-pradhan",
+   "startupId": "coratia-technologies",
+   "name": "Debendra Pradhan",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "NIT Rourkela",
+     "degree": "Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "underwater robotics",
+    "mechatronics"
+   ],
+   "location": "Rourkela",
+   "bio": "Co-founder and CEO of Coratia; studied mechanical engineering at NIT Rourkela.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startuppedia.in/tech-innovation/these-founders-from-odisha-turned-their-college-project-into-a-deep-tech-startup-that-builds-make-in-india-underwater-robots-for-indian-navy-10918602"
+   ]
+  },
+  {
+   "id": "biswajit-swain",
+   "startupId": "coratia-technologies",
+   "name": "Biswajit Swain",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "NIT Rourkela",
+     "degree": "Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "underwater robotics",
+    "automation"
+   ],
+   "location": "Rourkela",
+   "bio": "Co-founder and CTO of Coratia; studied mechanical engineering at NIT Rourkela.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startuppedia.in/tech-innovation/these-founders-from-odisha-turned-their-college-project-into-a-deep-tech-startup-that-builds-make-in-india-underwater-robots-for-indian-navy-10918602"
+   ]
+  },
+  {
+   "id": "anish-priyadarshi",
+   "startupId": "nova-spectral-ai",
+   "name": "Anish Priyadarshi",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "image sensors",
+    "quantum dots"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Nova Spectral AI, an IIT Kanpur alumnus.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://pulse2.com/nova-spectral-ai-raises-2-25-million-seed-round-led-by-shastra-vc/"
+   ]
+  },
+  {
+   "id": "sanjeev-kumar",
+   "startupId": "nova-spectral-ai",
+   "name": "Sanjeev Kumar",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "image sensors",
+    "semiconductors"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Nova Spectral AI, an IIT Kanpur alumnus.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://pulse2.com/nova-spectral-ai-raises-2-25-million-seed-round-led-by-shastra-vc/"
+   ]
+  },
+  {
+   "id": "puru-rastogi",
+   "startupId": "mowito",
+   "name": "Puru Rastogi",
+   "role": "Co-founder & CEO",
+   "education": [
+    {
+     "school": "Carnegie Mellon University",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "IIT Guwahati",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Near-Earth Autonomy",
+     "role": "Robotics engineer"
+    },
+    {
+     "company": "CleanRobotics",
+     "role": "Co-inventor"
+    }
+   ],
+   "expertise": [
+    "robotics",
+    "autonomy"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Mowito; previously a robotics engineer at Near-Earth Autonomy.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://denotepress.com/puru-rastogi-mowito/"
+   ]
+  },
+  {
+   "id": "safar-v",
+   "startupId": "mowito",
+   "name": "Safar V",
+   "role": "Co-founder & CTO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "robotics",
+    "software"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CTO of Mowito, an IIT Madras graduate.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://denotepress.com/puru-rastogi-mowito/"
+   ]
+  },
+  {
+   "id": "chiranjeevi-phanindra",
+   "startupId": "cosmoserve-space",
+   "name": "Chiranjeevi Phanindra B",
+   "role": "Founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "ISRO",
+     "role": "Scientist (about 15 years)"
+    }
+   ],
+   "expertise": [
+    "space debris",
+    "human spaceflight"
+   ],
+   "location": "Hyderabad",
+   "bio": "Founded Cosmoserve in 2025 after about 15 years at ISRO, including work on Gaganyaan.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/former-isro-scientists-space-debris-startup-cosmoserve-raises-6-million-opens-base-1-in-hyderabad-12788172"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Ixana",
+   "reason": "Sources conflict: one calls it a Lafayette, Indiana chip startup with Purdue-linked investors, another a Bengaluru startup; no source opened states an India engineering team or founders."
+  }
+ ]
+}

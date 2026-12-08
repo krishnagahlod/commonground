@@ -1,0 +1,1911 @@
+{
+ "startups": [
+  {
+   "id": "cred",
+   "name": "CRED",
+   "website": "https://cred.club",
+   "domain": "cred.club",
+   "oneLiner": "Members-only app for credit card bill payments, UPI payments and rewards, run by Dreamplug Technologies.",
+   "sector": "Fintech",
+   "tags": [
+    "Credit cards",
+    "Payments",
+    "Rewards",
+    "Consumer fintech"
+   ],
+   "city": "Bengaluru",
+   "founded": 2018,
+   "stage": "Series C+",
+   "fundingNote": "$900M led by Meta (Series H, June 2026, mix of primary and secondary); $80M Series F led by GIC (2022)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://careers.cred.club",
+   "genericEmails": [],
+   "whyWorkHere": "Builds a consumer credit card, payments and lending app used by members with high credit scores.",
+   "sources": [
+    "https://cred.club",
+    "https://careers.cred.club",
+    "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+    "https://en.wikipedia.org/wiki/Cred_(company)"
+   ]
+  },
+  {
+   "id": "slice",
+   "name": "slice",
+   "website": "https://slice.bank.in",
+   "domain": "slice.bank.in",
+   "oneLiner": "Small finance bank in India (formerly the fintech slice, merged with North East Small Finance Bank) offering savings accounts, a UPI credit card and business banking.",
+   "sector": "Fintech",
+   "tags": [
+    "Banking",
+    "UPI",
+    "Credit",
+    "AI"
+   ],
+   "city": "Bengaluru",
+   "founded": 2016,
+   "stage": null,
+   "fundingNote": "$100M led by Goodwater Capital and Neo Group Private Equity Fund, in two tranches (Sept and Dec 2026); Blume Ventures and Kado Global also participated",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://slice.bank.in/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Builds the apps, core banking and security systems of an AI-focused digital bank with over 20 million registered users.",
+   "sources": [
+    "https://slice.bank.in/",
+    "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group",
+    "https://en.wikipedia.org/wiki/Slice_Small_Finance_Bank"
+   ]
+  },
+  {
+   "id": "navi",
+   "name": "Navi",
+   "website": "https://navi.com",
+   "domain": "navi.com",
+   "oneLiner": "Bengaluru fintech offering loans, insurance, mutual funds and UPI payments in a single app.",
+   "sector": "Fintech",
+   "tags": [
+    "Lending",
+    "UPI",
+    "Insurance",
+    "Mutual funds"
+   ],
+   "city": "Bengaluru",
+   "founded": 2018,
+   "stage": "Series B",
+   "fundingNote": "$100M Series B led by Elevation Capital with Prosus (Dec 2026); earlier $100M from Prosus (2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.navi.com/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Builds consumer lending, insurance, investing and UPI products in one app.",
+   "sources": [
+    "https://www.navi.com",
+    "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+    "https://en.wikipedia.org/wiki/Navi_Group"
+   ]
+  },
+  {
+   "id": "vegapay",
+   "name": "Vegapay",
+   "website": "https://vegapay.ai",
+   "domain": "vegapay.ai",
+   "oneLiner": "Credit infrastructure platform that lets banks, NBFCs and fintechs launch credit cards, credit lines on UPI and loans.",
+   "sector": "Fintech",
+   "tags": [
+    "Credit cards",
+    "Credit line on UPI",
+    "Banking infra",
+    "APIs"
+   ],
+   "city": "Mumbai",
+   "founded": 2022,
+   "stage": "Series A",
+   "fundingNote": "$10M Series A co-led by Vertex Ventures SEA & India and Prosus, with Elevation Capital and Eximius (Nov 2026; part secondary)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://vegapay.keka.com/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Builds card issuing, lending and collections APIs used by banks; the company plans to grow its engineering and risk teams.",
+   "sources": [
+    "https://vegapay.ai/",
+    "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/",
+    "https://indianstartupnews.com/funding/vegapay-raises-10-million-in-funding-from-prosus-and-vertex-to-put-more-bank-credit-on-upi-12872083"
+   ]
+  },
+  {
+   "id": "finnable",
+   "name": "Finnable",
+   "website": "https://finnable.com",
+   "domain": "finnable.com",
+   "oneLiner": "Bengaluru digital lender offering paperless personal loans and loans against property to salaried professionals.",
+   "sector": "Fintech",
+   "tags": [
+    "Digital lending",
+    "Personal loans",
+    "NBFC"
+   ],
+   "city": "Bengaluru",
+   "founded": 2015,
+   "stage": "Series C+",
+   "fundingNote": "$43.8M (Rs 405 crore) Series C led by Bharat Value Fund, with Pratithi Investments, NKSquared and TVS Capital (Nov 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "makeiteasy@finnable.com"
+   ],
+   "whyWorkHere": "Builds the lending app, credit decisioning and servicing systems for a profitable digital lender.",
+   "sources": [
+    "https://www.finnable.com",
+    "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/",
+    "https://inc42.com/buzz/finnable-nets-%E2%82%B9405-cr-to-scale-digital-lending-business/"
+   ]
+  },
+  {
+   "id": "inprime-finserv",
+   "name": "InPrime Finserv",
+   "website": "https://inprime.in",
+   "domain": "inprime.in",
+   "oneLiner": "Bengaluru AI-first NBFC that lends to small businesses and is moving into micro-mortgages.",
+   "sector": "Fintech",
+   "tags": [
+    "NBFC",
+    "AI underwriting",
+    "MSME lending"
+   ],
+   "city": "Bengaluru",
+   "founded": 2021,
+   "stage": "Series B",
+   "fundingNote": "Rs 101 crore (about $10.7M) Series B led by FMO, with Z47 and Pravega Ventures (Nov 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds AI tools for underwriting and customer service inside a lending business.",
+   "sources": [
+    "https://entrackr.com/snippets/inprime-finserv-raises-rs-101-cr-in-series-b-round-led-by-fmo-12823682",
+    "https://india.entrepreneur.com/business-news/inprime-finserv-raises-inr-101-crore-in-series-b-led-by-fmo"
+   ]
+  },
+  {
+   "id": "powerup-money",
+   "name": "PowerUp Money",
+   "website": "https://powerup.money",
+   "domain": "powerup.money",
+   "oneLiner": "Mutual fund advisory app that ranks funds, tracks portfolios and suggests rebalancing for direct plan investors.",
+   "sector": "Fintech",
+   "tags": [
+    "Mutual funds",
+    "Wealthtech",
+    "AI advisory"
+   ],
+   "city": "Bengaluru",
+   "founded": 2025,
+   "stage": "Series A",
+   "fundingNote": "$10M led by Flourish Ventures with Peak XV, Accel and Blume (Nov 2026); $12M Series A led by Peak XV (Dec 2025)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "care@powerup.money"
+   ],
+   "whyWorkHere": "Builds portfolio tracking, fund ranking and AI wealth-management features for over 1.5 million users.",
+   "sources": [
+    "https://www.powerup.money",
+    "https://www.finsmes.com/2026/11/powerup-money-raises-10m-in-funding.html",
+    "https://theunicornmagazine.com/article/prateek-jindal-s-powerup-money-raises-10-mn-led-by-flourish-ventures"
+   ]
+  },
+  {
+   "id": "onestack",
+   "name": "OneStack",
+   "website": "https://onestack.in",
+   "domain": "onestack.in",
+   "oneLiner": "SaaS digital banking platform for cooperative banks and credit societies, with mobile banking, UPI and core banking.",
+   "sector": "Fintech",
+   "tags": [
+    "Banking infra",
+    "Cooperative banks",
+    "UPI",
+    "SaaS"
+   ],
+   "city": "Mumbai",
+   "founded": 2019,
+   "stage": "Series A",
+   "fundingNote": "Rs 12.5 crore (about $1.3M, reported Nov 2026) from Shepherd's Hill with Pentathlon Ventures and AVNM; ongoing Series A led by Samved VC and Silicon Road Ventures (Feb 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds mobile banking, UPI and core banking software that more than 200 cooperative institutions use.",
+   "sources": [
+    "https://entrackr.com/snippets/fintech-infra-startup-onestack-raises-rs-125-cr-from-shepherds-hill-others-12782259",
+    "https://bfsi.eletsonline.com/onestack-raises-undisclosed-funding-in-ongoing-series-a-to-scale-digital-infrastructure-for-cooperative-banks/",
+    "https://inc42.com/startups/how-baas-startup-onestacks-neobank-like-solutions-digitally-empower-co-operative-banks-credit-societies/"
+   ]
+  },
+  {
+   "id": "tradl",
+   "name": "Tradl",
+   "website": "https://tradl.ai",
+   "domain": "tradl.ai",
+   "oneLiner": "AI market-intelligence platform for active retail traders with a screener, backtesting and options analytics.",
+   "sector": "Fintech",
+   "tags": [
+    "Trading",
+    "AI",
+    "Options analytics",
+    "Backtesting"
+   ],
+   "city": "Bengaluru",
+   "founded": 2025,
+   "stage": "Seed",
+   "fundingNote": "$4.1M (about Rs 40 crore) seed led by Nexus Venture Partners and Stellaris Venture Partners (Oct 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.tradl.ai/careers",
+   "genericEmails": [],
+   "whyWorkHere": "Builds natural-language market analysis, backtesting and charting tools on NSE, BSE and MCX data.",
+   "sources": [
+    "https://www.tradl.ai",
+    "https://inc42.com/buzz/from-to-cent-to-matiks-indian-startups-raised-over-132-mn-this-week/",
+    "https://www.thesaasnews.com/news/tradl-raises-4-1m-seed/"
+   ]
+  },
+  {
+   "id": "stockgro",
+   "name": "StockGro",
+   "website": "https://stockgro.club",
+   "domain": "stockgro.club",
+   "oneLiner": "Bengaluru investing platform with trade ideas from SEBI-registered analysts, AI research and a strategy builder.",
+   "sector": "Fintech",
+   "tags": [
+    "Investing",
+    "Social trading",
+    "AI research"
+   ],
+   "city": "Bengaluru",
+   "founded": 2020,
+   "stage": "Series B",
+   "fundingNote": "Series B reported at $10.4M by Inc42 (Oct 2026); earlier reports: Rs 150 crore Series B (Dec 2025) and $13M Series B1 from BITKRAFT",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "support@stockgro.com"
+   ],
+   "whyWorkHere": "Builds stock research, strategy testing and order execution features for retail investors.",
+   "sources": [
+    "https://www.stockgro.club/about-us/",
+    "https://inc42.com/buzz/from-dailyobjects-to-stockgro-indian-startups-raised-about-123-mn-this-week/",
+    "https://india.entrepreneur.com/news-and-trends/stockgro-secures-usd-13-mn-in-series-b1-funding-round/501089"
+   ]
+  },
+  {
+   "id": "definedge",
+   "name": "Definedge",
+   "website": "https://definedge.com",
+   "domain": "definedge.com",
+   "oneLiner": "Pune fintech and broker offering options analytics, charting tools, trading education and research.",
+   "sector": "Fintech",
+   "tags": [
+    "Options analytics",
+    "Charting",
+    "Brokerage",
+    "Trading education"
+   ],
+   "city": "Pune",
+   "founded": 2021,
+   "stage": "Seed",
+   "fundingNote": "Rs 22 crore (about $2.3M) pre-Series A from existing backers and new angels (Sept 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.definedge.com/career/",
+   "genericEmails": [],
+   "whyWorkHere": "Builds options analytics and charting platforms such as OPSTRA and TradePoint, plus a growing broking stack.",
+   "sources": [
+    "https://www.definedge.com",
+    "https://indianstartupnews.com/funding/pune-based-fintech-and-brokerage-startup-definedge-raises-rs-22-crore-in-funding-12563353",
+    "https://startupfeed.in/definedge-raises-22-crore-pre-series-a-funding/"
+   ]
+  },
+  {
+   "id": "rezolv",
+   "name": "Rezolv",
+   "website": "https://rezolv.com",
+   "domain": "rezolv.com",
+   "oneLiner": "AI collections platform for banks and lenders, with case management and voice agents that call borrowers in 11 Indian languages.",
+   "sector": "Fintech",
+   "tags": [
+    "Collections",
+    "AI voice agents",
+    "Lending software",
+    "B2B SaaS"
+   ],
+   "city": "Mumbai",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "$12.5M Series A led by Norwest with Vertex Ventures SEA & India and 3one4 Capital (Aug 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds collections software and AI voice agents used by more than 20 banks and NBFCs.",
+   "sources": [
+    "https://rezolv.com",
+    "https://entrackr.com/news/norwest-leads-125-mn-series-a-round-in-ai-lending-tech-platform-rezolv-12391129",
+    "https://yourstory.com/2026/08/lend-tech-firm-rezolv-raises-12-million-funding-round-led-by-norwest"
+   ]
+  },
+  {
+   "id": "inrisk-labs",
+   "name": "InRisk Labs",
+   "website": "https://inrisklabs.com",
+   "domain": "inrisklabs.com",
+   "oneLiner": "Ahmedabad insurtech building parametric insurance and reinsurance products with AI and climate data.",
+   "sector": "Fintech",
+   "tags": [
+    "Insurtech",
+    "Parametric insurance",
+    "Reinsurance",
+    "Climate risk"
+   ],
+   "city": "Ahmedabad",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "$27M Series A led by Bessemer Venture Partners and Northpoint Capital (Aug 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds pricing, catastrophe modelling and partner APIs for climate-linked insurance.",
+   "sources": [
+    "https://www.inrisklabs.com",
+    "https://indianstartupnews.com/funding/ahmedabad-based-insurtech-startup-inrisk-labs-raises-27-million-from-bessemer-northpoint-capital-12242611"
+   ]
+  },
+  {
+   "id": "getvantage",
+   "name": "GetVantage",
+   "website": "https://getvantage.co",
+   "domain": "getvantage.co",
+   "oneLiner": "Mumbai platform giving startups and MSMEs collateral-free, cash-flow-linked financing and embedded-finance APIs.",
+   "sector": "Fintech",
+   "tags": [
+    "MSME financing",
+    "Revenue-based financing",
+    "Embedded finance",
+    "APIs"
+   ],
+   "city": "Mumbai",
+   "founded": 2019,
+   "stage": "Series A",
+   "fundingNote": "Rs 63 crore ($6.6M) Series A1, equity and debt, led by Rajeev Ahuja and SanRaj Group (Aug 2026); $36M in 2022",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://jobs.klimb.io/getvantage",
+   "genericEmails": [
+    "begin@getvantage.co"
+   ],
+   "whyWorkHere": "Builds financing, underwriting and the Capital Gateway embedded-finance API.",
+   "sources": [
+    "https://getvantage.co/",
+    "https://inc42.com/buzz/getvantage-raises-%E2%82%B963-cr-to-expand-its-b2b-revenue-based-financing-platform/"
+   ]
+  },
+  {
+   "id": "spense",
+   "name": "Spense",
+   "website": "https://spense.tech",
+   "domain": "spense.tech",
+   "oneLiner": "Bengaluru banking-infrastructure startup that lets banks issue credit cards and credit lines backed by fixed deposits, mutual funds and equities.",
+   "sector": "Fintech",
+   "tags": [
+    "Banking infra",
+    "Credit cards",
+    "Credit line on UPI",
+    "Agentic AI"
+   ],
+   "city": "Bengaluru",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "$2.8M seed led by Arkam Ventures with Razorpay Ventures, GrowthCap and Atrium (mid-2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds asset-backed card and credit-line infrastructure used by seven banks, with agentic AI for servicing and collections.",
+   "sources": [
+    "https://spense.tech",
+    "https://entrackr.com/snippets/banking-infra-startup-spense-secures-28-mn-in-seed-funding-12123950",
+    "https://smestreet.in/banking/spense-secures-28-million-to-expand-credit-infrastructure-12123838"
+   ]
+  },
+  {
+   "id": "ambak",
+   "name": "Ambak",
+   "website": "https://ambak.com",
+   "domain": "ambak.com",
+   "oneLiner": "Gurugram home loan marketplace that compares offers from over 80 banks and NBFCs and has a partner app for agents and builders.",
+   "sector": "Fintech",
+   "tags": [
+    "Home loans",
+    "Marketplace",
+    "AI",
+    "Distribution"
+   ],
+   "city": "Delhi NCR",
+   "founded": null,
+   "stage": "Series A",
+   "fundingNote": "$15M Series A led by Z47 and Quona Capital (Dec 2026); $7M earlier",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@ambak.com"
+   ],
+   "whyWorkHere": "Builds loan-matching, document-checking AI and a partner app for home loan distribution.",
+   "sources": [
+    "https://www.ambak.com",
+    "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+    "https://india.entrepreneur.com/business-news/ambak-raises-usd-15-mn-in-series-a-funding"
+   ]
+  },
+  {
+   "id": "mintoak",
+   "name": "Mintoak",
+   "website": "https://mintoak.com",
+   "domain": "mintoak.com",
+   "oneLiner": "White-labelled merchant payments and embedded-finance platform that banks use to digitise merchants with QR, cards and soundbox.",
+   "sector": "Fintech",
+   "tags": [
+    "Merchant payments",
+    "UPI QR",
+    "Embedded finance",
+    "B2B SaaS"
+   ],
+   "city": "Mumbai",
+   "founded": 2017,
+   "stage": "Series A",
+   "fundingNote": "$20M Series A led by PayPal Ventures (2023); Rs 71 crore secondary sale of early investors' shares to Z3Partners (Jan 2025)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.mintoak.com/career",
+   "genericEmails": [],
+   "whyWorkHere": "Builds payment acceptance and merchant-services software for banks including HDFC Bank, SBI and Axis.",
+   "sources": [
+    "https://www.mintoak.com",
+    "https://yourstory.com/2023/02/hdfc-bank-backed-fintech-startup-mintoak-raises-series-a-funding-paypal-ventures",
+    "https://fintechmagazine.com/articles/indias-fintech-saas-platform-mintoak-receives-20mn-backing",
+    "https://inc42.com/buzz/mintoak-closes-inr-71-cr-secondary-deal-from-z3partners/"
+   ]
+  },
+  {
+   "id": "meesho",
+   "name": "Meesho",
+   "website": "https://meesho.com",
+   "domain": "meesho.com",
+   "oneLiner": "Bengaluru online marketplace for fashion, home and beauty, listed on NSE and BSE since December 2025.",
+   "sector": "Commerce",
+   "tags": [
+    "E-commerce",
+    "Logistics",
+    "Generative AI",
+    "Marketplace"
+   ],
+   "city": "Bengaluru",
+   "founded": 2015,
+   "stage": "Public",
+   "fundingNote": "IPO raised about $603M, listed on NSE and BSE on 10 December 2025 at Rs 111 per share",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds a mass-market marketplace app, the Valmo logistics network and AI customer-support tools.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meesho",
+    "https://profitmart.in/blog/meesho-ipo-details/"
+   ]
+  },
+  {
+   "id": "eloelo",
+   "name": "EloElo",
+   "website": "https://eloelo.in",
+   "domain": "eloelo.in",
+   "oneLiner": "Bengaluru entertainment group behind the Story TV microdrama app and live-streaming apps.",
+   "sector": "Media",
+   "tags": [
+    "Microdramas",
+    "Live streaming",
+    "Generative AI",
+    "Mobile apps"
+   ],
+   "city": "Bengaluru",
+   "founded": 2020,
+   "stage": "Series C+",
+   "fundingNote": "$80M Series C co-led by Hornbill Capital and NBCUniversal (Nov 2026); about $130M raised in total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds mobile video apps with over 40 million monthly users and an AI production engine.",
+   "sources": [
+    "https://www.eloelo.in",
+    "https://variety.com/2026/tv/news/nbcuniversal-microdrama-story-tv-eloelo-80-million-1236938992/",
+    "https://www.storyboard18.com/amp/brand-marketing/story-tv-parent-eloelo-raises-80-million-led-by-hornbill-capital-and-nbcuniversal-to-scale-microdrama-ai-businesses-114012.htm"
+   ]
+  },
+  {
+   "id": "trackk",
+   "name": "Trackk",
+   "website": "https://trackk.in",
+   "domain": "trackk.in",
+   "oneLiner": "Investing app for young Indians with stocks, F&O, ETFs, IPOs and AI stock discovery, run by Tradebook Consultancy Services.",
+   "sector": "Fintech",
+   "tags": [
+    "Investing",
+    "Broking",
+    "Gen Z",
+    "AI"
+   ],
+   "city": "Mumbai",
+   "founded": 2021,
+   "stage": "Series A",
+   "fundingNote": "$8M Series A led by Z47 with Lightspeed and Info Edge Ventures (Dec 2026); $11.7M raised in total",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "support@trackk.in"
+   ],
+   "whyWorkHere": "Builds a broking app with AI stock discovery for users who are mostly aged 20 to 24.",
+   "sources": [
+    "https://www.trackk.in",
+    "https://www.z47.com/news/trackk-raises-8-million-for-gen-z-investing",
+    "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
+   ]
+  },
+  {
+   "id": "mosaic-wellness",
+   "name": "Mosaic Wellness",
+   "website": "https://mosaicwellness.in",
+   "domain": "mosaicwellness.in",
+   "oneLiner": "Operator of digital health and personal-care brands Man Matters, Be Bodywise and Little Joys.",
+   "sector": "Health",
+   "tags": [
+    "Digital health",
+    "D2C",
+    "Telehealth",
+    "Consumer"
+   ],
+   "city": "Mumbai",
+   "founded": 2020,
+   "stage": null,
+   "fundingNote": "Kedaara Capital bought a stake in a secondary deal (Dec 2026), reported at about $50M; no primary capital raised",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds the apps and platforms behind consumer health brands that earned Rs 1,259 crore revenue in FY26.",
+   "sources": [
+    "https://india.entrepreneur.com/business-news/kedaara-capital-invests-in-mosaic-wellness",
+    "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
+    "https://yourstory.com/companies/mosaic-wellness"
+   ]
+  },
+  {
+   "id": "matiks",
+   "name": "Matiks",
+   "website": "https://matiks.com",
+   "domain": "matiks.com",
+   "oneLiner": "Bengaluru app with competitive math, puzzle, memory and logic games, plus an experimental game-creation platform called Jelo.",
+   "sector": "Consumer",
+   "tags": [
+    "Games",
+    "Math",
+    "Puzzles",
+    "Mobile apps"
+   ],
+   "city": "Bengaluru",
+   "founded": null,
+   "stage": "Seed",
+   "fundingNote": "$10M pre-Series A led by General Catalyst (Oct 2026); over $13.5M raised in total",
+   "teamSize": 41,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds real-time multiplayer game apps with a 41-person team, and AI-based game creation.",
+   "sources": [
+    "https://techcrunch.com/2026/10/26/matiks-raises-10m-to-expand-its-math-and-puzzle-gaming-platform/",
+    "https://digitallearning.eletsonline.com/2026/10/matiks-10-million-pre-series-a-general-catalyst-math-puzzle-learning-app/",
+    "https://www.bangalorestartupmap.com/company/matiks"
+   ]
+  },
+  {
+   "id": "spill-games",
+   "name": "Spill Games",
+   "website": "https://spill.games",
+   "domain": "spill.games",
+   "oneLiner": "Bengaluru studio making free-to-play casual and hybrid-casual puzzle games for players outside India.",
+   "sector": "Media",
+   "tags": [
+    "Mobile games",
+    "Casual games",
+    "Puzzle",
+    "Ad monetisation"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "$10.5M Series A led by Elevation Capital with Centre Court Capital and PeerCapital (Oct 2026); $3.1M seed (Apr 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds casual puzzle games on its own engine, SDK and analytics stack.",
+   "sources": [
+    "https://indianstartupnews.com/funding/mobile-gaming-studio-spill-games-raises-105-million-in-funding-led-by-elevation-capital-12685276",
+    "https://entrackr.com/decoding/decoding-spill-games-rs-100-cr-series-a-round-valuation-and-cap-table-12779449",
+    "https://seedtable.com/companies/spill-games"
+   ]
+  },
+  {
+   "id": "dubdub",
+   "name": "dubdub",
+   "website": "https://godubdub.com",
+   "domain": "godubdub.com",
+   "oneLiner": "Swipe-based trivia and puzzle app with over 20 categories such as cricket, Bollywood and mythology.",
+   "sector": "Consumer",
+   "tags": [
+    "Trivia",
+    "Puzzles",
+    "Mobile apps",
+    "AI recommendations"
+   ],
+   "city": "Bengaluru",
+   "founded": 2026,
+   "stage": "Seed",
+   "fundingNote": "$1.3M seed co-led by 3one4 Capital, Antler and Stellaris Venture Partners (Oct 2026)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds a mobile trivia app with an AI-driven recommendation engine and new mini-game formats.",
+   "sources": [
+    "https://www.godubdub.com/",
+    "https://entrackr.com/snippets/trivia-and-puzzle-app-dubdub-raises-seed-funding-led-by-3one4-capital-antler-and-stellaris-12758123",
+    "https://startuptalky.com/news/dubdub-raises-1-3m-seed-trivia-app/"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "id": "kunal-shah",
+   "startupId": "cred",
+   "name": "Kunal Shah",
+   "role": "Founder",
+   "education": [
+    {
+     "school": "Wilson College, Mumbai",
+     "degree": "BA, Philosophy",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "FreeCharge",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "consumer fintech",
+    "payments",
+    "credit cards"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded CRED in 2018 after co-founding FreeCharge; reported in June 2026 to be moving to lead WhatsApp, with Miten Sampat as interim CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cred_(company)",
+    "https://www.capitalvia.com/stories/kunal-shah-biography-life-story/"
+   ]
+  },
+  {
+   "id": "rajan-bajaj",
+   "startupId": "slice",
+   "name": "Rajan Bajaj",
+   "role": "Founder, MD & CEO",
+   "education": [
+    {
+     "school": "IIT Kharagpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "consumer credit",
+    "fintech",
+    "banking"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded slice in 2016 and became MD and CEO of slice Small Finance Bank in February 2026 after the merger with North East Small Finance Bank.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slice_Small_Finance_Bank",
+    "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group",
+    "https://yourstory.com/2021/11/the-turning-point-slice-rajan-bajaj-airbnb-entrepreneurship"
+   ]
+  },
+  {
+   "id": "sachin-bansal",
+   "startupId": "navi",
+   "name": "Sachin Bansal",
+   "role": "Founder and Executive Chairman",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": "B.Tech, Computer Science and Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Flipkart",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "e-commerce",
+    "fintech",
+    "lending"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Flipkart in 2007, then founded Navi in 2018 with Ankit Agarwal.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+    "https://en.wikipedia.org/wiki/Navi_Group"
+   ]
+  },
+  {
+   "id": "ankit-agarwal",
+   "startupId": "navi",
+   "name": "Ankit Agarwal",
+   "role": "Co-founder, Executive Director and CFO",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": "Computer Science",
+     "year": null
+    },
+    {
+     "school": "IIM Ahmedabad",
+     "degree": "Management (master's)",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Bank of America",
+     "role": "Director, global banking and markets"
+    }
+   ],
+   "expertise": [
+    "fintech",
+    "banking",
+    "lending"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Navi in 2018 with his IIT Delhi batchmate Sachin Bansal.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+    "https://en.wikipedia.org/wiki/Navi_Group",
+    "https://kuvera.in/blog/navi-asset-management-company-limited-all-about-navi-mutual-funds/"
+   ]
+  },
+  {
+   "id": "gaurav-mittal",
+   "startupId": "vegapay",
+   "name": "Gaurav Mittal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "University of Mumbai",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Zeta",
+     "role": null
+    },
+    {
+     "company": "Mastercard",
+     "role": null
+    },
+    {
+     "company": "MatchMove",
+     "role": null
+    },
+    {
+     "company": "American Express",
+     "role": null
+    },
+    {
+     "company": "ICICI Bank",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "credit infrastructure",
+    "fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "One of the founders who started Vegapay in 2022.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/vegapay-raises-10-million-in-funding-from-prosus-and-vertex-to-put-more-bank-credit-on-upi-12872083",
+    "https://vegapay.ai/company"
+   ]
+  },
+  {
+   "id": "himanshu-agrawal",
+   "startupId": "vegapay",
+   "name": "Himanshu Agrawal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": "B.Tech, Computer Science and Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Amazon",
+     "role": "AI/ML engineering lead, Alexa Speech Recognition"
+    }
+   ],
+   "expertise": [
+    "credit infrastructure",
+    "fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "One of the founders who started Vegapay in 2022.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/vegapay-raises-10-million-in-funding-from-prosus-and-vertex-to-put-more-bank-credit-on-upi-12872083",
+    "https://vegapay.ai/company"
+   ]
+  },
+  {
+   "id": "nitin-gupta-finnable",
+   "startupId": "finnable",
+   "name": "Nitin Gupta",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIM Bangalore",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Standard Chartered",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "digital lending",
+    "banking"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Finnable; earlier worked with co-founder Amit Arora at Standard Chartered.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.fintechfutures.com/venture-capital-funding/finnable-series-c-funding-round",
+    "https://inc42.com/buzz/finnable-nets-%E2%82%B9405-cr-to-scale-digital-lending-business/",
+    "https://www.ceoinsightsindia.com/news/amit-arora-joins-the-foundersteam-of-finnable-nwid-978.html"
+   ]
+  },
+  {
+   "id": "amit-arora",
+   "startupId": "finnable",
+   "name": "Amit Arora",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Standard Chartered",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "digital lending",
+    "banking"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Finnable; earlier worked with Nitin Gupta at Standard Chartered.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.fintechfutures.com/venture-capital-funding/finnable-series-c-funding-round",
+    "https://inc42.com/buzz/finnable-nets-%E2%82%B9405-cr-to-scale-digital-lending-business/"
+   ]
+  },
+  {
+   "id": "rajat-singh-inprime-finserv",
+   "startupId": "inprime-finserv",
+   "name": "Rajat Singh",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Ujjivan Small Finance Bank",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "small business lending",
+    "NBFC operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded InPrime in 2021 with Sneh Thakur and Manish Raj; all three are Ujjivan Small Finance Bank alumni.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/business-news/inprime-finserv-raises-inr-101-crore-in-series-b-led-by-fmo",
+    "https://entrackr.com/snippets/inprime-finserv-raises-rs-101-cr-in-series-b-round-led-by-fmo-12823682"
+   ]
+  },
+  {
+   "id": "prateek-jindal-powerup-money",
+   "startupId": "powerup-money",
+   "name": "Prateek Jindal",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Uni Cards",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "consumer fintech",
+    "wealthtech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Launched PowerUp Money in 2025; he also co-founded Uni Cards.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://theunicornmagazine.com/article/prateek-jindal-s-powerup-money-raises-10-mn-led-by-flourish-ventures",
+    "https://www.cxodigitalpulse.com/powerup-money-raises-10-million-to-expand-ai-powered-wealth-management-services/"
+   ]
+  },
+  {
+   "id": "amit-kapoor",
+   "startupId": "onestack",
+   "name": "Amit Kapoor",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "INSEAD",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Airpay",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "payments",
+    "banking software"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded OneStack in 2019 with Vishal Gupta; earlier co-founded Airpay.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://bfsi.eletsonline.com/onestack-raises-undisclosed-funding-in-ongoing-series-a-to-scale-digital-infrastructure-for-cooperative-banks/",
+    "https://inc42.com/startups/how-baas-startup-onestacks-neobank-like-solutions-digitally-empower-co-operative-banks-credit-societies/"
+   ]
+  },
+  {
+   "id": "vishal-gupta-onestack",
+   "startupId": "onestack",
+   "name": "Vishal Gupta",
+   "role": "Co-founder and COO",
+   "education": [
+    {
+     "school": "INSEAD",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "banking operations",
+    "fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded OneStack in 2019 with Amit Kapoor.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://bfsi.eletsonline.com/onestack-raises-undisclosed-funding-in-ongoing-series-a-to-scale-digital-infrastructure-for-cooperative-banks/",
+    "https://inc42.com/startups/how-baas-startup-onestacks-neobank-like-solutions-digitally-empower-co-operative-banks-credit-societies/"
+   ]
+  },
+  {
+   "id": "shubham-bansal",
+   "startupId": "tradl",
+   "name": "Shubham Bansal",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Guwahati",
+     "degree": "B.Tech",
+     "year": 2017
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Goldman Sachs",
+     "role": "VP"
+    },
+    {
+     "company": "FastPagos",
+     "role": "Founder"
+    }
+   ],
+   "expertise": [
+    "trading tools",
+    "AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Tradl in 2025 with Nilesh Raj.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.thesaasnews.com/news/tradl-raises-4-1m-seed/",
+    "https://intro.tradl.xyz/"
+   ]
+  },
+  {
+   "id": "nilesh-raj",
+   "startupId": "tradl",
+   "name": "Nilesh Raj",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Guwahati",
+     "degree": "B.Tech",
+     "year": 2017
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Stable Money",
+     "role": null
+    },
+    {
+     "company": "Airblack",
+     "role": null
+    },
+    {
+     "company": "Fashinza",
+     "role": null
+    },
+    {
+     "company": "Finiso",
+     "role": "Founder"
+    }
+   ],
+   "expertise": [
+    "trading tools",
+    "AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Tradl in 2025 and is named as its compliance officer on the site.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.thesaasnews.com/news/tradl-raises-4-1m-seed/",
+    "https://www.tradl.ai",
+    "https://intro.tradl.xyz/"
+   ]
+  },
+  {
+   "id": "ajay-lakhotia",
+   "startupId": "stockgro",
+   "name": "Ajay Lakhotia",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "social investing",
+    "fintech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded StockGro in 2020 after working as a venture capitalist.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.stockgro.club/about-us/",
+    "https://inc42.com/person/ajay-lakhotia/"
+   ]
+  },
+  {
+   "id": "prashant-shah",
+   "startupId": "definedge",
+   "name": "Prashant Shah",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "trading",
+    "market analysis"
+   ],
+   "location": "Pune",
+   "bio": "Co-founded Definedge in 2021 with Rajesh Badiye.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/pune-based-fintech-and-brokerage-startup-definedge-raises-rs-22-crore-in-funding-12563353"
+   ]
+  },
+  {
+   "id": "rajesh-badiye",
+   "startupId": "definedge",
+   "name": "Rajesh Badiye",
+   "role": "Co-founder and CIO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "options analytics",
+    "trading"
+   ],
+   "location": "Pune",
+   "bio": "Co-founded Definedge in 2021 with Prashant Shah.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/pune-based-fintech-and-brokerage-startup-definedge-raises-rs-22-crore-in-funding-12563353"
+   ]
+  },
+  {
+   "id": "karan-mehta",
+   "startupId": "rezolv",
+   "name": "Karan Mehta",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Carnegie Mellon University",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Kissht",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "digital lending",
+    "collections"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded Rezolv in 2024; earlier co-founded the lending app Kissht.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/kissht-co-founders-ai-lending-tech-startup-rezolv-raises-125-million-in-series-a-funding-12391814",
+    "https://inc42.com/person/karan-mehta/"
+   ]
+  },
+  {
+   "id": "sonali-jindal",
+   "startupId": "rezolv",
+   "name": "Sonali Jindal",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Kissht",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "digital lending",
+    "collections"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded Rezolv in 2024; earlier co-founded the lending app Kissht.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/kissht-co-founders-ai-lending-tech-startup-rezolv-raises-125-million-in-series-a-funding-12391814"
+   ]
+  },
+  {
+   "id": "aavrit-singhal",
+   "startupId": "inrisk-labs",
+   "name": "Aavrit Singhal",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "insurance",
+    "insurtech"
+   ],
+   "location": "Ahmedabad",
+   "bio": "Co-founder and CEO of InRisk Labs, with over a decade in insurance marketing.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/ahmedabad-based-insurtech-startup-inrisk-labs-raises-27-million-from-bessemer-northpoint-capital-12242611"
+   ]
+  },
+  {
+   "id": "amit-srivastava-getvantage",
+   "startupId": "getvantage",
+   "name": "Amit Srivastava",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "MSME financing",
+    "fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded GetVantage in 2019 with Bhavik Vasa.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/getvantage-raises-%E2%82%B963-cr-to-expand-its-b2b-revenue-based-financing-platform/"
+   ]
+  },
+  {
+   "id": "bhavik-vasa",
+   "startupId": "getvantage",
+   "name": "Bhavik Vasa",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "MSME financing",
+    "fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded GetVantage in 2019 with Amit Srivastava.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/getvantage-raises-%E2%82%B963-cr-to-expand-its-b2b-revenue-based-financing-platform/"
+   ]
+  },
+  {
+   "id": "pawan-kumar",
+   "startupId": "spense",
+   "name": "Pawan Kumar",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "banking infrastructure",
+    "credit"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Spense.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/banking-infra-startup-spense-secures-28-mn-in-seed-funding-12123950"
+   ]
+  },
+  {
+   "id": "srinivas-krishnamurthy",
+   "startupId": "spense",
+   "name": "Srinivas Krishnamurthy",
+   "role": "Co-founder and CTO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "banking infrastructure",
+    "engineering"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CTO of Spense.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/banking-infra-startup-spense-secures-28-mn-in-seed-funding-12123950"
+   ]
+  },
+  {
+   "id": "raghuveer-malik",
+   "startupId": "ambak",
+   "name": "Raghuveer Malik",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "home loans",
+    "fintech"
+   ],
+   "location": "Gurugram",
+   "bio": "Co-founder and CEO of Ambak; the founders previously worked at PB Fintech, Freecharge, CarDekho and ZestMoney.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/business-news/ambak-raises-usd-15-mn-in-series-a-funding"
+   ]
+  },
+  {
+   "id": "rameshwar-gupta",
+   "startupId": "ambak",
+   "name": "Rameshwar Gupta",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "home loans",
+    "fintech"
+   ],
+   "location": "Gurugram",
+   "bio": "Named as a co-founder of Ambak in funding coverage.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/business-news/ambak-raises-usd-15-mn-in-series-a-funding"
+   ]
+  },
+  {
+   "id": "raman-khanduja",
+   "startupId": "mintoak",
+   "name": "Raman Khanduja",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "IIM Calcutta",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Visa",
+     "role": "Head of Business Development"
+    },
+    {
+     "company": "HDFC Bank",
+     "role": null
+    },
+    {
+     "company": "Centurion Bank",
+     "role": null
+    },
+    {
+     "company": "American Express",
+     "role": null
+    },
+    {
+     "company": "PricewaterhouseCoopers",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "merchant payments",
+    "embedded finance"
+   ],
+   "location": "Mumbai",
+   "bio": "Founded Mintoak in 2017 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2023/02/hdfc-bank-backed-fintech-startup-mintoak-raises-series-a-funding-paypal-ventures",
+    "https://fintechmagazine.com/articles/indias-fintech-saas-platform-mintoak-receives-20mn-backing",
+    "https://www.indiainfoline.com/news/leaders-speak/raman-khanduja-co-founder-and-ceo-mintoak-innovations",
+    "https://inc42.com/person/raman-khanduja-3abb443/"
+   ]
+  },
+  {
+   "id": "vidit-aatrey",
+   "startupId": "meesho",
+   "name": "Vidit Aatrey",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": "B.Tech, Electrical Engineering",
+     "year": 2012
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "e-commerce",
+    "marketplaces"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Meesho in 2015 with Sanjeev Barnwal and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meesho",
+    "https://startuptalky.com/vidit-aatrey-success-story/"
+   ]
+  },
+  {
+   "id": "sanjeev-barnwal",
+   "startupId": "meesho",
+   "name": "Sanjeev Barnwal",
+   "role": "Co-founder and CTO",
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "engineering",
+    "e-commerce"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Meesho in 2015 and is its CTO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Meesho"
+   ]
+  },
+  {
+   "id": "saurabh-pandey",
+   "startupId": "eloelo",
+   "name": "Saurabh Pandey",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Flipkart",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "consumer apps",
+    "live streaming"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded EloElo in 2020 after working at Flipkart.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://variety.com/2026/tv/news/nbcuniversal-microdrama-story-tv-eloelo-80-million-1236938992/"
+   ]
+  },
+  {
+   "id": "vedant-gupte",
+   "startupId": "trackk",
+   "name": "Vedant Gupte",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "investing apps",
+    "consumer fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder and CEO of Trackk.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.z47.com/news/trackk-raises-8-million-for-gen-z-investing"
+   ]
+  },
+  {
+   "id": "siddharth-thakkar",
+   "startupId": "trackk",
+   "name": "Siddharth Thakkar",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "investing apps",
+    "consumer fintech"
+   ],
+   "location": "Mumbai",
+   "bio": "Named as a co-founder of Trackk.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.z47.com/news/trackk-raises-8-million-for-gen-z-investing"
+   ]
+  },
+  {
+   "id": "revant-bhate",
+   "startupId": "mosaic-wellness",
+   "name": "Revant Bhate",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIM Kozhikode",
+     "degree": null,
+     "year": 2009
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "consumer health",
+    "digital brands"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded Mosaic Wellness in 2020 and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://india.entrepreneur.com/business-news/kedaara-capital-invests-in-mosaic-wellness",
+    "https://iimk.ac.in/achievements"
+   ]
+  },
+  {
+   "id": "sudhanshu-bhatia",
+   "startupId": "matiks",
+   "name": "Sudhanshu Bhatia",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Guwahati",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "American Express",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "mental math",
+    "game design"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Matiks with college friends Mohan Kumar and Sushant Timmapur; has a competitive mental-math background.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://techcrunch.com/2026/10/26/matiks-raises-10m-to-expand-its-math-and-puzzle-gaming-platform/",
+    "https://inc42.com/person/acclivitous26/"
+   ]
+  },
+  {
+   "id": "om-misra",
+   "startupId": "spill-games",
+   "name": "Om Misra",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "PlaySimple Games",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "casual games",
+    "mobile games"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Spill Games in 2024 with Tapan Ranjan and Harsh Garg, all ex-PlaySimple.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/mobile-gaming-studio-spill-games-raises-105-million-in-funding-led-by-elevation-capital-12685276"
+   ]
+  },
+  {
+   "id": "tapan-ranjan",
+   "startupId": "spill-games",
+   "name": "Tapan Ranjan",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "PlaySimple Games",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "casual games",
+    "mobile games"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Spill Games in 2024; previously at PlaySimple Games.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/mobile-gaming-studio-spill-games-raises-105-million-in-funding-led-by-elevation-capital-12685276"
+   ]
+  },
+  {
+   "id": "kaustubh-priye",
+   "startupId": "dubdub",
+   "name": "Kaustubh Priye",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Aldun",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "consumer apps",
+    "healthtech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded dubdub in March 2026 after his healthtech startup Aldun was acquired by Care.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startuptalky.com/news/dubdub-raises-1-3m-seed-trivia-app/"
+   ]
+  },
+  {
+   "id": "supan-shah",
+   "startupId": "dubdub",
+   "name": "Supan Shah",
+   "role": "Co-founder and CPTO",
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Aldun",
+     "role": "Co-founder"
+    }
+   ],
+   "expertise": [
+    "product",
+    "engineering"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded dubdub with Kaustubh Priye; previously at Aldun, per funding coverage.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startuptalky.com/news/dubdub-raises-1-3m-seed-trivia-app/",
+    "https://inc42.com/person/supanpshah/"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Rivet",
+   "reason": "Dating app, legal entity MeantToBe Inc, HQ reported as New York with a US-only launch; the Delhi NCR HQ claim is not reliable."
+  },
+  {
+   "name": "LightFury Games",
+   "reason": "Sources conflict on founders, no HQ city confirmed (India/UK), own site gives no company description."
+  },
+  {
+   "name": "1312 Interactive",
+   "reason": "Hyderabad indie game publisher, not a product-engineering company; no tech product or careers page."
+  },
+  {
+   "name": "Zomint",
+   "reason": "HQ unconfirmed (Tracxn says Chandigarh, founder on LinkedIn says Bengaluru) and mainly an advisory-led mutual fund distributor."
+  }
+ ]
+}

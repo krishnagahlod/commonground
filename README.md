@@ -12,7 +12,7 @@
 ---
 
 
-**Warm cold emails to founders of Indian startups.** Upload your CV, see 108 founders across 56 Indian startups ranked by what you actually share with them (school, employer, sector, skills), open each person's profile, review a short email built only from true, sourced facts, send it, and track what happens next.
+**Warm cold emails to founders of Indian startups.** Upload your CV, see 323 founders across 190 Indian startups ranked by what you actually share with them (school, employer, sector, skills), open each person's profile, review a short email built only from true, sourced facts, send it, and track what happens next.
 
 Built for the Proofr founding-engineer assignment, with [Mapped](https://mpped.com) as the reference.
 
@@ -51,7 +51,7 @@ No API keys, no backend, no env vars. State lives in `localStorage`.
 npm run data       # = node scripts/verify-emails.mjs && node scripts/build-db.mjs
 ```
 
-1. `data/raw/batch-{A..D}.json`: the 56 startups and 108 founders, researched from public pages only (company sites, YC pages, Wikipedia, press). Every record carries its source URLs.
+1. `data/raw/batch-{A..J}.json`: the 190 startups and 323 founders, researched from public pages only (company sites, YC pages, Wikipedia, press). Batches E–J (8 Dec 2026) came from the funding news feed; every cited page was re-opened by a script to check it names the record, and funding amounts and schools were checked against the pages. Every record carries its source URLs.
 2. `data/raw/emails-found.json`: founder addresses that founders or their companies published themselves (personal sites, own blog posts, decks), plus named-person addresses that reveal each domain's format.
 3. `scripts/verify-emails.mjs`: DNS MX lookup and mail-provider detection per domain, pattern inference from published addresses, and a Gravatar check on every candidate address (free proof that an address exists). Writes `data/email-verification.json`.
 4. `scripts/build-db.mjs`: integrity checks (every record sourced, no orphans) and merge into `src/data/db.json`, which the app ships with.

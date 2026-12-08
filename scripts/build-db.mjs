@@ -1,10 +1,10 @@
 // Merge the researched batches + email verification into the one file the app ships with.
 //   node scripts/build-db.mjs   -> src/data/db.json
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'))
-const batches = ['A', 'B', 'C', 'D'].map((b) => read(`../data/raw/batch-${b}.json`))
+const batches = readdirSync(new URL('../data/raw/', import.meta.url)).filter((f) => /^batch-[A-Z]+\.json$/.test(f)).sort().map((f) => read(`../data/raw/${f}`))
 const startups = batches.flatMap((b) => b.startups)
 const founders = batches.flatMap((b) => b.founders)
 const verified = existsSync(new URL('../data/email-verification.json', import.meta.url)) ? read('../data/email-verification.json') : null
@@ -14,6 +14,10 @@ const ids = new Set(startups.map((s) => s.id))
 assert.equal(ids.size, startups.length, 'duplicate startup id')
 assert.equal(new Set(founders.map((f) => f.id)).size, founders.length, 'duplicate founder id')
 for (const s of startups) assert.ok(s.sources?.length && s.domain && s.name, `startup ${s.id} missing source/domain`)
+// Same lists as src/lib/dict.ts (SECTORS, STAGES): filters and match reasons only know these.
+const SECTORS = ['AI', 'Dev tools', 'SaaS', 'Fintech', 'Consumer', 'Edtech', 'Careers & HR', 'Health', 'Commerce', 'Climate', 'Deeptech', 'Media']
+const STAGES = ['Seed', 'Series A', 'Series B', 'Series C+', 'Bootstrapped', 'Public', '', null]
+for (const s of startups) assert.ok(SECTORS.includes(s.sector) && STAGES.includes(s.stage ?? null), `startup ${s.id}: unknown sector "${s.sector}" or stage "${s.stage}"`)
 for (const f of founders) assert.ok(ids.has(f.startupId) && f.sources?.length, `founder ${f.id} orphaned or unsourced`)
 
 // Only addresses a founder published themselves ship to every visitor (DPDP Act s.3(c)). Guessed and

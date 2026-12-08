@@ -11,11 +11,11 @@
 // block, so it is left to a self-hosted Reacher instance on a port-25 VPS. See METHODOLOGY.md.
 import { promises as dns } from 'node:dns'
 import { createHash } from 'node:crypto'
-import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'
 import { PATTERNS, applyPattern, detectPattern } from './patterns.mjs'
 
 const raw = (f) => JSON.parse(readFileSync(new URL(`../data/raw/${f}`, import.meta.url), 'utf8'))
-const batches = ['A', 'B', 'C', 'D'].map((b) => raw(`batch-${b}.json`))
+const batches = readdirSync(new URL('../data/raw/', import.meta.url)).filter((f) => /^batch-[A-Z]+\.json$/.test(f)).sort().map(raw)
 const startups = batches.flatMap((b) => b.startups)
 const founders = batches.flatMap((b) => b.founders)
 const found = existsSync(new URL('../data/raw/emails-found.json', import.meta.url)) ? raw('emails-found.json') : { founderEmails: [], patternEvidence: [] }

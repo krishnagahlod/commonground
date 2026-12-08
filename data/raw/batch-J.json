@@ -1,0 +1,1727 @@
+{
+ "startups": [
+  {
+   "id": "august-ai",
+   "name": "August AI",
+   "website": "https://www.meetaugust.ai",
+   "domain": "meetaugust.ai",
+   "oneLiner": "AI health companion app that explains symptoms, medicines and medical reports, and an AI agent that phones doctors, pharmacies and insurers for US patients.",
+   "sector": "Health",
+   "tags": [
+    "Health AI",
+    "Consumer app",
+    "LLMs"
+   ],
+   "city": "Bengaluru",
+   "founded": 2022,
+   "stage": null,
+   "fundingNote": "$12M from Accel and Peak XV Partners (Inc42 also lists Claypond Capital), Nov 2026; $3M seed from Accel and Claypond Capital, Oct 2025",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds a consumer health AI used in many countries, including an agent that makes phone calls on behalf of patients.",
+   "sources": [
+    "https://www.meetaugust.ai",
+    "https://indianstartupnews.com/funding/iit-bhu-alumnus-anuruddh-mishras-august-ai-raises-12-million-to-take-on-us-healthcare-paperwork-12828862",
+    "https://inc42.com/buzz/from-dreamteam-to-boba-bhai-indian-startups-raised-over-291-mn-this-week/"
+   ]
+  },
+  {
+   "id": "even-healthcare",
+   "name": "Even Healthcare",
+   "website": "https://www.even.in",
+   "domain": "even.in",
+   "oneLiner": "Managed care company that gives members a care team and runs its own hospitals in Bengaluru.",
+   "sector": "Health",
+   "tags": [
+    "Managed care",
+    "Hospitals",
+    "Health insurance"
+   ],
+   "city": "Bengaluru",
+   "founded": 2021,
+   "stage": "Series B",
+   "fundingNote": "$50M Series B led by Khosla Ventures with Alpha Wave, Oct 2026; total funding above $120M",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Works on care-team software and an AI system that reviews each case against clinical protocols.",
+   "sources": [
+    "https://yourstory.com/2026/10/even-healthcare-raises-50m-in-series-b-round-led-by-khosla-ventures",
+    "https://inc42.com/buzz/from-even-health-to-the-pant-project-indian-startups-raised-over-184-mn-this-week/"
+   ]
+  },
+  {
+   "id": "sunfox-technologies",
+   "name": "Sunfox Technologies",
+   "website": "https://www.sunfox.in",
+   "domain": "sunfox.in",
+   "oneLiner": "Makes Spandan portable ECG devices with AI software and on-demand doctor review.",
+   "sector": "Health",
+   "tags": [
+    "Medtech",
+    "ECG",
+    "Hardware",
+    "AI diagnostics"
+   ],
+   "city": "Dehradun",
+   "founded": 2016,
+   "stage": "Series A",
+   "fundingNote": "$7M Series A co-led by Ashish Kacholia, Lashit Sanghvi, Alchemy Capital and 3one4 Capital, Oct 2026; Rs 15 crore pre-Series A led by Venture Catalysts, Aug 2024",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.sunfox.in/careers",
+   "genericEmails": [
+    "hello@sunfox.in"
+   ],
+   "whyWorkHere": "Builds clinical-grade ECG hardware together with the AI software that reads the traces.",
+   "sources": [
+    "https://www.sunfox.in",
+    "https://entrackr.com/snippets/med-tech-startup-sunfox-technologies-raises-7-mn-in-series-a-round-12633059"
+   ]
+  },
+  {
+   "id": "aignosis",
+   "name": "Aignosis",
+   "website": "https://aignosis.in",
+   "domain": "aignosis.in",
+   "oneLiner": "AI-assisted autism screening tool that uses a laptop webcam for children aged 16 months to 9 years.",
+   "sector": "Health",
+   "tags": [
+    "Health AI",
+    "Computer vision",
+    "Screening"
+   ],
+   "city": "Jaipur",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "Rs 4 crore (about $416K) seed led by Antler and Nikhil Kamath with Varun Dua and IIMA Ventures, Oct 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds a webcam-based AI screener used in government health centres in Rajasthan.",
+   "sources": [
+    "https://aignosis.in/",
+    "https://www.medianama.com/2026/10/223-ai-autism-screener-rajasthans-health-centres/",
+    "https://inc42.com/company/aignosis/"
+   ]
+  },
+  {
+   "id": "carpl-ai",
+   "name": "CARPL.ai",
+   "website": "https://carpl.ai",
+   "domain": "carpl.ai",
+   "oneLiner": "Platform and marketplace where hospitals find, test, deploy and monitor radiology AI tools.",
+   "sector": "Health",
+   "tags": [
+    "Radiology AI",
+    "Medical imaging",
+    "Platform"
+   ],
+   "city": "Delhi NCR",
+   "founded": null,
+   "stage": "Series A",
+   "fundingNote": "$10M Series A led by IFC with Stellaris Venture Partners, Jul 2026; $6M earlier from Stellaris and angels",
+   "teamSize": null,
+   "stack": [
+    "DICOM",
+    "PACS"
+   ],
+   "careersUrl": "https://carpl.ai/careers",
+   "genericEmails": [
+    "sales@carpl.ai"
+   ],
+   "whyWorkHere": "Builds integrations between hospital imaging systems (DICOM, PACS, RIS) and many radiology AI applications.",
+   "sources": [
+    "https://carpl.ai",
+    "https://www.business-standard.com/amp/companies/start-ups/carpl-ai-raises-10-million-series-a-ifc-stellaris-radiology-126072300844_1.html",
+    "https://dealroom.co/news/140729-carpl-ai-raises-10m-series-a-led-by-ifc-for-medical-imaging-ai/"
+   ]
+  },
+  {
+   "id": "mandrake-bio",
+   "name": "Mandrake Bio",
+   "website": "https://mandrake.bio",
+   "domain": "mandrake.bio",
+   "oneLiner": "Designs gene-editing enzymes from scratch using protein language models and wet-lab validation.",
+   "sector": "Deeptech",
+   "tags": [
+    "Biotech",
+    "Protein design",
+    "Generative AI",
+    "Gene editing"
+   ],
+   "city": "Bengaluru",
+   "founded": 2025,
+   "stage": "Seed",
+   "fundingNote": "Rs 16 crore (about $1.8-1.9M) pre-seed co-led by Activate and Antler, Jul 2026",
+   "teamSize": 8,
+   "stack": [],
+   "careersUrl": "https://mandrakebio.notion.site/work-with-us",
+   "genericEmails": [
+    "careers@mandrake.bio",
+    "partner@mandrake.bio"
+   ],
+   "whyWorkHere": "Applies protein language models and biophysics to design enzymes, with funds going to AI and biophysics hiring.",
+   "sources": [
+    "https://mandrake.bio",
+    "https://app.dealroom.co/news/note/mandrake-bio-raises-1-9m-pre-seed-to-build-gene-editing-enzymes-from-scratch",
+    "https://x.com/GrishinRobotics/status/2079294651249627177"
+   ]
+  },
+  {
+   "id": "medulance",
+   "name": "Medulance",
+   "website": "https://medulance.com",
+   "domain": "medulance.com",
+   "oneLiner": "GPS-based platform for booking ambulances and emergency response.",
+   "sector": "Health",
+   "tags": [
+    "Emergency care",
+    "Logistics",
+    "Marketplace"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2017,
+   "stage": "Series A",
+   "fundingNote": "About $2.5M (Rs 24 crore) from Auxano Capital, Alkemi and Equentis, Sep 2026; $3M Series A led by Alkemi Growth Capital, 2024",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds the booking and dispatch platform and connected ambulances for emergency response.",
+   "sources": [
+    "https://inc42.com/buzz/medulance-raises-%E2%82%B924-cr-to-expand-emergency-response-network/",
+    "https://indianstartupnews.com/funding/medulance-raises-rs-24-crore-to-expand-tech-enabled-ambulance-and-pre-hospital-emergency-services-12493331"
+   ]
+  },
+  {
+   "id": "clinics-on-cloud",
+   "name": "Clinics On Cloud",
+   "website": "https://www.clinicsoncloud.com",
+   "domain": "clinicsoncloud.com",
+   "oneLiner": "Builds AI-powered health kiosks and mobile microclinics for preventive screening and teleconsultation.",
+   "sector": "Health",
+   "tags": [
+    "Health kiosks",
+    "Hardware",
+    "Telemedicine"
+   ],
+   "city": "Pune",
+   "founded": 2018,
+   "stage": "Series A",
+   "fundingNote": "$12.5M (Rs 120 crore) Series A from Dubai-based Model42, Nov 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.clinicsoncloud.com/careers/",
+   "genericEmails": [
+    "sales@clinicsoncloud.com"
+   ],
+   "whyWorkHere": "Builds kiosk hardware and AI diagnostics software deployed in eight countries.",
+   "sources": [
+    "https://www.clinicsoncloud.com",
+    "https://startupfox.in/article/clinics-on-cloud-raises-120-crore-from-dubai-investors-to-take-its-health-atms-abroad"
+   ]
+  },
+  {
+   "id": "curebay",
+   "name": "CureBay",
+   "website": "https://www.curebay.com",
+   "domain": "curebay.com",
+   "oneLiner": "Rural healthcare platform combining local clinics, community health workers, digital records and AI.",
+   "sector": "Health",
+   "tags": [
+    "Rural health",
+    "Clinics",
+    "Health records"
+   ],
+   "city": "Bhubaneswar",
+   "founded": null,
+   "stage": "Series B",
+   "fundingNote": "Rs 100 crore (about $10.6M) pre-Series C led by IvyCap Ventures, with debt from Trifecta, Alteria and VentureSoul, Oct 2026; $21M Series B, May 2025",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.curebay.com/curebay-career",
+   "genericEmails": [
+    "contact@curebay.com",
+    "support@curebay.com"
+   ],
+   "whyWorkHere": "Builds digital health records and AI screening tools for a network of rural clinics.",
+   "sources": [
+    "https://www.curebay.com",
+    "https://inc42.com/buzz/curebay-bags-%E2%82%B9100-cr-to-scale-rural-clinics-network-enhance-ai-screening-offerings/",
+    "https://venture5.com/vc-deals/curebay-raises-1-billion-pre-series-c/"
+   ]
+  },
+  {
+   "id": "cent",
+   "name": "Cent",
+   "website": "https://www.cent.health",
+   "domain": "cent.health",
+   "oneLiner": "Preventive health platform with full-body check-ups, AI radiology and its own diagnostic centres.",
+   "sector": "Health",
+   "tags": [
+    "Preventive health",
+    "AI radiology",
+    "Diagnostics"
+   ],
+   "city": "Bengaluru",
+   "founded": 2025,
+   "stage": "Series A",
+   "fundingNote": "$15M Series A (equity and debt) led by Blume Ventures and South Park Commons, Oct 2026; about $5M seed, Mar 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Funds are going to AI, engineering and clinical teams; it also acquired the AI radiology platform Medsee.",
+   "sources": [
+    "https://www.cent.health/about",
+    "https://yourstory.com/2026/10/healthtech-startup-cent-raises-15-million-in-series-a",
+    "https://www.business-standard.com/companies/start-ups/cent-raises-15-million-to-expand-ai-powered-preventive-healthcare-platform-126102701118_1.html"
+   ]
+  },
+  {
+   "id": "orange-health-labs",
+   "name": "Orange Health Labs",
+   "website": "https://www.orangehealth.in",
+   "domain": "orangehealth.in",
+   "oneLiner": "On-demand diagnostic lab with at-home sample collection and online reports.",
+   "sector": "Health",
+   "tags": [
+    "Diagnostics",
+    "On-demand",
+    "Logistics"
+   ],
+   "city": "Bengaluru",
+   "founded": 2020,
+   "stage": "Series C+",
+   "fundingNote": "About $30M Series C led by Iron Pillar, reported Jun 2026; $12M led by Amazon Smbhav Venture Fund, 2024; $25M Series B led by Bertelsmann India Investments, 2022",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.orangehealth.in/jobs",
+   "genericEmails": [],
+   "whyWorkHere": "Builds the booking, phlebotomist dispatch and reporting systems for fast at-home diagnostics.",
+   "sources": [
+    "https://www.orangehealth.in",
+    "https://www.ycombinator.com/companies/orange-health-labs",
+    "https://lapaasvoice.com/startup/orange-health-labs/"
+   ]
+  },
+  {
+   "id": "darwinbox",
+   "name": "Darwinbox",
+   "website": "https://darwinbox.com",
+   "domain": "darwinbox.com",
+   "oneLiner": "HR software suite covering core HR, talent, payroll and workforce management for large organisations.",
+   "sector": "Careers & HR",
+   "tags": [
+    "HR tech",
+    "Enterprise SaaS",
+    "AI agents"
+   ],
+   "city": "Hyderabad",
+   "founded": 2015,
+   "stage": "Series C+",
+   "fundingNote": "Follow-on investment from Teachers' Venture Growth, Sep 2026 (amount undisclosed in Tracxn; some outlets report $40M)",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds enterprise HR software with AI agents used by large employers.",
+   "sources": [
+    "https://darwinbox.com",
+    "https://indianstartupnews.com/funding/hrtech-unicorn-darwinbox-secures-follow-on-investment-from-teachers-venture-growth-12536429"
+   ]
+  },
+  {
+   "id": "businessnext",
+   "name": "BUSINESSNEXT",
+   "website": "https://www.businessnext.com",
+   "domain": "businessnext.com",
+   "oneLiner": "AI-driven, API-first CRM and lending software for banks, insurers and other financial firms.",
+   "sector": "SaaS",
+   "tags": [
+    "Banking software",
+    "CRM",
+    "Agentic AI",
+    "Enterprise"
+   ],
+   "city": "Delhi NCR",
+   "founded": null,
+   "stage": "Series C+",
+   "fundingNote": "$40M Series C led by ServiceNow Ventures at a reported $700M valuation, Jul 2026; $16M in 2021 from Avataar and Ascent",
+   "teamSize": null,
+   "stack": [
+    "APIs",
+    "MCP",
+    "Agentic AI",
+    "Generative AI"
+   ],
+   "careersUrl": "https://careers.businessnext.com/",
+   "genericEmails": [],
+   "whyWorkHere": "Builds banking CRM and lending platforms and agentic AI products used by over 120 financial institutions.",
+   "sources": [
+    "https://www.businessnext.com",
+    "https://indianstartupnews.com/funding/businessnext-raises-40-million-from-servicenow-ventures-at-700-million-valuation-12190095",
+    "https://www.business-standard.com/companies/start-ups/businessnext-secures-40-million-funding-to-expand-autonomous-banking-126072201686_1.html"
+   ]
+  },
+  {
+   "id": "arivihan",
+   "name": "Arivihan",
+   "website": "https://www.arivihan.com",
+   "domain": "arivihan.com",
+   "oneLiner": "AI-based learning platform for Class 10-12 board exams in regional languages.",
+   "sector": "Edtech",
+   "tags": [
+    "AI tutoring",
+    "K-12",
+    "Regional languages"
+   ],
+   "city": "Indore",
+   "founded": 2022,
+   "stage": "Series A",
+   "fundingNote": "$10.2M Series A co-led by Accel and Prosus Ventures, Sep 2026; $4.17M pre-Series A, Jul 2025",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds AI tutoring, doubt resolution and study plans for students in smaller cities.",
+   "sources": [
+    "https://www.arivihan.com",
+    "https://www.business-standard.com/amp/companies/start-ups/arivihan-raises-10-million-to-expand-ai-powered-learning-platform-126092901323_1.html",
+    "https://seedtable.com/companies/arivihan",
+    "https://inc42.com/buzz/from-simple-energy-to-arivihan-indian-startups-raised-over-233-mn-this-week/"
+   ]
+  },
+  {
+   "id": "speakx",
+   "name": "SpeakX",
+   "website": "https://speakx.ai",
+   "domain": "speakx.ai",
+   "oneLiner": "App for learning spoken English that teaches in the learner's own language and shifts gradually to English.",
+   "sector": "Edtech",
+   "tags": [
+    "Spoken English",
+    "AI tutoring",
+    "Consumer app"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2020,
+   "stage": "Series A",
+   "fundingNote": "$16M pre-Series B led by WestBridge Capital, Oct 2025; MS Dhoni invested an undisclosed amount, Sep 2026; $6M Series A led by Elevation as Yellow Class, 2021",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "contact@ivypods.com"
+   ],
+   "whyWorkHere": "Builds conversational AI tutoring for spoken English with over a crore learners.",
+   "sources": [
+    "https://speakx.ai",
+    "https://indianstartupnews.com/funding/indian-cricket-icon-ms-dhoni-invests-in-speakx-says-learning-english-is-not-about-learning-another-subject-12483904",
+    "https://inc42.com/buzz/speakx-raises-16-mn-to-offer-english-learning-course-in-regional-languages/"
+   ]
+  },
+  {
+   "id": "bytexl",
+   "name": "byteXL",
+   "website": "https://bytexl.com",
+   "domain": "bytexl.com",
+   "oneLiner": "Works with engineering colleges, mainly in tier 2 and 3 cities, to teach technology and AI skills.",
+   "sector": "Edtech",
+   "tags": [
+    "Upskilling",
+    "B2B edtech",
+    "Engineering colleges"
+   ],
+   "city": "Hyderabad",
+   "founded": 2019,
+   "stage": "Series B",
+   "fundingNote": "$9M led by Elevar Equity with Kalaari Capital and Michael & Susan Dell Foundation, Oct 2026; $5.9M Series A, Jul 2024",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds the learning platform and AI skilling programmes used inside engineering colleges.",
+   "sources": [
+    "https://indianstartupnews.com/funding/the-michael-susan-dell-foundation-kalaari-elevar-invest-9-million-in-bytexl-12635136",
+    "https://entrackr.com/snippets/edtech-startup-bytexl-raises-9-mn-in-funding-round-led-by-elevar-equity-12632385",
+    "https://www.crunchbase.com/organization/bytexl"
+   ]
+  },
+  {
+   "id": "plazza",
+   "name": "Plazza",
+   "website": "https://plazza.in",
+   "domain": "plazza.in",
+   "oneLiner": "Quick pharmacy delivery from its own stores in Bengaluru, ordered by app or WhatsApp.",
+   "sector": "Commerce",
+   "tags": [
+    "Quick commerce",
+    "Pharmacy",
+    "Inventory AI"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "$15M Series A co-led by Accel, Elevation Capital and Nexus Venture Partners, Jul 2026; $1.4M seed led by All In Capital",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Funds go to the tech platform and AI-driven inventory and assortment planning.",
+   "sources": [
+    "https://plazza.in/",
+    "https://indianstartupnews.com/funding/quick-medicine-delivery-startup-plazzar-raises-15-million-in-funding-to-expand-store-network-12180975",
+    "https://inc42.com/buzz/plazza-bags-15-mn-to-expand-quick-medicine-delivery-business/"
+   ]
+  },
+  {
+   "id": "instaastro",
+   "name": "InstaAstro",
+   "website": "https://www.instaastro.com",
+   "domain": "instaastro.com",
+   "oneLiner": "Online astrology platform for calls and chats with astrologers, plus kundli and horoscope tools.",
+   "sector": "Consumer",
+   "tags": [
+    "Astrology",
+    "Consumer app",
+    "Marketplace"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2021,
+   "stage": "Series A",
+   "fundingNote": "$12M Series A led by Singularity AMC and Artha Venture Fund, Aug 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.instaastro.com/en/careers/",
+   "genericEmails": [
+    "support@instaastro.in"
+   ],
+   "whyWorkHere": "Builds a consumer app with 12 million registered users, with funds going to AI-led product development.",
+   "sources": [
+    "https://www.instaastro.com",
+    "https://entrackr.com/news/instaastro-raises-12-mn-in-series-a-round-12442163",
+    "https://www.bwdisrupt.com/article/gurugram-based-startup-instaastro-bags-12-mn-in-series-a-round-led-by-singularity-amc-artha-venture-fund-621020"
+   ]
+  },
+  {
+   "id": "swish",
+   "name": "Swish",
+   "website": "https://justswish.in",
+   "domain": "justswish.in",
+   "oneLiner": "10-minute food delivery from its own neighbourhood kitchens, with its own technology and delivery network.",
+   "sector": "Consumer",
+   "tags": [
+    "Food delivery",
+    "Quick commerce",
+    "Cloud kitchens"
+   ],
+   "city": "Bengaluru",
+   "founded": null,
+   "stage": "Series B",
+   "fundingNote": "$24M extended Series B led by Bertelsmann India Investments with Accel, Bain Capital Ventures and Hara Global, Sep 2026; $38M, Mar 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds ordering, kitchen and last-mile systems for dense one-kilometre kitchen clusters.",
+   "sources": [
+    "https://justswish.in/blog/swish-series-b",
+    "https://www.dealstreetasia.com/stories/swish-bertelsmann-india-494780",
+    "https://www.restaurantindia.in/news/swish-raises-rs-22454-crore-as-10-minute-food-delivery-draws-fresh-investor-interest.n17160"
+   ]
+  },
+  {
+   "id": "utsav-app",
+   "name": "Utsav App",
+   "website": "https://utsavapp.in",
+   "domain": "utsavapp.in",
+   "oneLiner": "Devotion app for puja bookings, pujari consultations and prasad delivery from temples.",
+   "sector": "Consumer",
+   "tags": [
+    "Spirituality",
+    "Consumer app",
+    "E-commerce"
+   ],
+   "city": "Kolkata",
+   "founded": 2021,
+   "stage": "Series A",
+   "fundingNote": "Rs 36 crore (about $3.8M) Series A led by Atomic Capital with India Quotient and Equanimity, Aug 2026",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Funds go to core technology, automated supply chain and fulfilment systems, and hiring engineers.",
+   "sources": [
+    "https://utsavapp.in/about-us",
+    "https://entrackr.com/snippets/utsav-raises-rs-36-cr-in-series-a-led-by-atomic-capital-12431868"
+   ]
+  },
+  {
+   "id": "awign",
+   "name": "Awign",
+   "website": "https://www.awign.com",
+   "domain": "awign.com",
+   "oneLiner": "Work-fulfilment platform that connects companies with a gig workforce for projects.",
+   "sector": "Careers & HR",
+   "tags": [
+    "Gig workforce",
+    "Marketplace",
+    "HR tech"
+   ],
+   "city": "Bengaluru",
+   "founded": 2016,
+   "stage": "Series C+",
+   "fundingNote": "$24.5M Series C with Japan's Mynavi taking a majority stake, Apr 2024; $15M Series B co-led by Bertelsmann India Investments and Amicus, 2022",
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "whyWorkHere": "Builds the platform that matches and manages a gig workforce for enterprise projects.",
+   "sources": [
+    "https://app.dealroom.co/companies/awign_enterprises",
+    "https://tracxn.com/d/companies/awign/__06PD0HQbxYbEyDNpsuGS5JGcul6cCvYaCt9PtKBFeF8",
+    "https://theinvincibleindia.in/awign-deep-dive/?amp=1"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "id": "anuruddh-mishra",
+   "startupId": "august-ai",
+   "name": "Anuruddh Mishra",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "IIT BHU",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "Health AI",
+    "consumer health"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded August AI in 2022; IIT BHU alumnus.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/iit-bhu-alumnus-anuruddh-mishras-august-ai-raises-12-million-to-take-on-us-healthcare-paperwork-12828862"
+   ]
+  },
+  {
+   "id": "mayank-banerjee",
+   "startupId": "even-healthcare",
+   "name": "Mayank Banerjee",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "managed care",
+    "healthcare operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Even Healthcare.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/even-healthcare-raises-50m-in-series-b-round-led-by-khosla-ventures"
+   ]
+  },
+  {
+   "id": "matilde-giglio",
+   "startupId": "even-healthcare",
+   "name": "Matilde Giglio",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "LUISS University",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "London School of Economics",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Compass News",
+     "role": "Founder"
+    },
+    {
+     "company": "Hambro Perks",
+     "role": "Head of Healthcare and Fintech"
+    }
+   ],
+   "expertise": [
+    "managed care",
+    "healthcare operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Even Healthcare.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/even-healthcare-raises-50m-in-series-b-round-led-by-khosla-ventures",
+    "https://kulaconnect.substack.com/p/17-matilde-giglios-journey-in-founding"
+   ]
+  },
+  {
+   "id": "alessandro-ialongo",
+   "startupId": "even-healthcare",
+   "name": "Alessandro Ialongo",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "managed care",
+    "healthcare operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Even Healthcare.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/even-healthcare-raises-50m-in-series-b-round-led-by-khosla-ventures"
+   ]
+  },
+  {
+   "id": "rajat-jain",
+   "startupId": "sunfox-technologies",
+   "name": "Rajat Jain",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "medtech",
+    "cardiac diagnostics"
+   ],
+   "location": "Dehradun",
+   "bio": "Co-founder of Sunfox Technologies, founded in 2016.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/med-tech-startup-sunfox-technologies-raises-7-mn-in-series-a-round-12633059"
+   ]
+  },
+  {
+   "id": "arpit-jain",
+   "startupId": "sunfox-technologies",
+   "name": "Arpit Jain",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "medtech",
+    "cardiac diagnostics"
+   ],
+   "location": "Dehradun",
+   "bio": "Co-founder of Sunfox Technologies.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/snippets/med-tech-startup-sunfox-technologies-raises-7-mn-in-series-a-round-12633059"
+   ]
+  },
+  {
+   "id": "raksheet-jain",
+   "startupId": "aignosis",
+   "name": "Raksheet Jain",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "AI screening",
+    "healthtech"
+   ],
+   "location": "Jaipur",
+   "bio": "Co-founded Aignosis in 2024.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/aignosis/"
+   ]
+  },
+  {
+   "id": "divyansh-mangal",
+   "startupId": "aignosis",
+   "name": "Divyansh Mangal",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "AI screening",
+    "healthtech"
+   ],
+   "location": "Jaipur",
+   "bio": "Co-founded Aignosis in 2024.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/aignosis/"
+   ]
+  },
+  {
+   "id": "vidur-mahajan",
+   "startupId": "carpl-ai",
+   "name": "Vidur Mahajan",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "Lokmanya Tilak Municipal Medical College",
+     "degree": "MBBS",
+     "year": null
+    },
+    {
+     "school": "Wharton School, University of Pennsylvania",
+     "degree": "MBA, Healthcare Management",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Mahajan Imaging",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "radiology AI",
+    "healthtech"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Physician-MBA founder and CEO of CARPL.ai, incubated at Mahajan Imaging and Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://dealroom.co/news/140729-carpl-ai-raises-10m-series-a-led-by-ifc-for-medical-imaging-ai/",
+    "https://dealdecoded.substack.com/p/decoded-carplais-global-health-tech"
+   ]
+  },
+  {
+   "id": "tanay-lohia",
+   "startupId": "mandrake-bio",
+   "name": "Tanay Lohia",
+   "role": "Founder and Chief Editing Officer",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "protein design",
+    "gene editing"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Mandrake Bio.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://x.com/GrishinRobotics/status/2079294651249627177"
+   ]
+  },
+  {
+   "id": "kutubuddin-molla",
+   "startupId": "mandrake-bio",
+   "name": "Kutubuddin Molla",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "gene editing",
+    "plant biology"
+   ],
+   "location": "Bengaluru",
+   "bio": "Dr Kutubuddin Molla is a co-founder of Mandrake Bio.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://x.com/GrishinRobotics/status/2079294651249627177"
+   ]
+  },
+  {
+   "id": "pranav-bajaj",
+   "startupId": "medulance",
+   "name": "Pranav Bajaj",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "Shaheed Sukhdev College of Business Studies",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Zomato",
+     "role": "Business development, Delhi NCR"
+    }
+   ],
+   "expertise": [
+    "emergency care",
+    "partnerships"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder and CEO of Medulance; earlier led business development at Zomato in Delhi NCR.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/medulance-raises-%E2%82%B924-cr-to-expand-emergency-response-network/",
+    "https://www.theweekendleader.com/Success/3301/indias-uber-for-ambulances.html"
+   ]
+  },
+  {
+   "id": "ravjot-singh-arora",
+   "startupId": "medulance",
+   "name": "Ravjot Singh Arora",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "emergency care"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of Medulance.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/medulance-raises-%E2%82%B924-cr-to-expand-emergency-response-network/"
+   ]
+  },
+  {
+   "id": "abhay-agarwal",
+   "startupId": "clinics-on-cloud",
+   "name": "Abhay Agarwal",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "health kiosks",
+    "telemedicine"
+   ],
+   "location": "Pune",
+   "bio": "Founded Clinics On Cloud in 2018.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startupfox.in/article/clinics-on-cloud-raises-120-crore-from-dubai-investors-to-take-its-health-atms-abroad"
+   ]
+  },
+  {
+   "id": "priyadarshi-mohapatra",
+   "startupId": "curebay",
+   "name": "Priyadarshi Mohapatra",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "rural healthcare"
+   ],
+   "location": "Bhubaneswar",
+   "bio": "Co-founder and CEO of CureBay.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/buzz/curebay-bags-%E2%82%B9100-cr-to-scale-rural-clinics-network-enhance-ai-screening-offerings/"
+   ]
+  },
+  {
+   "id": "shashank-nd",
+   "startupId": "cent",
+   "name": "Shashank ND",
+   "role": "Founder and Board Chair",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Practo",
+     "role": "Co-founder"
+    },
+    {
+     "company": "OneFlow Holdings",
+     "role": "Founder"
+    }
+   ],
+   "expertise": [
+    "health platforms",
+    "consumer internet"
+   ],
+   "location": "Bengaluru",
+   "bio": "Practo co-founder who founded Cent in 2025.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/healthtech-startup-cent-raises-15-million-in-series-a"
+   ]
+  },
+  {
+   "id": "anshul-khandelwal",
+   "startupId": "cent",
+   "name": "Anshul Khandelwal",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Ola Electric",
+     "role": "Chief Marketing Officer"
+    }
+   ],
+   "expertise": [
+    "marketing",
+    "consumer brands"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Cent; former CMO of Ola Electric.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/healthtech-startup-cent-raises-15-million-in-series-a"
+   ]
+  },
+  {
+   "id": "arpit-garg",
+   "startupId": "cent",
+   "name": "Arpit Garg",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Lenskart",
+     "role": "Product head"
+    }
+   ],
+   "expertise": [
+    "product",
+    "consumer health"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Cent; former product head at Lenskart.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://yourstory.com/2026/10/healthtech-startup-cent-raises-15-million-in-series-a"
+   ]
+  },
+  {
+   "id": "dhruv-gupta",
+   "startupId": "orange-health-labs",
+   "name": "Dhruv Gupta",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "consumer tech",
+    "diagnostics"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Orange Health Labs, with earlier exits to Practo and HT Media.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://lapaasvoice.com/startup/orange-health-labs/"
+   ]
+  },
+  {
+   "id": "tarun-bhambra",
+   "startupId": "orange-health-labs",
+   "name": "Tarun Bhambra",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "diagnostics"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Orange Health Labs.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://lapaasvoice.com/startup/orange-health-labs/"
+   ]
+  },
+  {
+   "id": "jayant-paleti",
+   "startupId": "darwinbox",
+   "name": "Jayant Paleti",
+   "role": "Co-founder and Co-CEO",
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": "B.Tech",
+     "year": null
+    },
+    {
+     "school": "IIM Lucknow",
+     "degree": "MBA, Finance",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Ernst & Young",
+     "role": null
+    },
+    {
+     "company": "Deloitte",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "HR tech",
+    "enterprise SaaS"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of Darwinbox.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/hrtech-unicorn-darwinbox-secures-follow-on-investment-from-teachers-venture-growth-12536429",
+    "https://startuptalky.com/darwinbox-success-story/",
+    "https://inc42.com/startups/darwinbox-growth-story/"
+   ]
+  },
+  {
+   "id": "chaitanya-peddi",
+   "startupId": "darwinbox",
+   "name": "Chaitanya Peddi",
+   "role": "Co-founder and Co-CEO",
+   "education": [
+    {
+     "school": "XLRI Jamshedpur",
+     "degree": "MBA, Human Resources",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Ernst & Young",
+     "role": "Consultant"
+    },
+    {
+     "company": "Verizon",
+     "role": "Product development analyst"
+    }
+   ],
+   "expertise": [
+    "HR tech",
+    "enterprise SaaS"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of Darwinbox.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/hrtech-unicorn-darwinbox-secures-follow-on-investment-from-teachers-venture-growth-12536429",
+    "https://startuptalky.com/darwinbox-success-story/"
+   ]
+  },
+  {
+   "id": "rohit-chennamaneni",
+   "startupId": "darwinbox",
+   "name": "Rohit Chennamaneni",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "Vellore Institute of Technology",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "IIM Lucknow",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "McKinsey & Company",
+     "role": null
+    },
+    {
+     "company": "Google",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "HR tech",
+    "enterprise SaaS"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of Darwinbox.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/hrtech-unicorn-darwinbox-secures-follow-on-investment-from-teachers-venture-growth-12536429",
+    "https://startuptalky.com/darwinbox-success-story/",
+    "https://inc42.com/startups/darwinbox-growth-story/"
+   ]
+  },
+  {
+   "id": "nishant-singh",
+   "startupId": "businessnext",
+   "name": "Nishant Singh",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "banking software",
+    "CRM"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founder and CEO of BUSINESSNEXT.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/businessnext-raises-40-million-from-servicenow-ventures-at-700-million-valuation-12190095"
+   ]
+  },
+  {
+   "id": "ritesh-singh-chandel",
+   "startupId": "arivihan",
+   "name": "Ritesh Singh Chandel",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIT Roorkee",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "edtech",
+    "AI tutoring"
+   ],
+   "location": "Indore",
+   "bio": "IIT Roorkee alumnus and co-founder of Arivihan.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.business-standard.com/amp/companies/start-ups/arivihan-raises-10-million-to-expand-ai-powered-learning-platform-126092901323_1.html"
+   ]
+  },
+  {
+   "id": "sonu-kumar-prashant",
+   "startupId": "arivihan",
+   "name": "Sonu Kumar Prashant",
+   "role": "Co-founder and CTO",
+   "education": [
+    {
+     "school": "IIT Roorkee",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "edtech",
+    "engineering"
+   ],
+   "location": "Indore",
+   "bio": "IIT Roorkee alumnus and co-founder and CTO of Arivihan.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startupfox.in/founders/sonu-kumar-prashant"
+   ]
+  },
+  {
+   "id": "arpit-mittal",
+   "startupId": "speakx",
+   "name": "Arpit Mittal",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "Vellore Institute of Technology",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Roofpik",
+     "role": "Founder"
+    },
+    {
+     "company": "goFlatmates",
+     "role": "Co-founder and CTO"
+    }
+   ],
+   "expertise": [
+    "edtech",
+    "consumer apps"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founded Yellow Class, which became SpeakX, and is its CEO.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://inc42.com/company/speakx/",
+    "https://inc42.com/person/arpitmittal4/"
+   ]
+  },
+  {
+   "id": "karun-tadepalli",
+   "startupId": "bytexl",
+   "name": "Karun Tadepalli",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "University of Texas at Dallas",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "edtech",
+    "skilling"
+   ],
+   "location": "Dallas, US",
+   "bio": "Co-founder and CEO of byteXL with his brother Sricharan.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://indianstartupnews.com/funding/the-michael-susan-dell-foundation-kalaari-elevar-invest-9-million-in-bytexl-12635136",
+    "https://www.crunchbase.com/person/karun-tadepalli",
+    "https://bytexl.ai/about-us"
+   ]
+  },
+  {
+   "id": "sricharan-tadepalli",
+   "startupId": "bytexl",
+   "name": "Sricharan Tadepalli",
+   "role": "Co-founder and CSO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "edtech",
+    "skilling"
+   ],
+   "location": "Hyderabad",
+   "bio": "Co-founder of byteXL with his brother Karun.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.crunchbase.com/organization/bytexl",
+    "https://entrackr.com/snippets/edtech-startup-bytexl-raises-9-mn-in-funding-round-led-by-elevar-equity-12632385"
+   ]
+  },
+  {
+   "id": "aman-priyadarshi",
+   "startupId": "plazza",
+   "name": "Aman Priyadarshi",
+   "role": "Founder and CEO",
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Zomato",
+     "role": "Leadership roles in India, Turkey and UAE"
+    },
+    {
+     "company": "Kenko Health",
+     "role": "Product lead"
+    }
+   ],
+   "expertise": [
+    "quick commerce",
+    "product"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founded Plazza in 2024 after leadership roles at Zomato and Kenko Health.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://tracxn.com/d/companies/plazza/__v8JzPZitd2E7PWwvge2QB_Ei1-1B1BIEcPbeH_EWM-o"
+   ]
+  },
+  {
+   "id": "nitin-verma",
+   "startupId": "instaastro",
+   "name": "Nitin Verma",
+   "role": "Founder and CEO",
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": "B.Tech",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "DByDx Software",
+     "role": null
+    },
+    {
+     "company": "Edureka",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "consumer apps",
+    "astrology platforms"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founded InstaAstro in 2021.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://entrackr.com/news/instaastro-raises-12-mn-in-series-a-round-12442163",
+    "https://www.siliconindia.com/news/general/from-engineer-to-entrepreneur-an-astrologers-prediction-changed-everything-nid-225817-cid-1.html"
+   ]
+  },
+  {
+   "id": "aniket-shah",
+   "startupId": "swish",
+   "name": "Aniket Shah",
+   "role": "Co-founder and CEO",
+   "education": [
+    {
+     "school": "IIT Kharagpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Citi",
+     "role": null
+    },
+    {
+     "company": "Meesho",
+     "role": null
+    }
+   ],
+   "expertise": [
+    "food delivery",
+    "operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Swish.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://x.com/aniketshah30",
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://x.com/aniketshah30",
+    "https://justswish.in/blog/swish-series-b",
+    "https://businesssuccesselites.com/startup-story/swish-the-ten-minute-delivery-startup-story/"
+   ]
+  },
+  {
+   "id": "ujjwal-sukheja",
+   "startupId": "swish",
+   "name": "Ujjwal Sukheja",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "food delivery",
+    "operations"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Swish.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://www.dealstreetasia.com/stories/swish-bertelsmann-india-494780"
+   ]
+  },
+  {
+   "id": "sourajit-basu",
+   "startupId": "utsav-app",
+   "name": "Sourajit Basu",
+   "role": "Co-founder and CEO",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "consumer apps",
+    "devotion platforms"
+   ],
+   "location": "Kolkata",
+   "bio": "Co-founder and CEO of Utsav.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://x.com/SourajitBasu4",
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://utsavapp.in/about-us",
+    "https://x.com/SourajitBasu4"
+   ]
+  },
+  {
+   "id": "ankita-de",
+   "startupId": "utsav-app",
+   "name": "Ankita De",
+   "role": "Co-founder",
+   "education": [],
+   "pastCompanies": [],
+   "expertise": [
+    "consumer apps",
+    "devotion platforms"
+   ],
+   "location": "Kolkata",
+   "bio": "Co-founder of Utsav.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://startupfox.in/founders/ankita-de"
+   ]
+  },
+  {
+   "id": "annanya-sarthak",
+   "startupId": "awign",
+   "name": "Annanya Sarthak",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Ropar",
+     "degree": "B.Tech, Mechanical Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "gig workforce",
+    "marketplaces"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Awign; remains on the board after Mynavi took a majority stake.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://theinvincibleindia.in/awign-deep-dive/?amp=1",
+    "https://www.ciol.com/startup-circle-awign-shaping-gig-economy-2022/"
+   ]
+  },
+  {
+   "id": "gurpreet-singh",
+   "startupId": "awign",
+   "name": "Gurpreet Singh",
+   "role": "Co-founder",
+   "education": [
+    {
+     "school": "IIT Ropar",
+     "degree": "B.Tech, Computer Science",
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "expertise": [
+    "gig workforce",
+    "marketplaces"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Awign; remains on the board after Mynavi took a majority stake.",
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "sources": [
+    "https://theinvincibleindia.in/awign-deep-dive/?amp=1",
+    "https://www.ciol.com/startup-circle-awign-shaping-gig-economy-2022/"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Confido Health",
+   "reason": "New York-based US company; Indian VCs invested but no India base found"
+  },
+  {
+   "name": "MESA School",
+   "reason": "Offline business school, not a tech product company"
+  },
+  {
+   "name": "Bioscan Research",
+   "reason": "Medical-device maker with conflicting city (Mumbai or Ahmedabad) and no official site or engineering hiring confirmed"
+  },
+  {
+   "name": "HomeRun",
+   "reason": "News names a Bengaluru construction-materials delivery startup but its official website could not be found (homerun.in is an unrelated pre-launch company)"
+  }
+ ]
+}

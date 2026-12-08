@@ -1,0 +1,1520 @@
+{
+ "startups": [
+  {
+   "teamSize": 6,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "id": "isomorph",
+   "name": "Isomorph",
+   "website": "https://isomorph.ai",
+   "domain": "isomorph.ai",
+   "oneLiner": "Platform that lets IT teams govern apps and agents built by employees with AI coding tools, deployed in the customer's own cloud.",
+   "sector": "AI",
+   "tags": [
+    "AI governance",
+    "Enterprise",
+    "Agents"
+   ],
+   "city": "Bengaluru",
+   "founded": 2026,
+   "stage": "Seed",
+   "fundingNote": "$3.5M seed led by RTP Global with TechU Ventures (2026)",
+   "whyWorkHere": "Engineers build a platform that tests, deploys and secures employee-built apps inside enterprise clouds.",
+   "sources": [
+    "https://isomorph.ai",
+    "https://techfundingnews.com/isomorph-raises-3-5m-employee-built-ai-apps/",
+    "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "Hugging Face",
+    "Mixture-of-Experts models"
+   ],
+   "careersUrl": "https://soket.ai/careers/jobs",
+   "genericEmails": [
+    "connect@soket.ai",
+    "partnerships@soket.ai"
+   ],
+   "id": "soket-ai",
+   "name": "Soket AI",
+   "website": "https://soket.ai",
+   "domain": "soket.ai",
+   "oneLiner": "Research lab building open and enterprise foundation models and agents, including the EKA-1 model.",
+   "sector": "AI",
+   "tags": [
+    "LLMs",
+    "Foundation models",
+    "Indic languages",
+    "Agents"
+   ],
+   "city": "Bengaluru",
+   "founded": 2019,
+   "stage": "Seed",
+   "fundingNote": "$27M seed led by the IndiaAI Mission with Bajaj Finance, Pennant Technologies, Finvolve and India Accelerator (2026)",
+   "whyWorkHere": "Trains open-weights models such as the 26.3B-parameter EKA-1 on 1,536 H100 GPUs, with a 120B+ model in training.",
+   "sources": [
+    "https://soket.ai",
+    "https://officechai.com/startups/65519/",
+    "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "info@neuralgarage.com"
+   ],
+   "id": "neuralgarage",
+   "name": "NeuralGarage",
+   "website": "https://neuralgarage.com",
+   "domain": "neuralgarage.com",
+   "oneLiner": "Generative AI video tools for lip sync dubbing (VisualDub) and facial expression editing (DRAMA).",
+   "sector": "Media",
+   "tags": [
+    "Generative AI",
+    "Video",
+    "Dubbing"
+   ],
+   "city": "Bengaluru",
+   "founded": 2021,
+   "stage": "Series A",
+   "fundingNote": "$3M Series A led by Navam Capital, co-led by Exfinity Ventures (2026)",
+   "whyWorkHere": "Engineers work on AI video models used by film studios and ad agencies, with about 60 to 65 percent of new funds going to research, engineering and product.",
+   "sources": [
+    "https://neuralgarage.com/",
+    "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "hello@ripik.ai"
+   ],
+   "id": "ripik-ai",
+   "name": "Ripik.ai",
+   "website": "https://www.ripik.ai",
+   "domain": "ripik.ai",
+   "oneLiner": "Vision AI agents that monitor plant cameras in heavy industries such as metals, mining and cement.",
+   "sector": "AI",
+   "tags": [
+    "Computer vision",
+    "Industrial AI",
+    "Edge AI"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2022,
+   "stage": "Series B",
+   "fundingNote": "$14M Series B led by Gaja Capital with Accel and Force Ventures (2026)",
+   "whyWorkHere": "Builds vision models and edge deployments for factories, with plans to extend into digital twins and robotics.",
+   "sources": [
+    "https://www.ripik.ai",
+    "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.aidenai.com/careers/",
+   "genericEmails": [],
+   "id": "aidenai",
+   "name": "AidenAI",
+   "website": "https://www.aidenai.com",
+   "domain": "aidenai.com",
+   "oneLiner": "Enterprise AI builder company that builds and runs AI agents and modernises legacy technology for businesses.",
+   "sector": "AI",
+   "tags": [
+    "Enterprise AI",
+    "Agents",
+    "Legacy modernisation"
+   ],
+   "city": "Hyderabad",
+   "founded": 2023,
+   "stage": "Series A",
+   "fundingNote": "$32M Series A led by A91 Partners (2026), its first institutional round",
+   "whyWorkHere": "Builds an AI Builder Platform and plans to hire over 1,000 AI engineers by end of 2027 through a Builder Academy in Hyderabad and Princeton.",
+   "sources": [
+    "https://www.aidenai.com",
+    "https://analyticsindiamag.com/ai-news/aidenai-raises-32-million-in-series-a-funding-led-by-a91-partners"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "eBPF",
+    "Knowledge graphs",
+    "Nearest neighbour search"
+   ],
+   "careersUrl": "https://www.matters.ai/careers",
+   "genericEmails": [
+    "hello@matters.ai"
+   ],
+   "id": "matters-ai",
+   "name": "Matters.AI",
+   "website": "https://www.matters.ai",
+   "domain": "matters.ai",
+   "oneLiner": "Data security platform sold as an AI Security Engineer for Data, covering discovery, monitoring and response across cloud, SaaS and endpoints.",
+   "sector": "AI",
+   "tags": [
+    "Data security",
+    "Cybersecurity",
+    "Enterprise"
+   ],
+   "city": "Bengaluru",
+   "founded": null,
+   "stage": "Seed",
+   "fundingNote": "$12M pre-Series A led by Tanglin Venture Partners (2026); $18.25M raised in total",
+   "whyWorkHere": "Engineers work on data lineage, eBPF-based tracking and detection of data misuse across enterprise environments.",
+   "sources": [
+    "https://www.matters.ai",
+    "https://kalaari.substack.com/p/mattersai-raises-indias-largest-cybersecurity"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://humynlabs.ai/careers",
+   "genericEmails": [],
+   "id": "humyn-labs",
+   "name": "Humyn Labs",
+   "website": "https://humynlabs.ai",
+   "domain": "humynlabs.ai",
+   "oneLiner": "Physical AI company that turns real-world work footage into labeled training data for robotics and AI labs and tests robots in deployment.",
+   "sector": "AI",
+   "tags": [
+    "Physical AI",
+    "Robotics",
+    "Training data"
+   ],
+   "city": "Bengaluru",
+   "founded": 2026,
+   "stage": "Series A",
+   "fundingNote": "$47M Series A: $26M equity led by Accel and $21M venture debt led by Lighthouse Canton (2026)",
+   "whyWorkHere": "Builds capture hardware, labeling pipelines and benchmarks that supply training data for physical AI models.",
+   "sources": [
+    "https://humynlabs.ai/blog/humyn-labs-raises-47m-series-a-to-scale-physical-ai",
+    "https://theaiinsider.tech/2026/11/18/indias-humyn-labs-raises-47m-in-series-a-funding-to-expand-physical-ai-training-and-deployment-services/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://counton.ai/careers",
+   "genericEmails": [
+    "solutions@counton.ai"
+   ],
+   "id": "countai",
+   "name": "CountAI",
+   "website": "https://counton.ai",
+   "domain": "counton.ai",
+   "oneLiner": "Industrial AI vision systems for factories, starting with Knit-i fabric defect inspection on circular knitting machines.",
+   "sector": "AI",
+   "tags": [
+    "Computer vision",
+    "Industrial AI",
+    "Textiles",
+    "Embedded"
+   ],
+   "city": "Coimbatore",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "Rs 10 crore (about $1M) seed led by Equirus InnovateX Fund (2026)",
+   "whyWorkHere": "Roles on its careers page cover embedded AI boards, camera hardware and mechanical design for factory inspection products.",
+   "sources": [
+    "https://counton.ai/careers",
+    "https://dealroom.co/news/173297-industrial-ai-startup-countai-raises-1-06m-seed-to-scale-beyond-textiles/",
+    "https://entrackr.com/snippets/equirus-innovatex-fund-leads-rs-10-cr-seed-round-in-deep-tech-startup-countai-12816386"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "Numerical weather prediction",
+    "Machine learning",
+    "Remote sensing"
+   ],
+   "careersUrl": "https://misteo.co/about#careers",
+   "genericEmails": [],
+   "id": "misteo",
+   "name": "mistEO",
+   "website": "https://misteo.co",
+   "domain": "misteo.co",
+   "oneLiner": "Climate intelligence platform with its own weather forecasting model, Indra, for banks, insurers, agriculture and defence.",
+   "sector": "Climate",
+   "tags": [
+    "Weather forecasting",
+    "Climate risk",
+    "Geospatial"
+   ],
+   "city": "Thiruvananthapuram",
+   "founded": 2019,
+   "stage": "Seed",
+   "fundingNote": "Rs 18 crore (about $1.9M) seed led by MGF-Kavachh with Seafund (2026)",
+   "whyWorkHere": "Engineers work on 1 to 3 km weather prediction models, ML correction layers and nowcasting from radar and satellite data.",
+   "sources": [
+    "https://misteo.co",
+    "https://dailyaibrief.com/news/misteo-raises-18-crore-ai-weather-forecasting-Oy8VUm6D"
+   ]
+  },
+  {
+   "teamSize": 58,
+   "stack": [
+    "vLLM",
+    "TensorRT",
+    "Triton",
+    "CUDA",
+    "Hugging Face Transformers",
+    "AWS",
+    "Google Cloud",
+    "Azure"
+   ],
+   "careersUrl": null,
+   "genericEmails": [],
+   "id": "simplismart",
+   "name": "Simplismart",
+   "website": "https://www.simplismart.ai",
+   "domain": "simplismart.ai",
+   "oneLiner": "AI inference and deployment platform that tunes how models run on GPUs across cloud, VPC and on-prem.",
+   "sector": "AI",
+   "tags": [
+    "AI inference",
+    "MLOps",
+    "GPUs",
+    "LLMs"
+   ],
+   "city": "Bengaluru",
+   "founded": 2022,
+   "stage": "Series B",
+   "fundingNote": "$14M Series B led by Dallas Venture Capital with Nvidia, Accel, Shastra VC and Micromax (2026); $7M Series A led by Accel (2024)",
+   "whyWorkHere": "Works on inference runtime optimisation such as custom CUDA kernels, quantization and speculative decoding.",
+   "sources": [
+    "https://www.simplismart.ai",
+    "https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://live2.ai/careers",
+   "genericEmails": [],
+   "id": "live2-ai",
+   "name": "Live2.ai",
+   "website": "https://live2.ai",
+   "domain": "live2.ai",
+   "oneLiner": "AI platform that monitors social conversations about brands and turns them into marketing and shoppable content.",
+   "sector": "AI",
+   "tags": [
+    "Social listening",
+    "Social commerce",
+    "AI agents"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Series A",
+   "fundingNote": "Rs 130 crore (about $13.7M) pre-Series B led by IvyCap Ventures (2026)",
+   "whyWorkHere": "Builds eight AI agents and a social content intelligence platform, with hiring planned in engineering and data science.",
+   "sources": [
+    "https://live2.ai",
+    "https://indianstartupnews.com/funding/xelpmoc-incubated-live2ai-raises-rs-130-crore-to-build-ai-agents-for-social-commerce-12757884"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://glance.com/careers",
+   "genericEmails": [],
+   "id": "glance",
+   "name": "Glance",
+   "website": "https://glance.com",
+   "domain": "glance.com",
+   "oneLiner": "InMobi-backed consumer AI shopping platform that recommends and buys products via AI agents on phones and connected TVs.",
+   "sector": "Consumer",
+   "tags": [
+    "AI shopping",
+    "Agents",
+    "Consumer apps"
+   ],
+   "city": "Bengaluru",
+   "founded": 2019,
+   "stage": "Series C+",
+   "fundingNote": "Undisclosed strategic investment from L Catterton (Oct 2026); $145M from Google and Mithril Capital (2020)",
+   "whyWorkHere": "Builds a consumer AI shopping agent and feed that runs on smartphones and connected TVs.",
+   "sources": [
+    "https://glance.com",
+    "https://en.wikipedia.org/wiki/Glance_(company)",
+    "https://india.entrepreneur.com/business-news/l-catterton-makes-strategic-investment-in-inmobi-backed-glance"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "id": "karta-ai",
+   "name": "Karta AI",
+   "website": "https://www.getkarta.ai",
+   "domain": "getkarta.ai",
+   "oneLiner": "Voice AI agents that handle inbound customer calls for banks, lenders, fintechs and insurers, with chat and WhatsApp support.",
+   "sector": "AI",
+   "tags": [
+    "Voice AI",
+    "BFSI",
+    "Agents",
+    "Multilingual"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "$3M seed led by PeerCapital and Cedar Hill Capital with Wyser VC, CDM Capital and Seedstars (2026)",
+   "whyWorkHere": "Builds a low-latency voice platform with Hinglish support plus agent testing and observability tools, with funds going to engineering hiring.",
+   "sources": [
+    "https://www.getkarta.ai/",
+    "https://indianstartupnews.com/funding/voice-ai-startup-karta-ai-raises-3-million-in-seed-funding-led-by-peercapital-and-cedar-hill-12738027"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.shamrockus.ai/careers",
+   "genericEmails": [],
+   "id": "shamrock-ai",
+   "name": "Shamrock AI",
+   "website": "https://www.shamrockus.ai",
+   "domain": "shamrockus.ai",
+   "oneLiner": "Agentic assurance platform that tests and validates business processes in enterprise ERP systems, starting with SAP migrations.",
+   "sector": "AI",
+   "tags": [
+    "Agentic assurance",
+    "Enterprise software",
+    "SAP",
+    "Knowledge graph"
+   ],
+   "city": "Shillong",
+   "founded": 2026,
+   "stage": "Seed",
+   "fundingNote": "$5M seed led by Endiya Partners with Capria Ventures (2026)",
+   "whyWorkHere": "Engineers build AI agents and an enterprise business knowledge graph for validating SAP S/4HANA migrations; 70 to 80 percent of staff are expected to be in India.",
+   "sources": [
+    "https://www.shamrockus.ai/about",
+    "https://indianstartupnews.com/funding/enterprise-ai-startup-shamrock-ai-raises-5-million-in-seed-funding-led-by-endiya-partners-12678494"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "Android SDK",
+    "iOS SDK",
+    "Web SDK"
+   ],
+   "careersUrl": "https://www.revrag.ai/careers",
+   "genericEmails": [],
+   "id": "revrag-ai",
+   "name": "RevRag.AI",
+   "website": "https://www.revrag.ai",
+   "domain": "revrag.ai",
+   "oneLiner": "In-app AI agents for banks, lenders, fintechs and insurers that handle onboarding, sales and support.",
+   "sector": "AI",
+   "tags": [
+    "In-app agents",
+    "BFSI",
+    "Voice AI",
+    "SDKs"
+   ],
+   "city": "Bengaluru",
+   "founded": 2022,
+   "stage": "Seed",
+   "fundingNote": "$2.5M seed led by Accion Ventures with Cedar Hill Capital, Wyser and Venture Catalysts (2026); $600K pre-seed led by Powerhouse Ventures (2024)",
+   "whyWorkHere": "Builds agents embedded in banking apps through Android, iOS and Web SDKs, with voice and WhatsApp continuation.",
+   "sources": [
+    "https://www.revrag.ai",
+    "https://entrackr.com/snippets/enterprise-ai-startup-revrag-ai-raises-25-mn-in-seed-round-12674070"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://desible.ai/careers",
+   "genericEmails": [
+    "contact@desible.ai"
+   ],
+   "id": "desible-ai",
+   "name": "Desible.ai",
+   "website": "https://desible.ai",
+   "domain": "desible.ai",
+   "oneLiner": "Voice AI and workflow agents for banking, financial services and insurance companies across voice, WhatsApp, SMS and email.",
+   "sector": "AI",
+   "tags": [
+    "Voice AI",
+    "BFSI",
+    "Workflow agents"
+   ],
+   "city": "Bengaluru",
+   "founded": 2025,
+   "stage": "Seed",
+   "fundingNote": "Rs 32 crore (about $3.3M) seed-plus led by Prime Venture Partners with Invention Engine (2026)",
+   "whyWorkHere": "Builds agentic workflows for collections, underwriting and claims, integrated with telephony, CRMs and ERPs.",
+   "sources": [
+    "https://desible.ai",
+    "https://dealroom.co/news/160545-desible-ai-raises-3-31m-seed-to-automate-bfsi-workflows-with-ai-agents/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://forms.gle/mjgrEvqrRo25ut46A",
+   "genericEmails": [],
+   "id": "dialflo",
+   "name": "Dialflo",
+   "website": "https://www.dialflo.ai",
+   "domain": "dialflo.ai",
+   "oneLiner": "AI-first contact centre platform that pairs voice AI agents with human experts and charges per resolved call.",
+   "sector": "AI",
+   "tags": [
+    "Voice AI",
+    "Contact centre",
+    "Agents"
+   ],
+   "city": "Bengaluru",
+   "founded": 2024,
+   "stage": "Seed",
+   "fundingNote": "Rs 1.7 crore (about $178K) first round led by AJVC with angels (2026)",
+   "whyWorkHere": "Builds voice agents and an attribution engine that tracks AI and human contributions; engineering and AI hiring is planned.",
+   "sources": [
+    "https://www.dialflo.ai",
+    "https://indianstartupnews.com/funding/ai-contact-centre-startup-dialflo-raises-rs-17-crore-in-funding-led-by-ajvc-12519088"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://navana.ai/careers",
+   "genericEmails": [
+    "sales@navanatech.in"
+   ],
+   "id": "navana-ai",
+   "name": "Navana.ai",
+   "website": "https://navana.ai",
+   "domain": "navana.ai",
+   "oneLiner": "Voice AI for Indian enterprises with proprietary speech models for 12 Indian languages and 45 dialects, sold mainly to banks and insurers.",
+   "sector": "AI",
+   "tags": [
+    "Voice AI",
+    "Speech models",
+    "Indic languages",
+    "BFSI"
+   ],
+   "city": "Mumbai",
+   "founded": 2018,
+   "stage": "Series A",
+   "fundingNote": "Rs 40 crore (about $4.2M) Series A led by Ronnie Screwvala with Antler India and others (2026)",
+   "whyWorkHere": "Trains in-house speech models (Bodhi) and builds an AI contact centre and an automated evaluation platform.",
+   "sources": [
+    "https://navana.ai",
+    "https://inc42.com/buzz/navana-ai-raises-%E2%82%B940-cr-to-scale-voice-ai-platform/"
+   ]
+  },
+  {
+   "teamSize": 214,
+   "stack": [],
+   "careersUrl": "https://www.truefan.ai/careers",
+   "genericEmails": [
+    "customersupport@true-fan.in"
+   ],
+   "id": "truefan-ai",
+   "name": "TrueFan AI",
+   "website": "https://www.truefan.ai",
+   "domain": "truefan.ai",
+   "oneLiner": "Enterprise AI video platform for personalised videos, lip-synced translation and real-time avatar agents.",
+   "sector": "AI",
+   "tags": [
+    "Generative video",
+    "Avatars",
+    "Enterprise"
+   ],
+   "city": "Delhi NCR",
+   "founded": 2020,
+   "stage": null,
+   "fundingNote": "Bajaj Finance took a 5% stake via Finserv Intelligence, amount undisclosed (Sept 2026); Inc42 lists $14.3M raised across 3 rounds",
+   "whyWorkHere": "Works on multilingual video generation and real-time avatars with under 500 ms latency.",
+   "sources": [
+    "https://www.truefan.ai",
+    "https://inc42.com/company/truefan-ai/"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Perpule",
+     "role": "Co-founder"
+    },
+    {
+     "company": "Amazon",
+     "role": "Employee after Perpule acquisition"
+    }
+   ],
+   "email": null,
+   "id": "saketh-bsv",
+   "startupId": "isomorph",
+   "name": "Saketh BSV",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "retail tech",
+    "enterprise software",
+    "AI apps"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Isomorph in 2026 after co-founding Perpule, which Amazon acquired in 2021.",
+   "sources": [
+    "https://techfundingnews.com/isomorph-raises-3-5m-employee-built-ai-apps/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Ola",
+     "role": "EV strategy and international expansion"
+    },
+    {
+     "company": "Visa",
+     "role": "Corporate development"
+    },
+    {
+     "company": "Tencent",
+     "role": "Investor"
+    }
+   ],
+   "email": null,
+   "id": "pranay-reddy",
+   "name": "Pranay Reddy",
+   "startupId": "isomorph",
+   "role": "Co-founder",
+   "expertise": [
+    "strategy",
+    "corporate development",
+    "tech investing"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Isomorph in 2026; previously worked at Ola, Visa and Tencent.",
+   "sources": [
+    "https://techfundingnews.com/isomorph-raises-3-5m-employee-built-ai-apps/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "Indian Institute of Science (IISc)",
+     "degree": null,
+     "year": 2018
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Smart Cities Mission (MoHUA)",
+     "role": "Data scientist"
+    }
+   ],
+   "email": null,
+   "id": "abhishek-upperwal",
+   "startupId": "soket-ai",
+   "name": "Abhishek Upperwal",
+   "role": "Founder and CEO",
+   "expertise": [
+    "foundation models",
+    "data science",
+    "Indic AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Incorporated Soket Labs in 2019 after working as a data scientist with the Smart Cities Mission.",
+   "sources": [
+    "https://officechai.com/startups/65519/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "mandar-natekar",
+   "startupId": "neuralgarage",
+   "name": "Mandar Natekar",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "generative AI",
+    "video"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of NeuralGarage, which was founded in 2021.",
+   "sources": [
+    "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Delhi",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "IIM Calcutta",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "McKinsey & Company",
+     "role": "Associate Partner"
+    }
+   ],
+   "email": null,
+   "id": "pinak-dattaray",
+   "startupId": "ripik-ai",
+   "name": "Pinak Dattaray",
+   "role": "Founder",
+   "expertise": [
+    "industrial AI",
+    "computer vision",
+    "operations"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founded Ripik.ai in 2022 after working as an Associate Partner at McKinsey.",
+   "sources": [
+    "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Infosys",
+     "role": "Senior Vice President"
+    }
+   ],
+   "email": null,
+   "id": "srinivas-kamadi",
+   "startupId": "aidenai",
+   "name": "Srinivas Kamadi",
+   "role": "Founder and CEO",
+   "expertise": [
+    "enterprise AI",
+    "IT services"
+   ],
+   "location": "Princeton, NJ",
+   "bio": "Founded AidenAI in 2023; previously a Senior Vice President at Infosys.",
+   "sources": [
+    "https://analyticsindiamag.com/ai-news/aidenai-raises-32-million-in-series-a-funding-led-by-a91-partners"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Observe.AI",
+     "role": "Founding engineer"
+    }
+   ],
+   "email": null,
+   "id": "keshava-murthy",
+   "startupId": "matters-ai",
+   "name": "Keshava Murthy",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "enterprise AI",
+    "data security"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Matters.AI; earlier a founding engineer at Observe.AI.",
+   "sources": [
+    "https://kalaari.substack.com/p/mattersai-raises-indias-largest-cybersecurity"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Roorkee",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Observe.AI",
+     "role": "Founding engineer"
+    }
+   ],
+   "email": null,
+   "id": "harsh-sahu",
+   "startupId": "matters-ai",
+   "name": "Harsh Sahu",
+   "role": "Co-founder",
+   "expertise": [
+    "enterprise AI",
+    "data security"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Matters.AI; earlier a founding engineer at Observe.AI.",
+   "sources": [
+    "https://kalaari.substack.com/p/mattersai-raises-indias-largest-cybersecurity",
+    "https://inc42.com/person/harsh-sahu-446916a4/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIM Ahmedabad",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "email": null,
+   "id": "manish-agarwal",
+   "startupId": "humyn-labs",
+   "name": "Manish Agarwal",
+   "role": "Co-founder",
+   "expertise": [
+    "entrepreneurship",
+    "physical AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Humyn Labs and a serial entrepreneur, an IIM Ahmedabad alumnus.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://x.com/manishdiesel",
+    "website": null,
+    "github": null
+   },
+   "sources": [
+    "https://humynlabs.ai/blog/humyn-labs-raises-47m-series-a-to-scale-physical-ai"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "The Wharton School",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "email": null,
+   "id": "ishank-gupta",
+   "startupId": "humyn-labs",
+   "name": "Ishank Gupta",
+   "role": "Co-founder",
+   "expertise": [
+    "entrepreneurship",
+    "physical AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Humyn Labs and a serial entrepreneur, a Wharton alumnus.",
+   "links": {
+    "linkedin": null,
+    "twitter": "https://x.com/ishank20",
+    "website": null,
+    "github": null
+   },
+   "sources": [
+    "https://humynlabs.ai/blog/humyn-labs-raises-47m-series-a-to-scale-physical-ai"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Madras",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Philips Healthcare",
+     "role": "Medical imaging"
+    },
+    {
+     "company": "Toyota",
+     "role": "Computer vision for autonomous driving"
+    }
+   ],
+   "email": null,
+   "id": "harshavardhan-thirupathi",
+   "startupId": "countai",
+   "name": "Harshavardhan Thirupathi",
+   "role": "Co-founder",
+   "expertise": [
+    "computer vision",
+    "industrial AI"
+   ],
+   "location": "Coimbatore",
+   "bio": "Co-founded CountAI in 2022 after working on medical imaging at Philips and autonomous driving vision at Toyota.",
+   "sources": [
+    "https://dealroom.co/news/173297-industrial-ai-startup-countai-raises-1-06m-seed-to-scale-beyond-textiles/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "samuel-john",
+   "startupId": "misteo",
+   "name": "Samuel John",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "climate intelligence",
+    "weather forecasting"
+   ],
+   "location": "Thiruvananthapuram",
+   "bio": "Co-founder of mistEO, a climate intelligence startup founded in 2019.",
+   "sources": [
+    "https://dailyaibrief.com/news/misteo-raises-18-crore-ai-weather-forecasting-Oy8VUm6D"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Oracle",
+     "role": "Engineer"
+    }
+   ],
+   "email": null,
+   "id": "amritanshu-jain",
+   "startupId": "simplismart",
+   "name": "Amritanshu Jain",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "AI inference",
+    "infrastructure"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Simplismart in 2022 after working as an engineer at Oracle.",
+   "sources": [
+    "https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Google",
+     "role": "Engineer"
+    }
+   ],
+   "email": null,
+   "id": "devansh-ghatak",
+   "startupId": "simplismart",
+   "name": "Devansh Ghatak",
+   "role": "Co-founder and CTO",
+   "expertise": [
+    "AI inference",
+    "GPU scheduling"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Simplismart in 2022 after working as an engineer at Google.",
+   "sources": [
+    "https://techcrunch.com/2026/10/27/nvidia-backs-indian-startup-helping-companies-run-ai-models-with-fewer-gpus/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "Stanford University",
+     "degree": "Graduate School of Business",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Maxeed Telecom Solutions",
+     "role": null
+    }
+   ],
+   "email": null,
+   "id": "j-venkat",
+   "startupId": "live2-ai",
+   "name": "J Venkat",
+   "role": "Co-founder",
+   "expertise": [
+    "social commerce",
+    "AI agents"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Live2.ai, founded in 2024.",
+   "sources": [
+    "https://indianstartupnews.com/funding/xelpmoc-incubated-live2ai-raises-rs-130-crore-to-build-ai-agents-for-social-commerce-12757884",
+    "https://inc42.com/person/jvenkat/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "neha-suyal",
+   "startupId": "live2-ai",
+   "name": "Neha Suyal",
+   "role": "Co-founder",
+   "expertise": [
+    "social commerce",
+    "AI agents"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Live2.ai, founded in 2024.",
+   "sources": [
+    "https://indianstartupnews.com/funding/xelpmoc-incubated-live2ai-raises-rs-130-crore-to-build-ai-agents-for-social-commerce-12757884"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Kanpur",
+     "degree": "B.Tech",
+     "year": null
+    },
+    {
+     "school": "Harvard Business School",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "InMobi",
+     "role": "Founder and CEO"
+    }
+   ],
+   "email": null,
+   "id": "naveen-tewari",
+   "startupId": "glance",
+   "name": "Naveen Tewari",
+   "role": "Founder and CEO",
+   "expertise": [
+    "mobile advertising",
+    "consumer AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founder and CEO of InMobi and of Glance, its AI shopping platform.",
+   "sources": [
+    "https://india.entrepreneur.com/business-news/l-catterton-makes-strategic-investment-in-inmobi-backed-glance",
+    "https://en.wikipedia.org/wiki/Glance_(company)",
+    "https://glance.com/us/about-us/leadership/naveen-tewari"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    },
+    {
+     "school": "IIM Ahmedabad",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Razorpay",
+     "role": "Executive"
+    }
+   ],
+   "email": null,
+   "id": "vijaypal-singh",
+   "startupId": "karta-ai",
+   "name": "Vijaypal Singh",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "voice AI",
+    "fintech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Karta AI in 2024 after working at Razorpay.",
+   "sources": [
+    "https://indianstartupnews.com/funding/voice-ai-startup-karta-ai-raises-3-million-in-seed-funding-led-by-peercapital-and-cedar-hill-12738027",
+    "https://www.getkarta.ai/about"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Bombay",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Razorpay",
+     "role": "Executive"
+    }
+   ],
+   "email": null,
+   "id": "abhishek-kushwaha",
+   "startupId": "karta-ai",
+   "name": "Abhishek Kushwaha",
+   "role": "Co-founder",
+   "expertise": [
+    "voice AI",
+    "fintech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Karta AI in 2024 after working at Razorpay.",
+   "sources": [
+    "https://indianstartupnews.com/funding/voice-ai-startup-karta-ai-raises-3-million-in-seed-funding-led-by-peercapital-and-cedar-hill-12738027",
+    "https://www.getkarta.ai/about"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "sarat-addanki",
+   "startupId": "shamrock-ai",
+   "name": "Sarat Addanki",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "enterprise software",
+    "SAP"
+   ],
+   "location": "Shillong",
+   "bio": "Co-founder and CEO of Shamrock AI.",
+   "sources": [
+    "https://www.shamrockus.ai/about"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "anuraag-nallapati",
+   "startupId": "shamrock-ai",
+   "name": "Anuraag Nallapati",
+   "role": "Co-founder, head of product and strategy",
+   "expertise": [
+    "product",
+    "strategy"
+   ],
+   "location": "Shillong",
+   "bio": "Co-founder of Shamrock AI, leading product and strategy.",
+   "sources": [
+    "https://www.shamrockus.ai/about",
+    "https://indianstartupnews.com/funding/enterprise-ai-startup-shamrock-ai-raises-5-million-in-seed-funding-led-by-endiya-partners-12678494"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "Galgotias University",
+     "degree": "Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Blance",
+     "role": "Founder"
+    }
+   ],
+   "email": null,
+   "id": "ashutosh-prakash-singh",
+   "startupId": "revrag-ai",
+   "name": "Ashutosh Prakash Singh",
+   "role": "Founder",
+   "expertise": [
+    "AI agents",
+    "fintech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of RevRag.AI, founded in 2022.",
+   "sources": [
+    "https://entrackr.com/snippets/enterprise-ai-startup-revrag-ai-raises-25-mn-in-seed-round-12674070",
+    "https://inc42.com/startups/how-revrag-ai-is-fixing-fragmented-journeys-of-digital-onboarding-in-bfsi-sector/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "uttam-tiwari",
+   "startupId": "desible-ai",
+   "name": "Uttam Tiwari",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "BFSI automation",
+    "voice AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Desible.ai, founded in 2025.",
+   "sources": [
+    "https://dealroom.co/news/160545-desible-ai-raises-3-31m-seed-to-automate-bfsi-workflows-with-ai-agents/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "omkar-raikar",
+   "startupId": "desible-ai",
+   "name": "Omkar Raikar",
+   "role": "Co-founder",
+   "expertise": [
+    "BFSI automation",
+    "voice AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Desible.ai, founded in 2025.",
+   "sources": [
+    "https://dealroom.co/news/160545-desible-ai-raises-3-31m-seed-to-automate-bfsi-workflows-with-ai-agents/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "IIT Kharagpur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "email": null,
+   "id": "abhishek-kumar",
+   "startupId": "dialflo",
+   "name": "Abhishek Kumar",
+   "role": "Founder",
+   "expertise": [
+    "voice AI",
+    "contact centres"
+   ],
+   "location": "Bengaluru",
+   "bio": "Speaks for Dialflo, a Bengaluru AI contact centre startup founded in 2024.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ai-contact-centre-startup-dialflo-raises-rs-17-crore-in-funding-led-by-ajvc-12519088",
+    "https://startuptalky.com/dialflo-success-story/"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "McGill University",
+     "degree": "BA, Political Science and Economics",
+     "year": null
+    },
+    {
+     "school": "Cornell Tech",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "WOI",
+     "role": "Head of product strategy"
+    },
+    {
+     "company": "BYOF Studios",
+     "role": "CEO and co-founder"
+    }
+   ],
+   "email": null,
+   "id": "raoul-nanavati",
+   "startupId": "navana-ai",
+   "name": "Raoul Nanavati",
+   "role": "Co-founder",
+   "expertise": [
+    "voice AI",
+    "speech models"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded Navana.ai in 2018 with his brother Jai.",
+   "sources": [
+    "https://inc42.com/buzz/navana-ai-raises-%E2%82%B940-cr-to-scale-voice-ai-platform/",
+    "https://yourstory.com/2019/11/tech30-navana-tech-billion-users-internet-literacy-cornell"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [
+    {
+     "school": "University of Michigan",
+     "degree": "B.E.",
+     "year": null
+    },
+    {
+     "school": "Cornell Tech",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "WOI",
+     "role": "Enterprise software engineer"
+    },
+    {
+     "company": "Elemential Labs",
+     "role": "Enterprise software engineer"
+    }
+   ],
+   "email": null,
+   "id": "jai-nanavati",
+   "startupId": "navana-ai",
+   "name": "Jai Nanavati",
+   "role": "Co-founder",
+   "expertise": [
+    "voice AI",
+    "speech models"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founded Navana.ai in 2018 with his brother Raoul.",
+   "sources": [
+    "https://inc42.com/buzz/navana-ai-raises-%E2%82%B940-cr-to-scale-voice-ai-platform/",
+    "https://yourstory.com/2019/11/tech30-navana-tech-billion-users-internet-literacy-cornell"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "email": null,
+   "id": "devender-bindal",
+   "startupId": "truefan-ai",
+   "name": "Devender Bindal",
+   "role": "Co-founder",
+   "expertise": [
+    "generative video",
+    "enterprise AI"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder of TrueFan AI; named as its grievance officer on the company site.",
+   "sources": [
+    "https://inc42.com/company/truefan-ai/",
+    "https://www.truefan.ai"
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "XEBO.ai",
+   "reason": "Dubai-based, founded in UAE in 2017; not clearly an Indian startup"
+  },
+  {
+   "name": "Firstwork",
+   "reason": "HQ reported as New York/London/San Francisco; founders ex-Deel; no confirmed India HQ or engineering base"
+  },
+  {
+   "name": "Different",
+   "reason": "San Francisco-headquartered US startup with Indian-origin founders; hiring in Bengaluru but not an Indian startup"
+  },
+  {
+   "name": "AuxoAI",
+   "reason": "San Francisco-headquartered; India hubs exist but not confirmed as main engineering base"
+  },
+  {
+   "name": "RapidCanvas",
+   "reason": "Austin, Texas HQ; founders ex-Simility; no confirmed India HQ"
+  },
+  {
+   "name": "Clueso",
+   "reason": "IIT Madras founders but Delaware-incorporated, San Francisco dateline; no source confirms India HQ or engineering base"
+  },
+  {
+   "name": "Dextr AI",
+   "reason": "US-based (San Francisco or Sunnyvale); not an Indian startup"
+  },
+  {
+   "name": "Ema",
+   "reason": "Headquartered in California with only an office in Bengaluru; not confirmed Indian"
+  },
+  {
+   "name": "Graph AI",
+   "reason": "Pleasanton, California HQ with operations in India; not confirmed Indian"
+  }
+ ]
+}

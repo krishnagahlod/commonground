@@ -1,0 +1,1223 @@
+{
+ "startups": [
+  {
+   "teamSize": 15,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "team@runable.com"
+   ],
+   "founded": 2025,
+   "id": "runable",
+   "name": "Runable",
+   "website": "https://runable.com",
+   "domain": "runable.com",
+   "oneLiner": "AI agent platform that builds websites, apps and decks for small businesses and helps run their marketing and outreach.",
+   "sector": "AI",
+   "tags": [
+    "AI agents",
+    "Small business",
+    "Generative AI"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$21M Series A co-led by Susquehanna Venture Capital and Nexus Venture Partners (2026)",
+   "whyWorkHere": "Engineers build an AI agent that creates websites, apps and marketing workflows for small businesses.",
+   "sources": [
+    "https://runable.com",
+    "https://indianstartupnews.com/funding/ai-agent-platform-runable-raises-21-million-in-series-a-funding-co-led-by-susquehanna-nexus-12437376",
+    "https://inc42.com/buzz/from-third-wave-coffee-to-matter-indian-startups-raised-over-210-mn-this-week/"
+   ]
+  },
+  {
+   "teamSize": 40,
+   "stack": [
+    "REST API",
+    "Webhooks",
+    "SIP"
+   ],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": null,
+   "id": "ringg-ai",
+   "name": "Ringg AI",
+   "website": "https://ringg.ai",
+   "domain": "ringg.ai",
+   "oneLiner": "Platform to build, deploy and monitor AI agents for enterprise phone calls, WhatsApp and chat.",
+   "sector": "AI",
+   "tags": [
+    "Voice AI",
+    "Enterprise AI",
+    "Speech models"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$10M Series A extension led by Peak XV Partners (2026), after a $5.5M Series A earlier in 2026",
+   "whyWorkHere": "Engineers build voice and chat agents in 20+ languages, including in-house speech-to-text and text-to-speech models.",
+   "sources": [
+    "https://ringg.ai",
+    "https://techcrunch.com/2026/08/25/indias-ringg-gets-backing-from-peak-xv-as-it-pushes-voice-ai-past-the-phone-call/",
+    "https://inc42.com/buzz/from-third-wave-coffee-to-matter-indian-startups-raised-over-210-mn-this-week/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://consint.ai/careers/",
+   "genericEmails": [
+    "connect@consint.ai"
+   ],
+   "founded": null,
+   "id": "consint-ai",
+   "name": "Consint.AI",
+   "website": "https://consint.ai",
+   "domain": "consint.ai",
+   "oneLiner": "AI platforms for fraud detection and claims processing in healthcare, insurance and banking.",
+   "sector": "AI",
+   "tags": [
+    "Fraud detection",
+    "Healthcare AI",
+    "Insurtech"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Series A",
+   "fundingNote": "Rs 22 crore (about $2.3M) Series A from BIG Global Investment JSC, Equanimity Ventures and Seafund (2026)",
+   "whyWorkHere": "Engineers build ML models and document-processing tools for claims fraud and risk scoring in healthcare and insurance.",
+   "sources": [
+    "https://consint.ai",
+    "https://entrackr.com/snippets/healthcare-ai-startup-consintai-raises-rs-22-cr-in-series-a-round-12234521"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "MCP",
+    "APIs"
+   ],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2025,
+   "id": "nyai",
+   "name": "NYAI",
+   "website": "https://nyai.ai",
+   "domain": "nyai.ai",
+   "oneLiner": "Legal AI infrastructure for Indian businesses and law firms: legal research, contract analysis, drafting and compliance.",
+   "sector": "AI",
+   "tags": [
+    "Legal AI",
+    "Compliance",
+    "Indian law"
+   ],
+   "city": "Pune",
+   "stage": "Seed",
+   "fundingNote": "$1.5M (about Rs 13 crore) seed from Indian family offices and angel investors (2026)",
+   "whyWorkHere": "Engineers build legal AI agents and workflows on a corpus of Indian court judgments and regulations, deployable on-premises.",
+   "sources": [
+    "https://nyai.ai/our-story",
+    "https://entrackr.com/snippets/legal-tech-startup-nyai-raises-15-mn-in-seed-round-12227113"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://superleap.com/careers",
+   "genericEmails": [
+    "contact@superleap.com"
+   ],
+   "founded": 2024,
+   "id": "superleap",
+   "name": "Superleap",
+   "website": "https://superleap.com",
+   "domain": "superleap.com",
+   "oneLiner": "AI-native CRM for enterprise sales and revenue operations teams.",
+   "sector": "SaaS",
+   "tags": [
+    "CRM",
+    "AI agents",
+    "Enterprise SaaS"
+   ],
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "fundingNote": "Rs 36 crore (about $4.2M) pre-Series A led by Peak XV Surge (2026)",
+   "whyWorkHere": "Engineers build a CRM with AI agents, voice AI and workflow automation for enterprise customers.",
+   "sources": [
+    "https://superleap.com",
+    "https://www.ceovine.com/superleap-raises-36-crore-in-pre-series-a-round-led-by-peak-xv-surge"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2025,
+   "id": "profound",
+   "name": "Profound",
+   "website": "https://profound.me",
+   "domain": "profound.me",
+   "oneLiner": "Builds an AI representative for professionals, created from a 30-minute voice conversation, to match them with recruiters and collaborators.",
+   "sector": "Careers & HR",
+   "tags": [
+    "AI",
+    "Recruiting",
+    "Talent matching"
+   ],
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "fundingNote": "$1.5M seed led by Stellaris Venture Partners and 3one4 Capital (2026)",
+   "whyWorkHere": "Engineers work on an AI representation and matching engine for professionals and recruiters.",
+   "sources": [
+    "https://startupfox.in/article/profound-launches-ai-representative-platform-with-1-5-million-seed-from-stellaris-and-3one4",
+    "https://theheadandtale.com/ai-emerging-tech/former-swiggy-zomato-execs--ai-startup-profound-bags-seed-funding/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://www.reo.dev/careers",
+   "genericEmails": [
+    "contact@reo.dev",
+    "support@reo.dev"
+   ],
+   "founded": null,
+   "id": "reo-dev",
+   "name": "Reo.Dev",
+   "website": "https://www.reo.dev",
+   "domain": "reo.dev",
+   "oneLiner": "Go-to-market platform that tracks developer activity such as GitHub forks, package installs and docs usage for companies selling to engineering teams.",
+   "sector": "Dev tools",
+   "tags": [
+    "Developer GTM",
+    "AI",
+    "Developer signals"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$11.3M Series A led by Elevation Capital with Heavybit, India Quotient and Foster Ventures (2026); $15.3M total",
+   "whyWorkHere": "Engineers build a knowledge graph of 100M+ engineer profiles and signals from GitHub, package registries and MCP-based agent activity.",
+   "sources": [
+    "https://www.reo.dev",
+    "https://www.reo.dev/blog/reo-dev-series-a",
+    "https://www.reo.dev/careers",
+    "https://inc42.com/buzz/from-emergent-to-neo-group-indian-startups-raised-281-mn-this-week/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://switchon.io/careers/",
+   "genericEmails": [
+    "info@switchon.io"
+   ],
+   "founded": null,
+   "id": "switchon",
+   "name": "SwitchOn",
+   "website": "https://switchon.io",
+   "domain": "switchon.io",
+   "oneLiner": "AI computer-vision quality inspection systems that fit into manufacturing machines to detect product defects.",
+   "sector": "Deeptech",
+   "tags": [
+    "Computer vision",
+    "Manufacturing",
+    "Edge AI",
+    "Quality inspection"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$8M pre-Series B led by IvyCap Ventures with SIG Tattva and Trifecta Capital (2026)",
+   "whyWorkHere": "Engineers work on the DeepInspect computer-vision platform that checks products for surface defects on fast production lines.",
+   "sources": [
+    "https://switchon.io/careers/",
+    "https://yourstory.com/2026/07/manufacturing-tech-startup-switchon-pre-series-b-funding-ivycap-ventures",
+    "https://entrackr.com/news/physical-ai-startup-switchon-raises-8-mn-in-pre-series-b-round-led-by-ivycap-12168741"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "team@aina.com"
+   ],
+   "founded": 2025,
+   "id": "aina",
+   "name": "Aina",
+   "website": "https://www.aina.com",
+   "domain": "aina.com",
+   "oneLiner": "Builds AI-native hardware interfaces, including the Dune Mac keypad and an upcoming smart ring.",
+   "sector": "Consumer",
+   "tags": [
+    "Hardware",
+    "AI interfaces",
+    "Wearables"
+   ],
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "fundingNote": "$5.5M seed led by Redstart Labs (Info Edge) and 360 ONE Asset (2026)",
+   "whyWorkHere": "Engineers and designers build hardware and software for AI-agent interfaces, hiring in Bengaluru and San Francisco.",
+   "sources": [
+    "https://www.aina.com/",
+    "https://india.entrepreneur.com/business-news/ex-ultrahuman-executives-ai-hardware-startup-aina-raises-5-5-million-in-seed-funding"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "MCP",
+    "CLI",
+    "API"
+   ],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2025,
+   "id": "lemonpeel",
+   "name": "Lemonpeel",
+   "website": "https://lemonpeel.ai",
+   "domain": "lemonpeel.ai",
+   "oneLiner": "AI video production platform for brands and agencies that routes tasks across 300+ image and video models.",
+   "sector": "AI",
+   "tags": [
+    "Generative video",
+    "AI agents",
+    "Creative tools"
+   ],
+   "city": "Mumbai",
+   "stage": "Seed",
+   "fundingNote": "$1M pre-seed led by Shastra VC with Rukam Sitara and angels (2026)",
+   "whyWorkHere": "Engineers build multi-agent video pipelines with a model-agnostic engine, an API, and MCP and CLI access.",
+   "sources": [
+    "https://lemonpeel.ai",
+    "https://indianstartupnews.com/funding/ex-tvf-directors-ai-video-startup-lemonpeel-raises-1-million-to-build-its-multi-agent-video-platform-12817647"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "SAP",
+    "Salesforce",
+    "Okta"
+   ],
+   "careersUrl": "https://qwikbuild.com/careers",
+   "genericEmails": [],
+   "founded": 2025,
+   "id": "qwikbuild",
+   "name": "QwikBuild",
+   "website": "https://qwikbuild.com",
+   "domain": "qwikbuild.com",
+   "oneLiner": "Builds custom enterprise software and AI agents using its AgentQ engineering platform plus forward-deployed engineers.",
+   "sector": "AI",
+   "tags": [
+    "Enterprise software",
+    "AI agents",
+    "Developer productivity"
+   ],
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "fundingNote": "$2.3M pre-seed led by Globalway with Blume Ventures, DeVC and Marsshot (2026)",
+   "whyWorkHere": "Engineers build apps and AI agents on top of enterprise systems such as SAP and Salesforce, working at customer sites as forward-deployed engineers.",
+   "sources": [
+    "https://qwikbuild.com",
+    "https://indianstartupnews.com/funding/ex-slice-executives-ai-startup-qwikbuild-raises-23-million-plans-japan-joint-venture-with-globalway-12761207"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": null,
+   "id": "clarc-ai",
+   "name": "CLARC AI",
+   "website": "https://clarcai.com",
+   "domain": "clarcai.com",
+   "oneLiner": "Decision intelligence platform using causal AI and agents to find and reduce operational losses in industrial plants.",
+   "sector": "AI",
+   "tags": [
+    "Industrial AI",
+    "Causal AI",
+    "Manufacturing"
+   ],
+   "city": "Bengaluru",
+   "stage": "Seed",
+   "fundingNote": "Rs 3.25 crore (about $351K) pre-seed from MGS Ventures (2026)",
+   "whyWorkHere": "Engineers build root-cause analysis software for chemicals, FMCG and pharma plants.",
+   "sources": [
+    "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [
+    "dbt",
+    "Snowflake",
+    "BigQuery",
+    "Redshift",
+    "PostgreSQL"
+   ],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": null,
+   "id": "hevo-data",
+   "name": "Hevo Data",
+   "website": "https://hevodata.com",
+   "domain": "hevodata.com",
+   "oneLiner": "No-code data integration platform that moves data from databases and SaaS apps into cloud warehouses.",
+   "sector": "Dev tools",
+   "tags": [
+    "Data pipelines",
+    "ETL",
+    "Cloud data"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series B",
+   "fundingNote": "$30M Series B led by Sequoia Capital India, with Qualgro and Chiratae Ventures (Dec 2021)",
+   "whyWorkHere": "Engineers build connectors and change-data-capture pipelines for 210+ data sources.",
+   "sources": [
+    "https://hevodata.com",
+    "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/",
+    "https://techcrunch.com/2021/12/17/no-code-data-pipeline-platform-hevo-raises-30-million-led-by-sequoia-capital-india/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [
+    "sales@zaperon.com"
+   ],
+   "founded": 2021,
+   "id": "zaperon",
+   "name": "Zaperon",
+   "website": "https://zaperon.com",
+   "domain": "zaperon.com",
+   "oneLiner": "Identity-centric security platform covering zero-trust access, data protection and AI governance.",
+   "sector": "SaaS",
+   "tags": [
+    "Cybersecurity",
+    "Identity",
+    "Zero trust",
+    "AI security"
+   ],
+   "city": "Delhi NCR",
+   "stage": "Seed",
+   "fundingNote": "Rs 7 crore (about $729K) seed led by Inflection Point Ventures (2026)",
+   "whyWorkHere": "Engineers build SSO, zero-trust access, secure web gateway and AI-traffic inspection for enterprises.",
+   "sources": [
+    "https://zaperon.com",
+    "https://startuptalky.com/news/zaperon-raises-7-cr-seed-led-by-inflection-point-ventures/"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2019,
+   "id": "data-science-wizards",
+   "name": "Data Science Wizards",
+   "website": "https://www.datasciencewizards.ai",
+   "domain": "datasciencewizards.ai",
+   "oneLiner": "Builds UnifyAI OS, an enterprise AI operating layer for deploying, governing and monitoring AI and agentic applications.",
+   "sector": "AI",
+   "tags": [
+    "Enterprise AI",
+    "MLOps",
+    "AI governance"
+   ],
+   "city": "Mumbai",
+   "stage": "Seed",
+   "fundingNote": "$5M pre-Series A from angel investors (2026); $1.4M seed (Oct 2024)",
+   "whyWorkHere": "Engineers build an on-premises and hybrid platform for running AI and agent workloads under governance controls.",
+   "sources": [
+    "https://www.datasciencewizards.ai",
+    "https://entrackr.com/snippets/data-science-wizards-raises-5-mn-in-pre-series-a-round-12122203"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": "https://kapture.cx/careers/",
+   "genericEmails": [
+    "enquiries@kapture.cx"
+   ],
+   "founded": 2014,
+   "id": "kapture-cx",
+   "name": "Kapture CX",
+   "website": "https://www.kapture.cx",
+   "domain": "kapture.cx",
+   "oneLiner": "Agentic AI platform for enterprise customer experience across voice, chat, email and social channels.",
+   "sector": "SaaS",
+   "tags": [
+    "Customer experience",
+    "AI agents",
+    "Enterprise SaaS"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series A",
+   "fundingNote": "$10M pre-Series B led by Bajaj Finserv Ventures with Cactus Venture Partners and India Alternatives (2026)",
+   "whyWorkHere": "Engineers build an agent builder, audit and analytics layers that run customer workflows end to end for large enterprises.",
+   "sources": [
+    "https://www.kapture.cx",
+    "https://yourstory.com/2026/06/kapture-cx-raises-10-million-led-by-bajaj-finserv-ventures"
+   ]
+  },
+  {
+   "teamSize": null,
+   "stack": [],
+   "careersUrl": null,
+   "genericEmails": [],
+   "founded": 2023,
+   "id": "mitigata",
+   "name": "Mitigata",
+   "website": "https://mitigata.com",
+   "domain": "mitigata.com",
+   "oneLiner": "Cyber resilience company combining a managed SOC, risk quantification, compliance tooling and cyber insurance broking.",
+   "sector": "SaaS",
+   "tags": [
+    "Cybersecurity",
+    "Cyber insurance",
+    "SOC",
+    "AI"
+   ],
+   "city": "Bengaluru",
+   "stage": "Series B",
+   "fundingNote": "$15M Series B led by Bessemer Venture Partners with Nexus, Titan Capital and WEH Ventures (2026)",
+   "whyWorkHere": "Engineers build AI-assisted security operations and cyber risk tooling for over 800 organisations.",
+   "sources": [
+    "https://mitigata.com",
+    "https://yourstory.com/2026/06/mitigata-raises-15-million-in-series-b-led-by-bessemer-venture-partners"
+   ]
+  }
+ ],
+ "founders": [
+  {
+   "education": [
+    {
+     "school": "IIT Roorkee",
+     "degree": "B.Tech, Computer Science and Engineering",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "SkoolStream",
+     "role": "Co-founder"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "umesh-kumar",
+   "startupId": "runable",
+   "name": "Umesh Kumar",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "AI agents",
+    "Product"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Runable, an AI agent platform founded in 2025.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ai-agent-platform-runable-raises-21-million-in-series-a-funding-co-led-by-susquehanna-nexus-12437376",
+    "https://english.loktej.com/article/34159/from-rural-haryana-to-runable--umesh-kumar%E2%80%99s-path-through-education-and-entrepreneurship",
+    "https://runable.com/about"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "saksham-sarda",
+   "startupId": "runable",
+   "name": "Saksham Sarda",
+   "role": "Co-founder",
+   "expertise": [
+    "AI agents",
+    "Engineering"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Runable, an AI agent platform founded in 2025.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ai-agent-platform-runable-raises-21-million-in-series-a-funding-co-led-by-susquehanna-nexus-12437376"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "BITS Pilani",
+     "degree": "BE (Hons), Electrical Engineering and MSc (Hons), Chemistry",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Groww",
+     "role": "Product Manager"
+    },
+    {
+     "company": "Flipkart",
+     "role": "Product Manager"
+    },
+    {
+     "company": "Flywheel",
+     "role": "Founder"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "siddharth-tripathi",
+   "startupId": "ringg-ai",
+   "name": "Siddharth Tripathi",
+   "role": "Co-founder",
+   "expertise": [
+    "Voice AI",
+    "Enterprise AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of Ringg AI, which began as a text-to-speech startup called DesiVocal.",
+   "sources": [
+    "https://techcrunch.com/2026/08/25/indias-ringg-gets-backing-from-peak-xv-as-it-pushes-voice-ai-past-the-phone-call/",
+    "https://www.ringg.ai/author/siddharth-shankar-tripathi"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "ashish-chaturvedi",
+   "startupId": "consint-ai",
+   "name": "Ashish Chaturvedi",
+   "role": "Founder",
+   "expertise": [
+    "Healthcare AI",
+    "Fraud detection"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Founder of Consint.AI, which builds AI for healthcare and insurance risk management.",
+   "sources": [
+    "https://entrackr.com/snippets/healthcare-ai-startup-consintai-raises-rs-22-cr-in-series-a-round-12234521"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "chinmay-bhosale",
+   "startupId": "nyai",
+   "name": "Chinmay Bhosale",
+   "role": "Co-founder",
+   "expertise": [
+    "Legal AI",
+    "Compliance"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of NYAI, a legal AI company founded in March 2025.",
+   "sources": [
+    "https://nyai.ai/our-story",
+    "https://entrackr.com/snippets/legal-tech-startup-nyai-raises-15-mn-in-seed-round-12227113"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "vikrant-labde",
+   "startupId": "nyai",
+   "name": "Vikrant Labde",
+   "role": "Co-founder",
+   "expertise": [
+    "Legal AI",
+    "Compliance"
+   ],
+   "location": "Pune",
+   "bio": "Co-founder of NYAI, a legal AI company founded in March 2025.",
+   "sources": [
+    "https://nyai.ai/our-story",
+    "https://entrackr.com/snippets/legal-tech-startup-nyai-raises-15-mn-in-seed-round-12227113"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Unacademy",
+     "role": "Executive"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "subham-kumar-boundia",
+   "startupId": "superleap",
+   "name": "Subham Kumar Boundia",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Enterprise sales",
+    "CRM"
+   ],
+   "location": "Bengaluru",
+   "bio": "Former Unacademy executive who co-founded Superleap after shutting its consumer metaverse product AltWorld.",
+   "sources": [
+    "https://www.ceovine.com/superleap-raises-36-crore-in-pre-series-a-round-led-by-peak-xv-surge"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Cleartrip",
+     "role": "Chief business and growth officer"
+    },
+    {
+     "company": "Jupiter",
+     "role": "Product and marketing lead"
+    },
+    {
+     "company": "Swiggy",
+     "role": "Instamart, Swiggy Labs and Genie"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "anuj-rathi",
+   "startupId": "profound",
+   "name": "Anuj Rathi",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Product",
+    "Growth"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Profound after seven years at Swiggy and a stint as chief business and growth officer at Cleartrip.",
+   "sources": [
+    "https://startupfox.in/article/profound-launches-ai-representative-platform-with-1-5-million-seed-from-stellaris-and-3one4"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Delhivery",
+     "role": "Technology head"
+    },
+    {
+     "company": "Snapdeal",
+     "role": "Technology head"
+    },
+    {
+     "company": "Ola",
+     "role": "Technology head"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "prashant-parashar",
+   "startupId": "profound",
+   "name": "Prashant Parashar",
+   "role": "Co-founder and CTO",
+   "expertise": [
+    "Engineering leadership",
+    "Platforms"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CTO of Profound; previously headed technology functions at Delhivery, Snapdeal and Ola.",
+   "sources": [
+    "https://startupfox.in/article/profound-launches-ai-representative-platform-with-1-5-million-seed-from-stellaris-and-3one4"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "Indian School of Business",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "Phyllo",
+     "role": null
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "achintya-gupta",
+   "startupId": "reo-dev",
+   "name": "Achintya Gupta",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Developer GTM",
+    "AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Reo.Dev.",
+   "sources": [
+    "https://www.reo.dev/blog/reo-dev-series-a",
+    "https://inc42.com/person/achintyagupta/"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "NIT Durgapur",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "aniruddha-banerjee",
+   "startupId": "switchon",
+   "name": "Aniruddha Banerjee",
+   "role": "Co-founder",
+   "expertise": [
+    "Computer vision",
+    "Manufacturing AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder of SwitchOn, which builds AI quality inspection for manufacturers.",
+   "sources": [
+    "https://entrackr.com/news/physical-ai-startup-switchon-raises-8-mn-in-pre-series-b-round-led-by-ivycap-12168741",
+    "https://inc42.com/person/anirudhabanerjee/"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "Ultrahuman",
+     "role": "Vice President of Hardware"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "apoorv-shankar",
+   "startupId": "aina",
+   "name": "Apoorv Shankar",
+   "role": "Founder and CEO",
+   "expertise": [
+    "Hardware",
+    "AI interfaces"
+   ],
+   "location": "Bengaluru",
+   "bio": "Former Ultrahuman VP of Hardware who founded Aina in May 2025, initially as a stealth HCI lab called Project Mirage.",
+   "sources": [
+    "https://india.entrepreneur.com/business-news/ex-ultrahuman-executives-ai-hardware-startup-aina-raises-5-5-million-in-seed-funding"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "hardik-goyal",
+   "startupId": "lemonpeel",
+   "name": "Hardik Goyal",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "AI video",
+    "Operations"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder and CEO of Lemonpeel, founded in September 2025.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ex-tvf-directors-ai-video-startup-lemonpeel-raises-1-million-to-build-its-multi-agent-video-platform-12817647"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "riddhiman-pal",
+   "startupId": "lemonpeel",
+   "name": "Riddhiman Pal",
+   "role": "Co-founder and CPO",
+   "expertise": [
+    "Product",
+    "AI video"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder and chief product officer of Lemonpeel.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ex-tvf-directors-ai-video-startup-lemonpeel-raises-1-million-to-build-its-multi-agent-video-platform-12817647"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "slice",
+     "role": "Executive"
+    },
+    {
+     "company": "Flipkart",
+     "role": null
+    },
+    {
+     "company": "Swiggy",
+     "role": null
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "pradeep-ayyagari",
+   "startupId": "qwikbuild",
+   "name": "Pradeep Ayyagari",
+   "role": "Founder and CEO",
+   "expertise": [
+    "Enterprise software",
+    "Fintech"
+   ],
+   "location": "Bengaluru",
+   "bio": "Former slice executive who founded QwikBuild in 2025 after earlier roles at Flipkart and Swiggy.",
+   "sources": [
+    "https://indianstartupnews.com/funding/ex-slice-executives-ai-startup-qwikbuild-raises-23-million-plans-japan-joint-venture-with-globalway-12761207"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "nalinikant-patro",
+   "startupId": "clarc-ai",
+   "name": "Nalinikant Patro",
+   "role": "Founder",
+   "expertise": [
+    "Industrial AI",
+    "Causal AI"
+   ],
+   "location": "Bengaluru",
+   "bio": "Founder of CLARC AI, which builds decision intelligence for industrial plants.",
+   "sources": [
+    "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [
+    {
+     "company": "SpoonJoy",
+     "role": "Co-founder"
+    },
+    {
+     "company": "Grofers",
+     "role": null
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "sourabh-agarwal",
+   "startupId": "hevo-data",
+   "name": "Sourabh Agarwal",
+   "role": "Co-founder and CTO",
+   "expertise": [
+    "Data pipelines",
+    "Distributed systems"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founded Hevo Data after founding SpoonJoy, which Grofers acquired in 2015.",
+   "sources": [
+    "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "Georgetown University",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "VMware",
+     "role": "Product and engineering"
+    },
+    {
+     "company": "Juniper Networks",
+     "role": "Product and engineering"
+    },
+    {
+     "company": "Norton",
+     "role": "Product and engineering"
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "vineet-gupta",
+   "startupId": "zaperon",
+   "name": "Vineet Gupta",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Security products",
+    "Identity"
+   ],
+   "location": "Fremont, California",
+   "bio": "Co-founder and CEO of Zaperon; earlier held product and engineering roles at VMware, Juniper Networks and Norton.",
+   "sources": [
+    "https://startuptalky.com/news/zaperon-raises-7-cr-seed-led-by-inflection-point-ventures/",
+    "https://www.indianstartuptimes.com/interviews/zaperon-building-a-unified-identity-centric-security-platform-for-the-ai-era/"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "Georgetown University",
+     "degree": "MBA",
+     "year": null
+    }
+   ],
+   "pastCompanies": [
+    {
+     "company": "KPMG",
+     "role": "Strategy and consulting"
+    },
+    {
+     "company": "POSCO",
+     "role": null
+    },
+    {
+     "company": "Kia Motors",
+     "role": null
+    }
+   ],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "sachin-aggarwal",
+   "startupId": "zaperon",
+   "name": "Sachin Aggarwal",
+   "role": "Co-founder and COO",
+   "expertise": [
+    "Operations",
+    "Sales"
+   ],
+   "location": "Delhi NCR",
+   "bio": "Co-founder and COO of Zaperon; runs operations, sales and marketing.",
+   "sources": [
+    "https://startuptalky.com/news/zaperon-raises-7-cr-seed-led-by-inflection-point-ventures/",
+    "https://www.indianstartuptimes.com/interviews/zaperon-building-a-unified-identity-centric-security-platform-for-the-ai-era/"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "sandeep-khuperkar",
+   "startupId": "data-science-wizards",
+   "name": "Sandeep Khuperkar",
+   "role": "Co-founder",
+   "expertise": [
+    "Enterprise AI",
+    "MLOps"
+   ],
+   "location": "Mumbai",
+   "bio": "Co-founder of Data Science Wizards, founded in 2019.",
+   "sources": [
+    "https://entrackr.com/snippets/data-science-wizards-raises-5-mn-in-pre-series-a-round-12122203"
+   ]
+  },
+  {
+   "education": [],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "seshgiri-kamath",
+   "startupId": "kapture-cx",
+   "name": "Seshgiri Kamath",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Customer experience",
+    "Enterprise SaaS"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Kapture CX, founded in 2014.",
+   "sources": [
+    "https://yourstory.com/2026/06/kapture-cx-raises-10-million-led-by-bajaj-finserv-ventures"
+   ]
+  },
+  {
+   "education": [
+    {
+     "school": "IIT BHU",
+     "degree": null,
+     "year": null
+    }
+   ],
+   "pastCompanies": [],
+   "links": {
+    "linkedin": null,
+    "twitter": null,
+    "website": null,
+    "github": null
+   },
+   "email": null,
+   "id": "mohit-anand",
+   "startupId": "mitigata",
+   "name": "Mohit Anand",
+   "role": "Co-founder and CEO",
+   "expertise": [
+    "Cybersecurity",
+    "Cyber insurance"
+   ],
+   "location": "Bengaluru",
+   "bio": "Co-founder and CEO of Mitigata, founded in 2023.",
+   "sources": [
+    "https://yourstory.com/2026/06/mitigata-raises-15-million-in-series-b-led-by-bessemer-venture-partners",
+    "https://www.forbes.com/profile/mitigata/"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Pinegap",
+   "reason": "New York-based per news; no source shows an India HQ or main engineering team"
+  },
+  {
+   "name": "Hang Ten Systems",
+   "reason": "Palo Alto-based enterprise AI services firm; no India HQ or main engineering team shown"
+  },
+  {
+   "name": "JustAI",
+   "reason": "US-based (YC) AI marketing startup; no source shows India HQ or main engineering team"
+  },
+  {
+   "name": "logcat.ai",
+   "reason": "Seattle-based; only two founders, one in Bengaluru; not mainly an India startup"
+  },
+  {
+   "name": "Vectorial",
+   "reason": "San Francisco-based; no India HQ or main engineering team shown"
+  },
+  {
+   "name": "Parallel Loop",
+   "reason": "Launched in Singapore; incorporated Singapore/US; Bengaluru is one of several offices"
+  },
+  {
+   "name": "Disseqt AI",
+   "reason": "Dublin-headquartered; only R&D in India"
+  },
+  {
+   "name": "Hesper AI",
+   "reason": "New York-based, US insurance customers"
+  },
+  {
+   "name": "Flam",
+   "reason": "Own site says it is based in San Francisco with teams in India and Japan"
+  },
+  {
+   "name": "Sigmoid",
+   "reason": "Data engineering services firm; HQ reported inconsistently (Bengaluru, Jersey City, SF); not clearly an Indian product startup"
+  }
+ ]
+}
